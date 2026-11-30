@@ -67,7 +67,7 @@ prepara:
     - "Saco de dormir con temperatura de confort por debajo de 0 °C"
     - "Leña o combustible para 1 semana si tu calefacción depende de ello"
 categorias: [refugio-y-temperatura, seguridad, energia-y-luz, familia]
-comparativas: [estaciones-de-energia-portatiles]
+comparativas: [estaciones-de-energia-portatiles, detector-monoxido-carbono]
 latam: "En el sur de Chile y Argentina, el altiplano de Perú y Bolivia o el norte de México, las heladas afectan sobre todo a viviendas sin aislamiento. La causa más común de muerte en invierno es la intoxicación por monóxido de carbono por braseros y calefactores: ventila siempre."
 faq:
   - q: "¿Cómo reconozco la hipotermia?"

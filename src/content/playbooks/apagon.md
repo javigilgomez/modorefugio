@@ -86,7 +86,7 @@ prepara:
     - "Iluminación LED recargable para cada estancia"
     - "Plan específico para personas dependientes de equipos eléctricos"
 categorias: [energia-y-luz, agua, alimentos, comunicaciones, documentos-y-dinero, familia]
-comparativas: [estaciones-de-energia-portatiles, radios-de-emergencia, linternas-frontales, powerbanks]
+comparativas: [estaciones-de-energia-portatiles, radios-de-emergencia, linternas-frontales, powerbanks, detector-monoxido-carbono]
 latam: "En México, Colombia, Chile, Perú o Argentina los apagones pueden ir ligados a sismos, huracanes o a la falta de generación en temporada seca. Los pasos son los mismos; cambia el número de emergencias (911 en México y Argentina, 123 en Colombia, 131/132/133 en Chile, 105/116/106 en Perú). <a href='/telefonos-de-emergencia/'>Ver todos los teléfonos</a>."
 faq:
   - q: "¿Cuánto aguanta la comida en la nevera sin luz?"

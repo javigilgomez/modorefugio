@@ -227,6 +227,34 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'El fondo de reserva del prepper avanzado.',
     amazonQuery: 'Katadyn NRG-5 ración emergencia', asin: 'B099SD7LM3', fuente: 'https://www.liofilizado.es/12277-racion-energetica-de-emergencia-20-anos.html',
   },
+  // ---------- Detectores de monóxido de carbono ----------
+  {
+    id: 'xsense-xc01-r', nombre: 'X-Sense XC01-R', marca: 'X-Sense', tipo: 'Detector de monóxido de carbono', nivel: 'basico',
+    resumen: 'Detector autónomo con pantalla LCD que muestra la concentración de CO en tiempo real y guarda el valor máximo desde el último reinicio. Sensor electroquímico y pilas reemplazables.',
+    specs: [['Sensor', 'Electroquímico (Figaro)'], ['Alarma', '85 dB'], ['Alimentación', 'Batería reemplazable (5 años según el fabricante)'], ['Pantalla', 'LCD con memoria de pico'], ['Norma', 'EN 50291 (certificación TÜV)']],
+    pros: ['Pantalla con ppm: ves la lectura sin esperar a la alarma', 'Memoria de valor máximo', 'Funciona en la pared o apoyado en una mesa'],
+    contras: ['Hay que cambiar la batería pasados unos años', 'Es un modelo ya con sucesor (XC0C-SR)'],
+    idealPara: 'Un dormitorio o un salón con estufa, chimenea o caldera de gas.',
+    amazonQuery: 'X-Sense XC01-R detector monóxido de carbono', asin: 'B099ZLQX1G', fuente: 'https://www.amazon.es/dp/B099ZLQX1G', destacado: 'Para empezar',
+  },
+  {
+    id: 'xsense-xc0c-sr', nombre: 'X-Sense XC0C-SR', marca: 'X-Sense', tipo: 'Detector de monóxido de carbono', nivel: 'basico',
+    resumen: 'La versión más reciente de X-Sense: vida del sensor de 10 años, dos pilas AA incluidas y pantalla con memoria de valor máximo.',
+    specs: [['Sensor', 'Vida útil de 10 años (fabricante)'], ['Alimentación', '2 pilas AA (unos 3 años según el fabricante)'], ['Pantalla', 'Digital con memoria de máximo'], ['Medidas', '75 × 142 × 32 mm'], ['Norma', 'EN 50291']],
+    pros: ['Pilas AA comunes que puedes tener en el kit', 'Sensor de 10 años', 'Botones grandes y fáciles de usar con prisa'],
+    contras: ['Hay que acordarse de cambiar las pilas'],
+    idealPara: 'Quien quiere una sola compra duradera y pilas estándar.',
+    amazonQuery: 'X-Sense XC0C-SR detector monóxido de carbono', asin: 'B0D66LK5NP', fuente: 'https://www.amazon.es/dp/B0D66LK5NP', destacado: 'Mejor relación para la mayoría',
+  },
+  {
+    id: 'kidde-10lldco', nombre: 'Kidde 10LLDCO', marca: 'Kidde', tipo: 'Detector de monóxido de carbono', nivel: 'basico',
+    resumen: 'Detector con batería de litio sellada para toda su vida útil (10 años) y certificación EN 50291-1:2018. Sin pilas que cambiar.',
+    specs: [['Alimentación', 'Litio sellado, 10 años'], ['Alarma', '85 dB a 3 m'], ['Pantalla', 'Digital en ppm con lectura de máximo'], ['Medidas', '116 × 72 × 40 mm'], ['Peso', '140 g'], ['Norma', 'EN 50291-1:2018']],
+    pros: ['No hay que cambiar pilas jamás', 'Certificación europea declarada'],
+    contras: ['En la ficha de Amazon.es figura como producto de Amazon UK (envío internacional y plazos largos)', 'Si la batería falla, hay que sustituir todo el aparato'],
+    idealPara: 'Quien prefiere colocarlo y olvidarse hasta su fecha de caducidad.',
+    amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', asin: 'B09LZ8222W', fuente: 'https://www.amazon.es/dp/B09LZ8222W',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -248,6 +276,7 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Agua envasada de larga duración': { key: 'prod-agua', alt: 'Agua envasada de emergencia, envases genéricos' },
   'Filtro de agua portátil': { key: 'prod-filtro', alt: 'Filtro de agua portátil genérico, sin marca' },
   'Batería externa': { key: 'prod-powerbank', alt: 'Batería externa o powerbank genérica, sin marca' },
+  'Detector de monóxido de carbono': { key: 'seguridad', alt: 'Detector de monóxido de carbono genérico, sin marca' },
   'Comida de emergencia': { key: 'prod-comida', alt: 'Raciones de comida de emergencia en envase genérico' },
 };
 export function tipoPhoto(tipo: string) {

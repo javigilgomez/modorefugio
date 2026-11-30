@@ -12,7 +12,7 @@ checklist:
   - { item: "Saber dónde y cómo se cierran la llave del gas, el agua y el cuadro eléctrico", nota: "Que lo sepa todo el mundo en casa." }
   - { item: "Linterna junto a cada cama" }
   - { item: "Estanterías y armarios altos fijados a la pared" }
-comparativas: [linternas-frontales]
+comparativas: [linternas-frontales, detector-monoxido-carbono]
 playbooks: [terremoto, incendio-forestal, ola-de-frio, disturbios]
 faq:
   - q: "¿Qué extintor necesito en casa?"

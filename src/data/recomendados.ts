@@ -19,6 +19,7 @@ export const RECOMENDADOS: Rec[] = [
   { id: 'linterna-frontal', nombre: 'Linterna frontal', page: '/imprescindibles/linternas-frontales/', query: 'linterna frontal emergencia', asin: 'B0FHJRVP3T' },
   { id: 'powerbank', nombre: 'Powerbank', page: '/imprescindibles/powerbanks/', query: 'powerbank 20000 mAh', asin: 'B0CZ9LH53B' },
   { id: 'radio', nombre: 'Radio de emergencia', page: '/imprescindibles/radios-de-emergencia/', query: 'radio emergencia manivela', asin: 'B0BMPNPTZR' },
+  { id: 'detector-co', nombre: 'Detector de monóxido de carbono', page: '/imprescindibles/detector-monoxido-carbono/', query: 'detector monóxido de carbono EN 50291', asin: 'B0D66LK5NP' },
   { id: 'bidon', nombre: 'Bidón alimentario', page: '/imprescindibles/almacenar-agua/', query: 'bidón agua alimentario 20 litros grifo', asin: 'B01M22FS00' },
   { id: 'agua-emergencia', nombre: 'Agua de emergencia', page: '/imprescindibles/almacenar-agua/', query: 'Datrex agua emergencia 125 ml', asin: 'B00ANY4EXM' },
   { id: 'racion', nombre: 'Raciones de emergencia', page: '/imprescindibles/comida-larga-duracion/', query: 'ración emergencia larga duración', asin: 'B099SD7LM3' },

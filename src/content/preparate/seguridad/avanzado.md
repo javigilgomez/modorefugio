@@ -11,7 +11,7 @@ checklist:
   - { item: "Escalera de evacuación plegable si vives en un primer o segundo piso" }
   - { item: "Simulacro familiar de evacuación una vez al año" }
   - { item: "Grupo vecinal con teléfonos y quién necesita ayuda" }
-comparativas: [linternas-frontales]
+comparativas: [linternas-frontales, detector-monoxido-carbono]
 playbooks: [terremoto, incendio-forestal, disturbios, evacuacion]
 fuentes:
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
