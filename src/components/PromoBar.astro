@@ -1,0 +1,41 @@
+---
+// Barra fina de campaña (Navidad y Reyes). Va en el flujo normal, debajo de la cabecera: sin overlay ni salto de layout.
+// El script del <head> (Base.astro) añade `promo-expired` / `promo-closed` a <html> antes del primer pintado.
+import { PROMO, amazonAsinUrl, AFFILIATE } from '../data/site';
+---
+<div class="promo-bar" role="region" aria-label="Regalos para Reyes">
+  <div class="container container--wide promo-bar__in">
+    <p class="promo-bar__txt"><span aria-hidden="true">🎁</span> <strong>Regalo para Reyes:</strong> calendario con 24 herramientas de supervivencia</p>
+    <div class="promo-bar__links">
+      <a class="promo-bar__a" href={amazonAsinUrl(PROMO.asin)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>
+      <a class="promo-bar__a promo-bar__a--alt" href={PROMO.guia}>Ver guía de regalos</a>
+    </div>
+    <button class="promo-bar__x" type="button" aria-label="Cerrar aviso" data-promo-close>×</button>
+  </div>
+</div>
+<script is:inline define:vars={{ k: PROMO.clave }}>
+  document.querySelectorAll('[data-promo-close]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.documentElement.classList.add('promo-closed');
+      try { localStorage.setItem(k, '1'); } catch (e) {}
+    });
+  });
+</script>
+<style is:global>
+  .promo-expired .promo-bar, .promo-closed .promo-bar, .promo-expired .promo-home { display: none !important; }
+  .promo-bar { background: var(--color-primary); color: var(--color-on-primary); font-size: var(--size-xs); line-height: 1.35; }
+  .promo-bar__in { display: flex; align-items: center; gap: .5rem 1rem; padding-block: .45rem; min-height: 2.5rem; }
+  .promo-bar__txt { margin: 0; flex: 1 1 auto; min-width: 0; }
+  .promo-bar__links { display: flex; align-items: center; gap: .5rem .9rem; flex: none; }
+  .promo-bar__a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+  .promo-bar__a:hover { color: var(--amber-300, #fcd34d); }
+  .promo-bar__x { flex: none; width: 2rem; height: 2rem; display: grid; place-items: center; font-size: 1.4rem; line-height: 1; color: inherit; background: transparent; border: 0; border-radius: 50%; cursor: pointer; }
+  .promo-bar__x:hover { background: rgb(255 255 255 / .15); }
+  @media (max-width: 640px) {
+    .promo-bar__in { flex-wrap: wrap; padding-block: .4rem; }
+    .promo-bar__txt { flex-basis: calc(100% - 2.5rem); }
+    .promo-bar__links { order: 3; flex-basis: 100%; }
+    .promo-bar__x { position: absolute; right: .5rem; top: .3rem; }
+    .promo-bar__in { position: relative; }
+  }
+</style>

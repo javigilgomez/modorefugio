@@ -7,7 +7,7 @@ import PlaybookCard from '../components/PlaybookCard.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { CATEGORIAS } from '../data/categorias';
-import { SITE } from '../data/site';
+import { SITE, PROMO, AFFILIATE, amazonAsinUrl } from '../data/site';
 const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.data.orden);
 const top = pbs.slice(0, 9);
 const eq = await getCollection('equipo');
@@ -34,6 +34,24 @@ const schema = [
       </div>
     </div>
   </section>
+
+  {PROMO.activa && (
+    <section class="section section--tight promo-home" aria-labelledby="promo-home-h">
+      <div class="container">
+        <div class="ph">
+          <div class="ph__txt">
+            <p class="eyebrow"><Icon name="star" size={16} /> Navidad y Reyes</p>
+            <h2 id="promo-home-h">Regalos de supervivencia que se usan de verdad</h2>
+            <p class="muted">8 ideas para quien va de camping, de monte o «se prepara para todo»: del pedernal de bolsillo a la multiherramienta. Y un <strong>calendario con 24 herramientas</strong> como regalo para Reyes.</p>
+          </div>
+          <div class="ph__cta">
+            <a class="btn btn--accent btn--lg" href={PROMO.guia}><Icon name="arrow-right" size={18} /> Ver la guía de regalos</a>
+            <a class="btn btn--ghost btn--lg" href={amazonAsinUrl(PROMO.asin)} rel={AFFILIATE.rel} target="_blank">Ver el calendario en Amazon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="section paths">
     <div class="container">
@@ -164,6 +182,12 @@ const schema = [
   <Newsletter />
 </Base>
 <style>
+  .ph{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-5) var(--space-8);background:var(--color-accent-soft);border:1px solid var(--color-border);border-left:6px solid var(--color-accent);border-radius:var(--radius-lg);padding:var(--space-6) var(--space-8)}
+  .ph__txt{flex:1 1 28rem;min-width:0}
+  .ph__txt h2{margin:.15em 0 .3em;font-size:var(--size-2xl)}
+  .ph__txt p:last-child{margin:0}
+  .ph__cta{display:flex;flex-wrap:wrap;gap:var(--space-3);flex:none}
+  @media (max-width:640px){.ph{padding:var(--space-5)}.ph__cta{flex-direction:column;width:100%}.ph__cta .btn{width:100%;justify-content:center}}
   .hero{position:relative;color:#fff;background:var(--pine-900);isolation:isolate;overflow:hidden}
   .hero__img{position:absolute;inset:0;z-index:-1}
   .hero__img :global(img){width:100%;height:100%;object-fit:cover;opacity:.55}

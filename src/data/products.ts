@@ -255,6 +255,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Quien prefiere colocarlo y olvidarse hasta su fecha de caducidad.',
     amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', asin: 'B09LZ8222W', fuente: 'https://www.amazon.es/dp/B09LZ8222W',
   },
+  // ---------- Regalos (guía Navidad y Reyes) ----------
+  {
+    id: 'toffcaea-calendario-herramientas', nombre: 'Calendario de herramientas, 24 accesorios (TOFFCAEA)', marca: 'TOFFCAEA', tipo: 'Calendario de herramientas', nivel: 'basico',
+    resumen: 'Caja con 24 ventanas y un accesorio práctico en cada una. Según la ficha incluye puntas de destornillador, destornilladores de precisión, pulsera magnética, cinta métrica de 5 m, tarjeta multifunción, linterna y martillo multifunción. Como regalo de Reyes sirve igual: no hace falta abrir una ventana al día.',
+    specs: [['Contenido', '24 accesorios (según la ficha de Amazon)'], ['Medidas', '30 × 20 × 0,1 cm (plano)'], ['Peso', '800 g'], ['Material de la caja', 'Cartón, papel y plástico']],
+    pros: ['Muchos detalles pequeños en un solo regalo', 'Incluye linterna, cinta métrica y puntas de destornillador', 'Cabe en un cajón o en el maletero'],
+    contras: ['Tiene muy pocas valoraciones todavía (producto nuevo de temporada)', 'Es más un kit de bricolaje y pequeñas reparaciones que de supervivencia pura', 'Las herramientas son pequeñas: no sustituyen a las de calidad'],
+    idealPara: 'Quien disfruta con el bricolaje, el coche o el aire libre y le gustan los regalos con sorpresas.',
+    amazonQuery: 'Calendario de Adviento de herramientas 2026 24 accesorios de supervivencia', asin: 'B0HF8JS5XR', fuente: 'https://www.amazon.es/dp/B0HF8JS5XR', destacado: 'El regalo con 24 sorpresas',
+  },
+  {
+    id: 'light-my-fire-scout', nombre: 'Light My Fire Pedernal de supervivencia Scout', marca: 'Light My Fire', tipo: 'Pedernal de supervivencia', nivel: 'basico',
+    resumen: 'Ferrocerio sueco con percutor y silbato de emergencia en el mango. Funciona mojado y, según el fabricante, da hasta 3.000 encendidos.',
+    specs: [['Encendidos', 'Hasta 3.000 (fabricante)'], ['Incluye', 'Percutor de acero inoxidable y silbato'], ['Mango', 'Plástico bioderivado sin BPA'], ['Origen', 'Fabricado en Suecia (según la ficha)']],
+    pros: ['Funciona con humedad', 'Silbato de emergencia incluido', 'Pequeño, duradero y barato'],
+    contras: ['Hay que practicar para encender fuego con él', 'Solo tiene sentido si se usa en el campo, no en el salón'],
+    idealPara: 'Un detalle económico para quien va de camping, de monte o de pesca.',
+    amazonQuery: 'Light My Fire pedernal supervivencia Scout', asin: 'B07NQDFWTW', fuente: 'https://www.amazon.es/dp/B07NQDFWTW',
+  },
+  {
+    id: 'victorinox-huntsman', nombre: 'Victorinox Huntsman', marca: 'Victorinox', tipo: 'Navaja multiusos', nivel: 'basico',
+    resumen: 'La navaja suiza clásica con 15 funciones: hoja grande, sierra para madera, tijeras y sacacorchos. Un regalo seguro que se usa a diario.',
+    specs: [['Funciones', '15'], ['Medidas', '91 × 26 × 21 mm'], ['Peso', '97 g'], ['Origen', 'Hecha en Suiza (según la ficha)']],
+    pros: ['Marca de confianza y muy bien valorada', 'Sierra y tijeras además de la hoja', 'Ligera para llevar en el bolsillo o en la mochila'],
+    contras: ['Hoja sin bloqueo: manéjala con cuidado', 'Hay que revisar dónde está permitido llevar una navaja (ver preguntas frecuentes)'],
+    idealPara: 'Casi cualquier persona a la que le guste el campo, el camping o el bricolaje.',
+    amazonQuery: 'Victorinox Huntsman navaja suiza 15 funciones', asin: 'B000IAZDEU', fuente: 'https://www.amazon.es/dp/B000IAZDEU',
+  },
+  {
+    id: 'prunus-j369', nombre: 'PRUNUS J-369 radio solar y de manivela', marca: 'PRUNUS', tipo: 'Radio de emergencia', nivel: 'basico',
+    resumen: 'Radio AM/FM con batería interna de 3.000 mAh que se carga por USB-C, manivela, panel solar o pilas. Lleva linterna LED, luz de lectura y alarma SOS.',
+    specs: [['Batería', '3.000 mAh (no extraíble)'], ['Carga', 'USB-C, manivela, solar y pilas'], ['Bandas', 'AM / FM'], ['Extras', 'Linterna LED, luz de lectura y alarma SOS']],
+    pros: ['Cuatro formas de cargarla', 'Linterna y alarma SOS en el mismo aparato', 'Útil en un apagón y también de acampada'],
+    contras: ['Batería no extraíble', 'No sustituye a una buena radio digital si quieres calidad de sonido'],
+    idealPara: 'Quien ya lo tiene casi todo: es un regalo que ojalá no haga falta, pero que se agradece.',
+    amazonQuery: 'PRUNUS J-369 radio solar manivela emergencia', asin: 'B0BMPNPTZR', fuente: 'https://www.amazon.es/dp/B0BMPNPTZR',
+  },
+  {
+    id: 'leatherman-wingman', nombre: 'Leatherman Wingman', marca: 'Leatherman', tipo: 'Multiherramienta', nivel: 'avanzado',
+    resumen: 'Multiherramienta de bolsillo con 14 herramientas: alicates de resorte, cortacables y navaja de acero inoxidable 420HC, con clip reemplazable. Para regalar algo que se usa toda la vida.',
+    specs: [['Herramientas', '14'], ['Acero', 'Inoxidable 420HC'], ['Acabado', 'Óxido negro antirreflectante'], ['Clip', 'De bolsillo y reemplazable']],
+    pros: ['Alicates con muelle: se abren solos', 'Clip de bolsillo reemplazable', 'Marca de referencia en multiherramientas'],
+    contras: ['Es el regalo más caro de la lista', 'El acabado negro puede dejar algo de residuo que se limpia con aceite ligero'],
+    idealPara: 'El capricho para quien arregla cosas, acampa o conduce mucho.',
+    amazonQuery: 'Leatherman Wingman multiherramienta', asin: 'B079ZXQ6RH', fuente: 'https://www.amazon.es/dp/B079ZXQ6RH',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -277,6 +323,10 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Filtro de agua portátil': { key: 'prod-filtro', alt: 'Filtro de agua portátil genérico, sin marca' },
   'Batería externa': { key: 'prod-powerbank', alt: 'Batería externa o powerbank genérica, sin marca' },
   'Detector de monóxido de carbono': { key: 'seguridad', alt: 'Detector de monóxido de carbono genérico, sin marca' },
+  'Calendario de herramientas': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
+  'Pedernal de supervivencia': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
+  'Navaja multiusos': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
+  'Multiherramienta': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
   'Comida de emergencia': { key: 'prod-comida', alt: 'Raciones de comida de emergencia en envase genérico' },
 };
 export function tipoPhoto(tipo: string) {

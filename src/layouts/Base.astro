@@ -3,7 +3,8 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieBanner from '../components/CookieBanner.astro';
-import { SITE } from '../data/site';
+import { SITE, PROMO } from '../data/site';
+import PromoBar from '../components/PromoBar.astro';
 
 export interface Crumb { name: string; href: string }
 interface Props {
@@ -32,6 +33,7 @@ if (crumbs?.length) {
 <head>
   <meta charset="utf-8" />
   <script is:inline>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('mr-theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(e){var s;try{s=localStorage.getItem('mr-theme')}catch(x){}if(!s)d.dataset.theme=e.matches?'dark':'light'})}catch(e){}})()</script>
+  {PROMO.activa && <script is:inline define:vars={{ k: PROMO.clave, until: PROMO.hastaMs }}>(function(){var c=document.documentElement.classList;try{if(Date.now()>=until)c.add('promo-expired');if(localStorage.getItem(k)==='1')c.add('promo-closed')}catch(e){}})()</script>}
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -83,6 +85,7 @@ if (crumbs?.length) {
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
   <Header />
+  {PROMO.activa && <PromoBar />}
   <main id="main"><slot /></main>
   <Footer />
   <CookieBanner />

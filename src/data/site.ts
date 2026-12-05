@@ -72,3 +72,13 @@ export function amazonSearchUrl(query: string) {
 export function amazonAsinUrl(asin: string) {
   return `https://${AFFILIATE.amazonDomain}/dp/${asin}?tag=${AFFILIATE.amazonTag}`;
 }
+
+/** Campaña Navidad y Reyes 2026-27. Se oculta sola en el navegador tras `hastaMs` (fin del 6 de enero en Madrid, UTC+1),
+ *  sin necesidad de reconstruir la web. Para retirarla antes, pon `activa: false`. */
+export const PROMO = {
+  activa: true,
+  clave: 'mr-promo-reyes-2026',
+  hastaMs: Date.parse('2027-01-07T00:00:00+01:00'),
+  guia: '/imprescindibles/regalos-supervivencia-prepper-navidad-reyes/',
+  asin: 'B0HF8JS5XR',
+};
