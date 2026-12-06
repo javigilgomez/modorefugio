@@ -3,8 +3,9 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieBanner from '../components/CookieBanner.astro';
-import { SITE, PROMO } from '../data/site';
+import { SITE, PROMO, ANALYTICS } from '../data/site';
 import PromoBar from '../components/PromoBar.astro';
+import AmazonClickTracker from '../components/AmazonClickTracker.astro';
 
 export interface Crumb { name: string; href: string }
 interface Props {
@@ -34,7 +35,7 @@ if (crumbs?.length) {
   <meta charset="utf-8" />
   <script is:inline>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('mr-theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(e){var s;try{s=localStorage.getItem('mr-theme')}catch(x){}if(!s)d.dataset.theme=e.matches?'dark':'light'})}catch(e){}})()</script>
   {PROMO.activa && <script is:inline define:vars={{ k: PROMO.clave, until: PROMO.hastaMs }}>(function(){var c=document.documentElement.classList;try{if(Date.now()>=until)c.add('promo-expired');if(localStorage.getItem(k)==='1')c.add('promo-closed')}catch(e){}})()</script>}
-  <script is:inline>
+  <script is:inline define:vars={{ gaId: ANALYTICS.measurementId, gaOn: ANALYTICS.enabled, consentKey: 'mr-consent-v1' }}>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('consent', 'default', {
@@ -44,6 +45,27 @@ if (crumbs?.length) {
       analytics_storage: 'denied',
       wait_for_update: 500
     });
+    try {
+      var c = JSON.parse(localStorage.getItem(consentKey) || 'null');
+      if (c) {
+        var anOn = !!(c.analytics), adsOn = !!(c.ads);
+        gtag('consent', 'update', {
+          analytics_storage: anOn ? 'granted' : 'denied',
+          ad_storage: adsOn ? 'granted' : 'denied',
+          ad_user_data: adsOn ? 'granted' : 'denied',
+          ad_personalization: adsOn ? 'granted' : 'denied'
+        });
+      }
+    } catch (e) {}
+    if (gaOn && gaId) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.id = 'gtag-js';
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config',gaId);
+    }
   </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
@@ -89,5 +111,6 @@ if (crumbs?.length) {
   <main id="main"><slot /></main>
   <Footer />
   <CookieBanner />
+  <AmazonClickTracker />
 </body>
 </html>

@@ -1,0 +1,54 @@
+---
+/**
+ * Envía clic_amazon a GA4 al pulsar cualquier enlace de Amazon / amzn.
+ * No interfiere con la promo: solo lee clases ya existentes (.promo-bar, .promo-home).
+ */
+---
+<script is:inline>
+(function(){
+  function isAmazon(href){
+    try{
+      var h=new URL(href,location.href).hostname.toLowerCase();
+      if(h.indexOf('www.')===0)h=h.slice(4);
+      return /(?:^|\.)amazon\.[a-z.]+$/.test(h)||/(?:^|\.)amzn\.(eu|to|com|asia)$/.test(h);
+    }catch(e){return false}
+  }
+  function asinFrom(href){
+    var m=href.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?![A-Z0-9])/i);
+    if(m)return m[1].toUpperCase();
+    try{
+      var u=new URL(href,location.href);
+      var q=u.searchParams.get('asin')||u.searchParams.get('ASIN');
+      if(q&&/^[A-Z0-9]{10}$/i.test(q))return q.toUpperCase();
+    }catch(e){}
+    m=href.match(/amzn\.(?:eu|to)\/d\/([A-Z0-9]+)/i);
+    if(m&&m[1].length===10)return m[1].toUpperCase();
+    return '';
+  }
+  function placement(a){
+    if(a.closest('.promo-bar'))return 'promo-bar';
+    if(a.closest('.promo-home'))return 'home-block';
+    if(a.closest('article, .prose, .prep, [data-page="article"]'))return 'article';
+    if(a.closest('.pbox'))return 'product-box';
+    if(a.closest('header'))return 'header';
+    if(a.closest('footer'))return 'footer';
+    return 'other';
+  }
+  function send(a){
+    if(typeof gtag!=='function')return;
+    var href=a.href;
+    gtag('event','clic_amazon',{
+      link_url:href,
+      asin:asinFrom(href),
+      page_path:location.pathname,
+      link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),
+      placement:placement(a),
+      transport_type:'beacon'
+    });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');
+    if(a&&isAmazon(a.href))send(a);
+  },true);
+})();
+</script>
