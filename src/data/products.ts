@@ -311,6 +311,10 @@ export const prodById = (id: string) => {
 
 
 /** Foto genérica del TIPO de producto (no de un modelo concreto).
+ *  Cada `tipo` nuevo necesita una entrada aquí y, si no existe, una ilustración
+ *  `src/assets/photos/prod-*.jpg`. Un tipo sin entrada usa `prod-generico`
+ *  (caja neutra), nunca la foto de otro producto.
+ *  Guía: /workspace/README-ilustraciones.md
  *  TODO: cuando la cuenta de Amazon Afiliados tenga 3 ventas y acceso a PA-API o SiteStripe,
  *  sustituir estas imágenes por las oficiales del fabricante/Amazon.
  *  No copiar ni hacer hotlink de fotos de Amazon hasta entonces (política de Amazon). */
@@ -322,13 +326,21 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Agua envasada de larga duración': { key: 'prod-agua', alt: 'Agua envasada de emergencia, envases genéricos' },
   'Filtro de agua portátil': { key: 'prod-filtro', alt: 'Filtro de agua portátil genérico, sin marca' },
   'Batería externa': { key: 'prod-powerbank', alt: 'Batería externa o powerbank genérica, sin marca' },
-  'Detector de monóxido de carbono': { key: 'seguridad', alt: 'Detector de monóxido de carbono genérico, sin marca' },
-  'Calendario de herramientas': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
-  'Pedernal de supervivencia': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
-  'Navaja multiusos': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
-  'Multiherramienta': { key: 'energia2', alt: 'Material de camping y aire libre genérico, sin marca' },
+  'Detector de monóxido de carbono': { key: 'prod-co', alt: 'Detector de monóxido de carbono genérico, sin marca' },
+  'Calendario de herramientas': { key: 'prod-kalender', alt: 'Calendario de Adviento o de herramientas genérico, sin marca' },
+  'Pedernal de supervivencia': { key: 'prod-feuerstahl', alt: 'Pedernal de supervivencia genérico, sin marca' },
+  'Navaja multiusos': { key: 'prod-navaja', alt: 'Navaja multiusos genérica, sin marca' },
+  'Multiherramienta': { key: 'prod-multitool', alt: 'Multiherramienta genérica, sin marca' },
   'Comida de emergencia': { key: 'prod-comida', alt: 'Raciones de comida de emergencia en envase genérico' },
 };
+const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
+const tiposSinFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);
+if (tiposSinFoto.length) {
+  console.warn(`[tipoPhoto] tipos sin ilustración propia (fallback prod-generico): ${tiposSinFoto.join(', ')}. Véase /workspace/README-ilustraciones.md`);
+}
 export function tipoPhoto(tipo: string) {
-  return TIPO_PHOTO[tipo] ?? { key: 'energia2', alt: tipo };
+  const mapped = TIPO_PHOTO[tipo];
+  if (mapped) return mapped;
+  console.warn(`[tipoPhoto] falta ilustración para tipo="${tipo}" — se usa la caja genérica. Añade una entrada en TIPO_PHOTO (véase /workspace/README-ilustraciones.md).`);
+  return GENERIC_PHOTO;
 }

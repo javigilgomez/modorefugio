@@ -313,5 +313,41 @@
   "licencia": "CC0 1.0 (dominio público)",
   "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.es",
   "alt": "Chimeneas de una planta química"
+ },
+ "prod-co": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Detector de monóxido de carbono genérico, sin marca"
+ },
+ "prod-generico": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Caja de producto genérica, sin marca"
+ },
+ "prod-feuerstahl": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Pedernal de supervivencia genérico, sin marca"
+ },
+ "prod-navaja": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Navaja multiusos genérica, sin marca"
+ },
+ "prod-multitool": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Multiherramienta genérica, sin marca"
+ },
+ "prod-kalender": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Calendario de Adviento genérico, sin marca"
  }
 }
