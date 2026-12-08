@@ -1,5 +1,5 @@
 ---
-title: "Comida de larga duración"
+title: "Comida de larga duración para emergencias: raciones y alternativas"
 description: "Qué comida de larga duración tiene sentido: raciones compactas tipo Datrex, NRG-5 y alternativas de supermercado, con ventajas e inconvenientes."
 photo: alimentos
 nivel: avanzado

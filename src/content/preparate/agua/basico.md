@@ -1,6 +1,6 @@
 ---
-title: "Agua de emergencia: cuánta guardar y cómo (nivel básico)"
-description: "Cuánta agua guardar en casa para una emergencia, dónde almacenarla y cada cuánto renovarla. La lista básica en 5 minutos."
+title: "Almacenar agua para emergencias: cuánta guardar y cómo (nivel básico)"
+description: "Cómo almacenar agua embotellada o del grifo para una emergencia: cuántos litros por persona, dónde guardarla y cada cuánto renovarla. La lista básica en 5 minutos."
 categoria: agua
 nivel: basico
 resumen: "Guarda al menos 3 litros por persona y día para 3 días. Agua embotellada sellada, en un sitio fresco y oscuro, y renuévala antes de su fecha."
@@ -21,6 +21,10 @@ faq:
     a: "El agua envasada lleva fecha de consumo preferente. Pasada esa fecha no suele ser peligrosa si el envase está intacto, pero puede coger sabor a plástico. Lo práctico es consumirla y reponerla antes."
   - q: "¿Puedo guardar agua del grifo?"
     a: "Sí, en recipientes de uso alimentario limpios y bien cerrados, en un sitio oscuro y fresco. Renuévala cada 6 meses."
+  - q: "¿Cómo guardar agua embotellada para emergencias?"
+    a: "En su envase original sellado, en un sitio fresco, oscuro y alejado del sol, de fuentes de calor y de productos de limpieza o disolventes. Apunta la fecha de consumo preferente y gasta las botellas más antiguas primero. Si prefieres bidones, mira los <a href=\"/imprescindibles/almacenar-agua/\">modelos de uso alimentario con grifo</a>."
+  - q: "¿Qué hago con el agua si se corta el suministro?"
+    a: "Gasta primero tu reserva y racionala: beber y cocinar tienen prioridad sobre el resto. Si se agota y solo tienes agua dudosa, <a href=\"/imprescindibles/filtros-de-agua/\">filtrarla</a> y hervirla es lo más seguro. Tienes los pasos en la <a href=\"/playbook/corte-de-agua/\">guía de corte de agua</a>."
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }

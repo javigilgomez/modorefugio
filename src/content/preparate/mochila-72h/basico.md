@@ -1,6 +1,6 @@
 ---
-title: "Mochila de emergencia 72 horas: la lista básica"
-description: "Qué meter en una mochila de emergencia de 72 horas (kit de la UE): lista por persona, peso recomendado y dónde guardarla. Checklist imprimible."
+title: "Mochila de emergencia 72 horas: lista básica y PDF para imprimir"
+description: "Qué meter en una mochila de emergencia de 72 horas (kit de la UE): lista por persona, peso recomendado y dónde guardarla. Descarga la lista en PDF para imprimir."
 categoria: mochila-72h
 nivel: basico
 resumen: "Una mochila por persona con agua, comida, linterna, radio, botiquín, documentos, efectivo, ropa y cargador, lista para coger en 2 minutos."
@@ -26,6 +26,8 @@ faq:
     a: "En marzo de 2025 la Comisión Europea, en su Estrategia de Preparación de la Unión, animó a la población a tener provisiones esenciales para al menos 72 horas. Cada país concreta el contenido; la base común es agua, comida, luz, radio, botiquín, medicinas, documentos y efectivo."
   - q: "¿Cuánto debe pesar la mochila?"
     a: "Lo suficiente para llevarla andando un buen rato. Como orientación, que un adulto pueda cargarla cómodamente durante una hora; para la mayoría, eso significa no pasar de unos 8–10 kg."
+  - q: "¿Dónde descargo la lista de la mochila de 72 horas en PDF?"
+    a: "Tienes la <a href=\"/pdf/checklist-mochila-72h.pdf\">checklist de la mochila de 72 horas en PDF</a>, gratuita y lista para imprimir. En <a href=\"/descargas/\">Descargas</a> hay más listas."
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación de la Unión", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "IGN: qué hacer antes de un terremoto (kit)", url: "https://www.ign.es/web/resources/sismologia/qhacer/qhacer.html" }

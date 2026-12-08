@@ -1,6 +1,6 @@
 ---
-title: "Comunicaciones en emergencias: radio y plan familiar (nivel básico)"
-description: "Cómo informarte y contactar con tu familia si falla la luz, internet o el móvil: radio, plan de contacto en papel, ES-Alert y buenas prácticas."
+title: "Radio y comunicaciones en emergencias: plan familiar (nivel básico)"
+description: "Cómo informarte y hablar por radio o contactar con tu familia si falla la luz, internet o el móvil: radio de emergencia, walkies, plan en papel, ES-Alert y buenas prácticas."
 categoria: comunicaciones
 nivel: basico
 resumen: "Una radio que no dependa del enchufe, un plan familiar en papel con teléfonos y punto de encuentro, y saber usar SMS y el 112 correctamente."
@@ -19,6 +19,10 @@ faq:
     a: "Radio Nacional de España (RNE) tiene la obligación de servicio público y suele ser la referencia, junto con las emisoras regionales y locales. Apunta sus frecuencias en tu zona."
   - q: "¿Puedo llamar al 112 sin cobertura de mi operador?"
     a: "Los móviles intentan conectar con cualquier red disponible para las llamadas de emergencia. Si hay cobertura de otro operador, es probable que la llamada al 112 entre."
+  - q: "¿Qué radiocomunicaciones puedo usar en una emergencia sin licencia?"
+    a: "Los walkie-talkies PMR446 (446 MHz, potencia máxima de 0,5 W) se pueden usar en la UE sin licencia y sirven para hablar con la familia o el vecindario a corta distancia: unos pocos kilómetros en campo abierto y bastante menos en ciudad. Para ir más lejos hace falta ser radioaficionado, con su habilitación correspondiente."
+  - q: "¿Cómo hablo por radio con un walkie?"
+    a: "Acuerda antes canal y frecuencia, pulsa el botón de hablar, espera un segundo y habla claro y breve; al terminar, suelta y di «cambio». Una persona habla cada vez. Si necesitas una radio para escuchar información oficial sin electricidad, mira la <a href=\"/imprescindibles/radios-de-emergencia/\">comparativa de radios de emergencia</a>."
 fuentes:
   - { nombre: "Protección Civil: ES-Alert", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
 actualizado: 2026-11-22

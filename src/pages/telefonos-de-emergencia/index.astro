@@ -3,10 +3,19 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
 import Sources from '../../components/Sources.astro';
+import Faq from '../../components/Faq.astro';
 import { TELEFONOS } from '../../data/emergencias';
 const crumbs = [{ name: 'Teléfonos de emergencia', href: '/telefonos-de-emergencia/' }];
+const faq = [
+  { q: '¿Cuál es el número de emergencias en España?', a: 'El <strong>112</strong>. Es gratuito, funciona las 24 horas en toda España y en el resto de la UE, y te pasa con bomberos, ambulancia o policía según lo que necesites.' },
+  { q: '¿Qué diferencia hay entre el 112, el 091 y el 062?', a: 'El 112 es el número único de emergencias. El 091 es el de la Policía Nacional y el 062 el de la Guardia Civil. Ante una urgencia con riesgo para personas, llama primero al 112.' },
+  { q: '¿Puedo llamar al 112 sin cobertura de mi operador o sin saldo?', a: 'Sí. El móvil intenta conectar con cualquier red disponible para las llamadas de emergencia, aunque no tengas saldo. Sin ninguna red a la vista, la llamada no sale: busca un punto con cobertura de cualquier operador.' },
+  { q: '¿Qué número llamo por violencia de género o por una crisis emocional?', a: 'El <strong>016</strong> atiende la violencia de género (gratuito y no deja rastro en la factura) y el <strong>024</strong> es la línea de atención a la conducta suicida. Si hay peligro inmediato, llama al 112.' },
+  { q: '¿Qué hago si se cae internet o no hay luz en una emergencia?', a: 'Las llamadas de voz y los SMS pueden seguir funcionando aunque no haya internet. Ten los números apuntados en papel y mira la <a href="/playbook/apagon/">guía de apagón</a> y la de <a href="/playbook/caida-mundial-de-internet/">caída de internet</a>.' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Teléfonos de emergencia en España, Europa y Latinoamérica" description="112 en España y la UE, y los números de emergencia de México, Colombia, Chile, Argentina y Perú. Qué decir cuando llamas y cómo recibir alertas en el móvil." crumbs={crumbs}>
+<Base title="Teléfonos de emergencia en España: 112, 091, 062 y más" description="Números de emergencia en España: 112, 091 (Policía Nacional), 062 (Guardia Civil), 016 y 024, y los de México, Colombia, Chile, Argentina y Perú. Qué decir al llamar." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Teléfonos</p>
@@ -31,6 +40,7 @@ const crumbs = [{ name: 'Teléfonos de emergencia', href: '/telefonos-de-emergen
       <p>Para personas sordas o con dificultades del habla existen apps oficiales de acceso al 112 en varias comunidades autónomas. Consulta la de la tuya.</p>
       <p class="muted small">Los números pueden cambiar. Verifica siempre con las autoridades de tu país. Si encuentras un error, <a href="/sobre-nosotros/#contacto">avísanos</a>.</p>
     </div>
+    <Faq items={faq} />
     <Sources items={[{ nombre: 'Comisión Europea: el número europeo de emergencia 112', url: 'https://digital-strategy.ec.europa.eu/es/policies/112' }, { nombre: 'Protección Civil: ES-Alert (Public Warning System)', url: 'https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system' }]} updated={new Date('2026-11-22')} />
   </section>
 </Base>
