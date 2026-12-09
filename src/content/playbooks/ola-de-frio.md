@@ -72,6 +72,8 @@ latam: "En el sur de Chile y Argentina, el altiplano de Perú y Bolivia o el nor
 faq:
   - q: "¿Cómo reconozco la hipotermia?"
     a: "Temblores intensos, torpeza, habla lenta, confusión y somnolencia. En bebés, piel fría y roja y muy poca energía. Llama al 112, lleva a la persona a un sitio cálido, quítale la ropa mojada y abrígala poco a poco."
+  - q: "¿Qué llevar en el coche si hay previsión de nieve?"
+    a: "Depósito lleno, cadenas, manta, ropa de abrigo, linterna, agua, algo de comida, móvil cargado y la baliza V16. Tienes la lista completa y qué hacer si te quedas atrapado en el <a href=\"/preparate/mochila-72h/kit-emergencia-coche/\">kit de emergencia para el coche</a>."
 fuentes:
   - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
   - { nombre: "DGT: información de tráfico", url: "https://www.dgt.es/" }
