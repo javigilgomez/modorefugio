@@ -1,0 +1,91 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Photo from '../../../../components/Photo.astro';
+import Icon from '../../../../components/Icon.astro';
+import ProductBox from '../../../../components/ProductBox.astro';
+import AffiliateNote from '../../../../components/AffiliateNote.astro';
+import Faq from '../../../../components/Faq.astro';
+import Sources from '../../../../components/Sources.astro';
+import PlaybookCard from '../../../../components/PlaybookCard.astro';
+import Newsletter from '../../../../components/Newsletter.astro';
+import CalcCta from '../../../../components/CalcCta.astro';
+import { catById } from '../../../../data/categorias';
+import { SITE } from '../../../../data/site';
+export async function getStaticPaths() {
+  return (await getCollection('guias')).map((g) => ({ params: { cat: g.data.categoria, slug: g.id }, props: { g } }));
+}
+const { g } = Astro.props;
+const d = g.data;
+const cat = catById(d.categoria);
+const { Content } = await render(g);
+const base = `/preparate/${cat.id}/`;
+const url = `${base}${g.id}/`;
+const pbs = (await getCollection('playbooks')).filter((p) => d.playbooks.includes(p.id));
+const hermanas = (await getCollection('guias')).filter((x) => x.data.categoria === cat.id && x.id !== g.id);
+const crumbs = [{ name: 'Prepárate', href: '/preparate/' }, { name: cat.nombre, href: base }, { name: d.h1, href: url }];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description, inLanguage: 'es', datePublished: d.publicado.toISOString(), dateModified: d.actualizado.toISOString(), mainEntityOfPage: SITE.url + url, image: `${SITE.url}/og/preparate-${cat.id}.png`, author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } } },
+  ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : []),
+];
+---
+<Base title={d.title} description={d.description} type="article" image={`/og/preparate-${cat.id}.png`} crumbs={crumbs} schema={schema}>
+  <section class="phero">
+    <div class="phero__img"><Photo k={d.photo ?? cat.photo} eager sizes="100vw" /></div>
+    <div class="container phero__inner">
+      <Breadcrumbs items={crumbs} />
+      <p class="eyebrow"><Icon name={cat.icon} size={16} /> Prepárate · {cat.nombre} · Guía</p>
+      <h1>{d.h1}</h1>
+      <p class="lead">{d.resumen}</p>
+    </div>
+  </section>
+  <div class="container container--narrow section--tight">
+    <section class="clave">
+      <h2><Icon name="list-checks" size={20} /> Lo esencial</h2>
+      <ul>{d.clave.map((c) => <li set:html={c} />)}</ul>
+    </section>
+    <article class="prose"><Content /></article>
+    {d.productos.length > 0 && (
+      <section class="prods">
+        <h2>Lo que te puede servir</h2>
+        {d.productos.map((p) => <ProductBox id={p} compact />)}
+      </section>
+    )}
+    <CalcCta level={1} />
+    <Faq items={d.faq} />
+    <Sources items={d.fuentes} updated={d.actualizado} />
+    {d.productos.length > 0 && <AffiliateNote />}
+    <nav class="more" aria-label="Más de esta categoría">
+      <h2>Sigue con {cat.nombre.toLowerCase()}</h2>
+      <ul>
+        <li><a href={base}><Icon name="circle-dot" size={16} /> Checklist básico: {cat.nombre}</a></li>
+        <li><a href={`${base}avanzado/`}><Icon name="layers" size={16} /> Nivel avanzado</a></li>
+        <li><a href={`${base}prepper/`}><Icon name="flame" size={16} /> Nivel Prepper</a></li>
+        {hermanas.map((h) => <li><a href={`${base}${h.id}/`}><Icon name="book-open" size={16} /> {h.data.h1}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+  {pbs.length > 0 && (
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-head"><h2>Si ya está pasando</h2></div>
+        <div class="grid grid--4">{pbs.map((p) => <PlaybookCard pb={p} size="sm" />)}</div>
+      </div>
+    </section>
+  )}
+  <Newsletter />
+</Base>
+<style>
+  .clave{background:var(--color-surface);border:1px solid var(--color-border);border-top:6px solid var(--color-basic);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);box-shadow:var(--shadow-md);margin:calc(-1 * var(--space-12)) 0 var(--space-8);position:relative}
+  .clave h2{display:flex;gap:.4em;align-items:center;margin:0 0 .5em;font-size:var(--size-lg)}
+  .clave ul{margin:0;padding-left:1.2em}
+  .clave li{margin:.35em 0}
+  .prods{margin-top:var(--space-10);display:grid;gap:var(--space-4)}
+  .more{margin-top:var(--space-10)}
+  .more ul{list-style:none;padding:0;display:grid;gap:var(--space-2)}
+  .more a{display:flex;gap:.5em;align-items:center}
+  .phero .phero__inner{padding-bottom:calc(var(--space-12) + var(--space-8))}
+  .prose :global(table){width:100%;border-collapse:collapse;font-size:var(--size-sm)}
+  .prose :global(th),.prose :global(td){border-bottom:1px solid var(--color-border);padding:.5em .6em;text-align:left;vertical-align:top}
+</style>

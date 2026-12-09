@@ -38,7 +38,7 @@ fases:
   - titulo: Primeras horas
     cuando: "15 min – 6 h"
     pasos:
-      - { t: "No abras la nevera ni el congelador. Cerrada, la nevera mantiene el frío unas 4 horas; un congelador lleno, hasta unas 48.", critico: true }
+      - { t: "No abras la nevera ni el congelador. Cerrada, la nevera mantiene el frío unas 4 horas; el congelador, de 24 a 48.", critico: true }
       - { t: "Si vives en un edificio con bomba de agua (pisos altos), llena ahora botellas, ollas y la bañera: el agua puede dejar de llegar.", critico: true }
       - "Activa el modo ahorro del móvil, baja el brillo y cierra apps. Usa SMS o mensajes cortos en vez de llamadas para no saturar la red: las antenas tienen baterías limitadas y la cobertura puede caer en unas horas."
       - "Avisa a tu familia con un mensaje breve: dónde estás, si estás bien y el plan (quién recoge a los niños, punto de encuentro)."
@@ -89,8 +89,10 @@ categorias: [energia-y-luz, agua, alimentos, comunicaciones, documentos-y-dinero
 comparativas: [estaciones-de-energia-portatiles, radios-de-emergencia, linternas-frontales, powerbanks, detector-monoxido-carbono]
 latam: "En México, Colombia, Chile, Perú o Argentina los apagones pueden ir ligados a sismos, huracanes o a la falta de generación en temporada seca. Los pasos son los mismos; cambia el número de emergencias (911 en México y Argentina, 123 en Colombia, 131/132/133 en Chile, 105/116/106 en Perú). <a href='/telefonos-de-emergencia/'>Ver todos los teléfonos</a>."
 faq:
+  - q: "¿Cuánto efectivo conviene tener en casa por si hay un apagón?"
+    a: "El Banco de España recomienda entre 70 y 100 euros por persona, en billetes pequeños y monedas: durante el apagón de 2025 dejaron de funcionar datáfonos y cajeros. Lo explicamos en <a href=\"/preparate/documentos-y-dinero/cuanto-efectivo-tener-en-casa/\">cuánto efectivo tener en casa</a>."
   - q: "¿Cuánto aguanta la comida en la nevera sin luz?"
-    a: "Si no la abres, una nevera mantiene la temperatura segura unas 4 horas. Un congelador lleno aguanta unas 48 horas y uno medio lleno, unas 24. Pasado ese tiempo, desecha lo perecedero que esté por encima de 4 °C."
+    a: "Según la AESAN, si no la abres, la nevera mantiene los alimentos por debajo de 5 °C unas 4 horas, y el congelador mantiene la congelación al menos de 24 a 48 horas. Si el corte pasa de 4 horas, tira lo perecedero de la nevera (carne, pescado, huevos, leche, queso fresco y sobras). Qué comer mientras tanto lo tienes en <a href=\"/preparate/alimentos/comida-sin-nevera/\">comida sin nevera</a>."
   - q: "¿Es peligroso usar velas en un apagón?"
     a: "Protección Civil recomienda evitarlas. Si no tienes otra cosa, ponlas en una base estable e incombustible, lejos de cortinas y fuera del alcance de niños y mascotas, y nunca las dejes encendidas al dormir."
   - q: "¿Funcionará el móvil durante un apagón?"

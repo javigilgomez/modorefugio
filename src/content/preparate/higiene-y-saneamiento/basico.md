@@ -1,6 +1,6 @@
 ---
-title: "Higiene en emergencias: lo básico cuando no hay agua"
-description: "Cómo mantener la higiene en una emergencia sin agua corriente: toallitas, gel, bolsas, WC de emergencia y gestión de la basura."
+title: "Higiene sin agua en una emergencia: aseo, WC de emergencia y basura"
+description: "Cómo mantener la higiene en una emergencia sin agua corriente: qué tener en casa, cómo improvisar un WC de emergencia con bolsas y qué hacer con la basura. Lista básica para imprimir."
 categoria: higiene-y-saneamiento
 nivel: basico
 resumen: "Toallitas, gel hidroalcohólico, bolsas de basura resistentes y un sistema de WC de emergencia. La higiene evita que una emergencia se convierta en un problema de salud."

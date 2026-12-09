@@ -22,6 +22,8 @@ productos: [petzl-actik-core, sangean-mmr-88, anker-zolo-20000, lifestraw-person
 comparativas: [linternas-frontales, radios-de-emergencia, powerbanks, filtros-de-agua]
 playbooks: [evacuacion, incendio-forestal, dana-inundacion, terremoto]
 faq:
+  - q: "¿Qué documentos y cuánto dinero meto en la mochila?"
+    a: "Copias del DNI y la tarjeta sanitaria en una funda estanca, tu <a href=\"/preparate/documentos-y-dinero/ficha-de-emergencia/\">ficha de emergencia</a> y parte del efectivo: el Banco de España recomienda tener entre 70 y 100 euros por persona (más en <a href=\"/preparate/documentos-y-dinero/cuanto-efectivo-tener-en-casa/\">cuánto efectivo tener en casa</a>). Para comida que aguante meses en el armario, mira la <a href=\"/imprescindibles/comida-larga-duracion/\">comida de larga duración</a>."
   - q: "¿Qué es el kit de 72 horas de la UE?"
     a: "En marzo de 2025 la Comisión Europea, en su Estrategia de Preparación de la Unión, animó a la población a tener provisiones esenciales para al menos 72 horas. Cada país concreta el contenido; la base común es agua, comida, luz, radio, botiquín, medicinas, documentos y efectivo."
   - q: "¿Cuánto debe pesar la mochila?"
@@ -45,4 +47,8 @@ Cerca de la salida, en un armario de la entrada o del dormitorio. Todos en casa 
 
 ## Para los niños
 
-Una mochila pequeña con su muda, un peluche o juego, una tarjeta con los teléfonos de los padres y algo de comida que les guste.
+Una mochila pequeña con su muda, un peluche o juego, una tarjeta con los teléfonos de los padres y algo de comida que les guste. Para hacer esa tarjeta, usa la plantilla de la [ficha de emergencia](/preparate/documentos-y-dinero/ficha-de-emergencia/).
+
+## Si no sabes por dónde empezar
+
+Tienes el plan completo, con lista de la compra ordenada por tiendas, en [tu kit básico en una tarde](/empieza-aqui/kit-basico-en-una-tarde/). Y la lista imprimible de la mochila en [descargas](/descargas/).

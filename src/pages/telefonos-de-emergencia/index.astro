@@ -11,15 +11,18 @@ const faq = [
   { q: '¿Qué diferencia hay entre el 112, el 091 y el 062?', a: 'El 112 es el número único de emergencias. El 091 es el de la Policía Nacional y el 062 el de la Guardia Civil. Ante una urgencia con riesgo para personas, llama primero al 112.' },
   { q: '¿Puedo llamar al 112 sin cobertura de mi operador o sin saldo?', a: 'Sí. El móvil intenta conectar con cualquier red disponible para las llamadas de emergencia, aunque no tengas saldo. Sin ninguna red a la vista, la llamada no sale: busca un punto con cobertura de cualquier operador.' },
   { q: '¿Qué número llamo por violencia de género o por una crisis emocional?', a: 'El <strong>016</strong> atiende la violencia de género (gratuito y no deja rastro en la factura) y el <strong>024</strong> es la línea de atención a la conducta suicida. Si hay peligro inmediato, llama al 112.' },
+  { q: '¿Cuál es el número de la ambulancia en España?', a: 'Llama al <strong>112</strong>: es gratuito, funciona en todo el país y activa la ambulancia. En algunas comunidades también existe el <strong>061</strong> de urgencias sanitarias, pero su funcionamiento depende de cada sistema autonómico; el 112 sirve siempre.' },
+  { q: '¿Para qué sirven el 092, el 080 y el 085?', a: 'El 092 es la Policía Local, y el 080 y el 085 son los bomberos de ámbito local o provincial. Dependen del municipio o la provincia, así que si dudas, llama al 112, que te pasa con el servicio que toque.' },
+  { q: '¿Cómo hago una lista de contactos de emergencia?', a: 'Apunta en papel el 112, los teléfonos de tu familia, del colegio, del trabajo, del centro de salud y de un contacto que viva fuera de tu zona, y decide quién avisa a quién. Te lo explicamos paso a paso, con plantilla, en la <a href="/preparate/documentos-y-dinero/ficha-de-emergencia/">ficha de emergencia</a>.' },
   { q: '¿Qué hago si se cae internet o no hay luz en una emergencia?', a: 'Las llamadas de voz y los SMS pueden seguir funcionando aunque no haya internet. Ten los números apuntados en papel y mira la <a href="/playbook/apagon/">guía de apagón</a> y la de <a href="/playbook/caida-mundial-de-internet/">caída de internet</a>.' },
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }];
 ---
-<Base title="Teléfonos de emergencia en España: 112, 091, 062 y más" description="Números de emergencia en España: 112, 091 (Policía Nacional), 062 (Guardia Civil), 016 y 024, y los de México, Colombia, Chile, Argentina y Perú. Qué decir al llamar." crumbs={crumbs} schema={schema}>
+<Base title="Números de emergencia en España: 112, ambulancia, 091, 062 y todos los demás" description="Todos los teléfonos de emergencia de España en una lista: 112, ambulancia (061), Policía Nacional 091, Guardia Civil 062, Policía Local 092, bomberos, 016, 024, 017 y Toxicología. Qué decir al llamar y lista en papel." crumbs={crumbs} schema={schema}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="phone" size={16} /> Teléfonos</p>
-    <h1>Teléfonos de emergencia</h1>
+    <h1>Teléfonos y números de emergencia en España</h1>
     <p class="lead">Apúntalos en papel y guárdalos con tu kit. Si no hay cobertura de tu operador, el 112 puede funcionar a través de otra red disponible.</p>
     <div class="big"><a href="tel:112"><strong>112</strong><span>Emergencias en España y en toda la Unión Europea. Gratuito, 24 horas.</span></a></div>
     <div class="tels">
@@ -28,6 +31,30 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       ))}
     </div>
     <div class="prose">
+      <h2>Todos los números de emergencia de España</h2>
+      <p>Ante cualquier emergencia con riesgo para personas, <strong>llama al 112</strong>. Es gratuito, funciona en todo el país y coordina ambulancias, bomberos y policía. Estos son los demás números cortos que conviene conocer:</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Número</th><th>Servicio</th><th>Ten en cuenta</th></tr></thead>
+        <tbody>
+          <tr><td><strong>112</strong></td><td>Emergencias (todas)</td><td>Gratuito, 24 h, en toda España y la UE.</td></tr>
+          <tr><td><strong>061</strong></td><td>Urgencias sanitarias (ambulancia)</td><td>Depende de cada comunidad; el 112 sirve siempre.</td></tr>
+          <tr><td><strong>091</strong></td><td>Policía Nacional</td><td>24 h.</td></tr>
+          <tr><td><strong>062</strong></td><td>Guardia Civil</td><td>24 h, todos los días del año.</td></tr>
+          <tr><td><strong>092</strong></td><td>Policía Local</td><td>Según el municipio.</td></tr>
+          <tr><td><strong>080 / 085</strong></td><td>Bomberos (local / provincial)</td><td>Según el territorio; si dudas, 112.</td></tr>
+          <tr><td><strong>016</strong></td><td>Violencia contra las mujeres</td><td>Gratuito y confidencial.</td></tr>
+          <tr><td><strong>024</strong></td><td>Riesgo de conducta suicida</td><td>Gratuito, confidencial, 24 h.</td></tr>
+          <tr><td><strong>017</strong></td><td>Ciberseguridad (INCIBE)</td><td>Gratuito y confidencial, de 8:00 a 23:00.</td></tr>
+          <tr><td><strong>018</strong></td><td>Víctimas de siniestros de tráfico (DGT)</td><td>Ayuda después del accidente; para avisar de uno, 112.</td></tr>
+          <tr><td><strong>900 20 20 10</strong></td><td>Fundación ANAR (niños y adolescentes)</td><td>Ayuda a menores en riesgo.</td></tr>
+          <tr><td><strong>91 562 04 20</strong></td><td>Servicio de Información Toxicológica</td><td>Intoxicaciones (también por monóxido de carbono).</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted small">El 061, el 080, el 085 y el 092 dependen de tu comunidad, provincia o municipio. Busca los de tu zona y apúntalos junto a los demás.</p>
+
+      <h2>Tu lista de contactos de emergencia, en papel</h2>
+      <p>Si se va la luz o el móvil se queda sin batería, no recordarás los números de nadie. Haz una lista con el 112, los teléfonos de tu familia, del colegio, del trabajo, del centro de salud y de <strong>un contacto que viva fuera de tu zona</strong>, y guárdala en la cartera y en la <a href="/preparate/mochila-72h/">mochila de emergencia</a>. Tienes una plantilla y cómo organizar la cadena de llamadas en la <a href="/preparate/documentos-y-dinero/ficha-de-emergencia/">ficha de emergencia</a>, y el plan de comunicación familiar en <a href="/preparate/comunicaciones/">comunicaciones</a>.</p>
+
       <h2>Qué decir cuando llamas al 112</h2>
       <ol>
         <li><strong>Dónde estás:</strong> dirección, kilómetro o referencias visibles.</li>
@@ -41,7 +68,7 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
       <p class="muted small">Los números pueden cambiar. Verifica siempre con las autoridades de tu país. Si encuentras un error, <a href="/sobre-nosotros/#contacto">avísanos</a>.</p>
     </div>
     <Faq items={faq} />
-    <Sources items={[{ nombre: 'Comisión Europea: el número europeo de emergencia 112', url: 'https://digital-strategy.ec.europa.eu/es/policies/112' }, { nombre: 'Protección Civil: ES-Alert (Public Warning System)', url: 'https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system' }]} updated={new Date('2026-11-22')} />
+    <Sources items={[{ nombre: 'Comisión Europea: el número europeo de emergencia 112', url: 'https://digital-strategy.ec.europa.eu/es/policies/112' }, { nombre: 'Protección Civil: ES-Alert (Public Warning System)', url: 'https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system' }, { nombre: 'Guardia Civil: atención al ciudadano (062)', url: 'https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/' }, { nombre: 'INCIBE: Tu Ayuda en Ciberseguridad (017)', url: 'https://www.incibe.es/linea-de-ayuda-en-ciberseguridad' }, { nombre: 'ADSLZone (ago. 2026): para qué sirve cada número corto en España', url: 'https://www.adslzone.net/noticias/operadores/numeros-cortos-espana-significan/' }, { nombre: 'Fundación ANAR', url: 'https://www.anar.org/' }]} updated={new Date('2026-12-10')} />
   </section>
 </Base>
 <style>
@@ -53,4 +80,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
   .tel h2{font-size:var(--size-lg);margin:0}
   .num{font:700 var(--size-2xl)/1.2 var(--font-heading);color:var(--color-playbook-text);margin:.1em 0}
   .tel p{margin:0}
+  .tbl{overflow-x:auto}
+  .tbl table{width:100%;border-collapse:collapse;font-size:var(--size-sm)}
+  .tbl th,.tbl td{border-bottom:1px solid var(--color-border);padding:.5em .6em;text-align:left;vertical-align:top}
+  .tbl td:first-child{white-space:nowrap}
 </style>

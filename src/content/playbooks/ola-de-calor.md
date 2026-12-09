@@ -71,6 +71,8 @@ categorias: [refugio-y-temperatura, agua, familia, salud-y-botiquin]
 comparativas: [estaciones-de-energia-portatiles]
 latam: "Las olas de calor afectan cada vez más a México, Argentina, Paraguay y el norte de Chile. Las pautas son las mismas; consulta los avisos del servicio meteorológico de tu país."
 faq:
+  - q: "¿Qué comida aguanta el calor sin nevera?"
+    a: "Conservas, legumbres en bote, frutos secos, fruta entera, pan tostado y embutidos y quesos curados. Lo cocinado o con mayonesa no debe pasar más de 2 horas fuera del frío, y menos con calor. Tienes la lista en <a href=\"/preparate/alimentos/comida-sin-nevera/\">comida sin nevera</a>."
   - q: "¿A partir de qué temperatura es peligrosa una ola de calor?"
     a: "Depende de la zona y de la persona. Los umbrales de aviso cambian en cada provincia según lo habitual allí. Las personas mayores, los bebés, las embarazadas y quienes tienen enfermedades crónicas tienen más riesgo con temperaturas menores."
   - q: "¿Qué diferencia hay entre golpe de calor y agotamiento por calor?"

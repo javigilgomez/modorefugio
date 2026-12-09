@@ -1,5 +1,5 @@
 ---
-title: "Luz y energía para un apagón: lo básico (linternas, pilas y powerbank)"
+title: "Luz y batería para un apagón: linternas, pilas y powerbank (lista básica)"
 description: "Qué necesitas para tener luz y batería en un apagón: linternas, frontales, pilas, powerbank y radio. Lista básica, cantidades y errores habituales."
 categoria: energia-y-luz
 nivel: basico
@@ -19,11 +19,13 @@ playbooks: [apagon, caida-mundial-de-internet, ola-de-frio, terremoto]
 faq:
   - q: "¿Cuántas cargas de móvil da un powerbank de 20.000 mAh?"
     a: "Depende del móvil y de las pérdidas de conversión, pero como orientación, unas 3 o 4 cargas completas de un smartphone actual."
+  - q: "¿Qué batería es mejor para un apagón?"
+    a: "Para el móvil y una linterna, un powerbank de 20.000 mAh. Para el router, luces y un portátil, una estación de energía portátil de unos 250-300 Wh. Para una nevera o un aparato médico, una estación grande y conviene calcular el consumo con la <a href=\"/herramientas/calculadora-bateria/\">calculadora de batería</a>."
   - q: "¿Son mejores las pilas alcalinas o las de litio para emergencias?"
     a: "Las de litio aguantan más años guardadas, funcionan mejor con frío y pesan menos, pero son más caras. Las alcalinas sirven si las revisas y renuevas. Nunca guardes pilas dentro de los aparatos durante años: pueden sulfatarse."
 fuentes:
   - { nombre: "112 Andalucía: recomendaciones ante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## Linternas, no velas
@@ -35,6 +37,18 @@ Protección Civil y los servicios de emergencia insisten: durante un apagón, **
 - Una linterna en la **mesilla** de cada dormitorio.
 - Una en la **cocina** y otra en la **entrada**.
 - Todo lo demás, en una caja de «apagón» siempre en el mismo sitio, que todos en casa conozcan.
+
+## Qué batería tener para un apagón
+
+Depende de lo que quieras mantener encendido:
+
+| Necesidad | Batería | Para qué da |
+|---|---|---|
+| Móvil y linterna recargable, 1-2 días | [Powerbank de 20.000 mAh](/imprescindibles/powerbanks/) | Unas 3-4 cargas de móvil |
+| Router, móviles, luces LED y portátil, 1 día | [Estación de energía pequeña (250-300 Wh)](/imprescindibles/estaciones-de-energia-portatiles/) | Varias horas de router y cargas de móvil |
+| Nevera, CPAP o aparatos médicos | Estación de 1.000 Wh o más, con panel solar | Calcula antes el consumo real |
+
+Si quieres saber cuántas horas te dura cada aparato con una batería concreta, usa la [calculadora de batería](/herramientas/calculadora-bateria/). Y si en casa alguien depende de un aparato eléctrico, revisa también [niños, mayores y dependientes](/preparate/familia/).
 
 ## El error más común
 

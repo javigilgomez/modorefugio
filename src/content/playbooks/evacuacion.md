@@ -64,6 +64,9 @@ prepara:
     - "Copias digitales cifradas de documentos"
 categorias: [mochila-72h, documentos-y-dinero, mascotas, familia]
 comparativas: [linternas-frontales, powerbanks, filtros-de-agua]
+faq:
+  - q: "¿Qué papeles me llevo si tengo que evacuar?"
+    a: "La funda con copias del DNI, tarjeta sanitaria, pólizas y recetas, el efectivo y la ficha de emergencia de cada persona, con sus datos médicos y contactos. Tienes plantilla en la <a href=\"/preparate/documentos-y-dinero/ficha-de-emergencia/\">ficha de emergencia</a>."
 fuentes:
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
   - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }

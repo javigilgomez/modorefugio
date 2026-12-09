@@ -19,6 +19,8 @@ checklist:
 comparativas: []
 playbooks: [pandemia, terremoto, ola-de-calor, evacuacion]
 faq:
+  - q: "¿Dónde apunto mis alergias y mi medicación para una emergencia?"
+    a: "En una ficha de emergencia en papel que lleves en la cartera, y en los datos médicos del móvil, visibles sin desbloquearlo. Te explicamos cómo en la <a href=\"/preparate/documentos-y-dinero/ficha-de-emergencia/\">ficha de emergencia</a>."
   - q: "¿Cuánta medicación debo tener de reserva?"
     a: "Como mínimo, la necesaria para una semana. Habla con tu médico o tu farmacéutico: te dirán cómo organizarlo según tu tratamiento y si hay medicamentos que requieren conservación especial."
   - q: "¿Qué hago con los medicamentos que van en nevera si se va la luz?"

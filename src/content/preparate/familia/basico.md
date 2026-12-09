@@ -15,6 +15,8 @@ checklist:
 comparativas: [estaciones-de-energia-portatiles]
 playbooks: [apagon, ola-de-calor, ola-de-frio, evacuacion]
 faq:
+  - q: "¿Qué datos debe llevar encima un niño o una persona mayor por si se pierde?"
+    a: "Una tarjeta con su nombre, dos teléfonos de contacto, alergias y medicación, en la mochila del colegio o en la cartera. Te lo explicamos con plantilla en la <a href=\"/preparate/documentos-y-dinero/ficha-de-emergencia/\">ficha de emergencia</a>."
   - q: "¿Cómo explico una emergencia a los niños?"
     a: "Con calma, verdad y adaptada a su edad. Dales tareas (encargado de las linternas, de la radio) y mantened rutinas. Los niños imitan el nivel de estrés de los adultos."
 fuentes:

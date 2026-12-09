@@ -65,6 +65,8 @@ prepara:
 categorias: [comunicaciones, documentos-y-dinero, energia-y-luz, familia]
 comparativas: [radios-de-emergencia, powerbanks]
 faq:
+  - q: "¿Puedo pagar si se cae internet?"
+    a: "Con tarjeta, probablemente no, ni con el móvil. Ten efectivo en casa: el Banco de España recomienda de 70 a 100 euros por persona. Te contamos cómo guardarlo en <a href=\"/preparate/documentos-y-dinero/cuanto-efectivo-tener-en-casa/\">cuánto efectivo tener en casa</a>."
   - q: "¿Funciona el ES-Alert si no tengo datos?"
     a: "Sí. ES-Alert usa la tecnología de difusión celular (cell broadcast), que no necesita datos ni apps. Basta con que el móvil esté encendido y con algo de cobertura."
   - q: "¿Qué es PMR446?"

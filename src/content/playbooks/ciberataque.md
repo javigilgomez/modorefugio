@@ -70,6 +70,8 @@ prepara:
     - "Copia en papel de los códigos de recuperación"
 categorias: [documentos-y-dinero, comunicaciones]
 faq:
+  - q: "¿Qué hago si un ciberataque bloquea mi banco o los pagos con tarjeta?"
+    a: "Usa efectivo para lo básico mientras dure: por eso conviene tener en casa entre 70 y 100 euros por persona, como recomienda el Banco de España. Más en <a href=\"/preparate/documentos-y-dinero/cuanto-efectivo-tener-en-casa/\">cuánto efectivo tener en casa</a>."
   - q: "¿Qué es el 017?"
     a: "Es la línea gratuita y confidencial de Tu Ayuda en Ciberseguridad del INCIBE (Instituto Nacional de Ciberseguridad). Atiende a particulares, empresas y menores con problemas de ciberseguridad."
   - q: "¿Debo apagar el ordenador si tiene ransomware?"

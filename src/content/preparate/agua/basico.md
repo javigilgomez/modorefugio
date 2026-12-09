@@ -35,11 +35,13 @@ actualizado: 2026-11-22
 
 Puedes pasar días sin comer, pero no sin beber. Y el agua es lo primero que se acaba en las tiendas cuando hay un aviso. En un apagón, además, muchos edificios dejan de recibir agua en los pisos altos porque las bombas son eléctricas.
 
-## Dónde guardarla
+## Dónde guardar el agua embotellada
 
 - En un lugar **fresco, oscuro y lejos de productos químicos** (lejía, gasolina, pinturas): el plástico puede absorber olores.
 - Mejor repartida en dos sitios (por ejemplo, despensa y trastero) que toda junta.
 - Las garrafas de 5–8 litros son el término medio: se transportan bien y ocupan poco.
+
+Tienes los detalles (formatos, cuánto dura y cuándo pasar a bidones) en la guía de [cómo almacenar agua embotellada](/imprescindibles/almacenar-agua/). Si quieres el número exacto para tu casa, usa la [calculadora de agua y comida](/herramientas/calculadora-agua-comida/).
 
 ## El truco de la rotación
 

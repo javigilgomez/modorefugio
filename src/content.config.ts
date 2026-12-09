@@ -71,4 +71,24 @@ const equipo = defineCollection({
   }),
 });
 
-export const collections = { playbooks, preparate, equipo };
+// Guías a fondo dentro de una categoría de Prepárate: /preparate/<categoria>/<slug>/
+const guias = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/guias' }),
+  schema: z.object({
+    title: z.string(), // <title> SEO
+    h1: z.string(),
+    description: z.string(),
+    categoria: z.string(),
+    photo: z.string().optional(),
+    resumen: z.string(), // entradilla bajo el H1
+    clave: z.array(z.string()).min(3).max(6), // "Lo esencial" (3-6 puntos)
+    productos: z.array(z.string()).default([]),
+    playbooks: z.array(z.string()).default([]),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    fuentes: z.array(fuente).default([]),
+    publicado: z.coerce.date(),
+    actualizado: z.coerce.date(),
+  }),
+});
+
+export const collections = { playbooks, preparate, equipo, guias };

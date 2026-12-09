@@ -8,6 +8,7 @@ import CategoryCard from '../../components/CategoryCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import { CATEGORIAS } from '../../data/categorias';
 const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.data.orden);
+const guias = (await getCollection('guias')).sort((a, b) => b.data.publicado.getTime() - a.data.publicado.getTime());
 const crumbs = [{ name: 'Prepárate', href: '/preparate/' }];
 ---
 <Base title="Prepárate: listas básicas, avanzadas y Prepper para cualquier emergencia" description="Cómo prepararte paso a paso en 12 categorías (agua, alimentos, energía, botiquín, mochila 72 h…) con nivel básico para todos, avanzado para más autonomía y Prepper para quien quiere ir a por todas." crumbs={crumbs}>
@@ -29,6 +30,16 @@ const crumbs = [{ name: 'Prepárate', href: '/preparate/' }];
     <h2 class="t">Por categoría</h2>
     <div class="grid grid--4">{CATEGORIAS.map((c) => <CategoryCard c={c} />)}</div>
   </section>
+  {guias.length > 0 && (
+    <section class="container section--tight" id="guias">
+      <h2 class="t">Guías a fondo</h2>
+      <div class="guias">
+        {guias.map((g) => (
+          <a class="guia" href={`/preparate/${g.data.categoria}/${g.id}/`}><strong>{g.data.h1}</strong><small>{g.data.description}</small></a>
+        ))}
+      </div>
+    </section>
+  )}
   <section class="section section--subtle" id="por-riesgo">
     <div class="container">
       <p class="eyebrow"><Icon name="target" size={16} /> Por riesgo</p>
@@ -58,6 +69,11 @@ const crumbs = [{ name: 'Prepárate', href: '/preparate/' }];
   <Newsletter />
 </Base>
 <style>
+  .guias{display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+  .guia{display:block;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:var(--space-4) var(--space-5);text-decoration:none;color:inherit}
+  .guia strong{display:block;color:var(--color-heading)}
+  .guia small{display:block;color:var(--color-text-muted);margin-top:.3em}
+  .guia:hover{border-color:var(--color-secondary)}
   .legend{display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:var(--space-2) 0 var(--space-10)}
   .legend > div{background:var(--color-surface);border-radius:var(--radius-md);padding:var(--space-5);border:1px solid var(--color-border)}
   .legend__b{border-left:5px solid var(--color-basic)!important}

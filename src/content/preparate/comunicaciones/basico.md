@@ -1,5 +1,5 @@
 ---
-title: "Radio y comunicaciones en emergencias: plan familiar (nivel básico)"
+title: "Comunicaciones en emergencias: radio, walkies y cadena de llamadas"
 description: "Cómo informarte y hablar por radio o contactar con tu familia si falla la luz, internet o el móvil: radio de emergencia, walkies, plan en papel, ES-Alert y buenas prácticas."
 categoria: comunicaciones
 nivel: basico
@@ -21,11 +21,15 @@ faq:
     a: "Los móviles intentan conectar con cualquier red disponible para las llamadas de emergencia. Si hay cobertura de otro operador, es probable que la llamada al 112 entre."
   - q: "¿Qué radiocomunicaciones puedo usar en una emergencia sin licencia?"
     a: "Los walkie-talkies PMR446 (446 MHz, potencia máxima de 0,5 W) se pueden usar en la UE sin licencia y sirven para hablar con la familia o el vecindario a corta distancia: unos pocos kilómetros en campo abierto y bastante menos en ciudad. Para ir más lejos hace falta ser radioaficionado, con su habilitación correspondiente."
+  - q: "¿Qué es una cadena de llamadas en un plan de emergencias?"
+    a: "Un orden acordado de quién avisa a quién. Lo más eficaz en familia es que todos informen a un contacto que vive fuera de la zona afectada y que esa persona reparta la información, en lugar de llamarse todos entre sí."
   - q: "¿Cómo hablo por radio con un walkie?"
     a: "Acuerda antes canal y frecuencia, pulsa el botón de hablar, espera un segundo y habla claro y breve; al terminar, suelta y di «cambio». Una persona habla cada vez. Si necesitas una radio para escuchar información oficial sin electricidad, mira la <a href=\"/imprescindibles/radios-de-emergencia/\">comparativa de radios de emergencia</a>."
 fuentes:
+  - { nombre: "Protección Civil: REMER (Red de Radio de Emergencia)", url: "https://www.proteccioncivil.es/coordinacion/redes/remer" }
+  - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
   - { nombre: "Protección Civil: ES-Alert", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
-actualizado: 2026-11-22
+actualizado: 2026-12-10
 ---
 
 ## El plan familiar en una hoja
@@ -37,6 +41,32 @@ Escribe en una tarjeta para cada miembro de la familia:
 3. Un **contacto fuera de la ciudad** al que todos avisarán.
 4. Quién recoge a los niños del colegio y quién se ocupa de los mayores.
 5. Una regla para cuando no haya forma de comunicarse: «si no sabemos nada en 2 horas, nos vemos en…».
+
+Tienes una plantilla para copiar, con datos médicos y dónde guardar cada copia, en la [ficha de emergencia](/preparate/documentos-y-dinero/ficha-de-emergencia/). Y la lista de todos los [números de emergencia de España](/telefonos-de-emergencia/) para apuntarlos en la misma hoja.
+
+## La cadena de llamadas del plan de emergencias
+
+Una cadena de llamadas es un orden acordado de **quién avisa a quién**, para que nadie llame a todo el mundo a la vez y la red no se sature más:
+
+1. Cada persona **avisa primero al contacto que vive fuera de la zona** (un SMS basta: «Estoy bien, en casa de Marta»).
+2. Ese contacto **centraliza** la información y responde a quien pregunte.
+3. Si alguien no da señales en el plazo acordado, el contacto avisa a la siguiente persona de la lista (un vecino, el colegio) y, si hay riesgo, al 112.
+4. Escribe la cadena en el plan, con nombres y teléfonos, y repasadla una vez al año.
+
+En empresas y comunidades de vecinos funciona igual: cada responsable avisa a un número pequeño de personas, y estas a las siguientes.
+
+## Cómo hablar por radio: 6 reglas básicas
+
+Con un walkie PMR446 o una emisora, la diferencia entre entenderse o no está en el método:
+
+1. **Acordad antes** canal, subcanal y una hora fija para escuchar (por ejemplo, a en punto durante 5 minutos), así ahorráis batería.
+2. **Escucha antes de hablar** para no pisar a nadie.
+3. **Pulsa, espera un segundo y habla**: si hablas a la vez que pulsas, se corta la primera palabra.
+4. **Mensajes cortos**: quién llama a quién, qué pasa y qué necesitas. «Casa a Luis. Estamos bien. Sin luz. Ven por la calle de arriba. Cambio».
+5. **Di «cambio»** al terminar cada mensaje y «corto» al acabar la conversación.
+6. **Deletrea** nombres y direcciones si hay ruido, y repite los números cifra a cifra.
+
+En España, Protección Civil cuenta además con la REMER, una red de radioaficionados voluntarios que apoya las comunicaciones cuando fallan las redes habituales.
 
 ## Buenas prácticas en una emergencia
 
