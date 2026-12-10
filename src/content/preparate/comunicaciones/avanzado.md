@@ -33,4 +33,6 @@ actualizado: 2026-11-22
 
 ## Practica antes
 
+Si nunca has usado uno, empieza por nuestra [guía de cómo usar un walkie-talkie en una emergencia](/preparate/comunicaciones/como-usar-walkie-talkie-emergencia/).
+
 Haz una prueba al año: un sábado sin móvil, coordinándoos solo con walkies y el plan en papel. Descubriréis enseguida qué falla.

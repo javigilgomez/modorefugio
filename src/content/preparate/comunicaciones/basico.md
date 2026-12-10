@@ -57,7 +57,7 @@ En empresas y comunidades de vecinos funciona igual: cada responsable avisa a un
 
 ## Cómo hablar por radio: 6 reglas básicas
 
-Con un walkie PMR446 o una emisora, la diferencia entre entenderse o no está en el método:
+Con un walkie PMR446 o una emisora, la diferencia entre entenderse o no está en el método (tienes la [guía completa para usar un walkie-talkie](/preparate/comunicaciones/como-usar-walkie-talkie-emergencia/)):
 
 1. **Acordad antes** canal, subcanal y una hora fija para escuchar (por ejemplo, a en punto durante 5 minutos), así ahorráis batería.
 2. **Escucha antes de hablar** para no pisar a nadie.

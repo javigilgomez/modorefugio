@@ -301,6 +301,16 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'El capricho para quien arregla cosas, acampa o conduce mucho.',
     amazonQuery: 'Leatherman Wingman multiherramienta', asin: 'B079ZXQ6RH', fuente: 'https://www.amazon.es/dp/B079ZXQ6RH',
   },
+  // ---------- Walkie-talkies ----------
+  {
+    id: 'midland-xt60', nombre: 'Midland XT60 (pack de 2 walkie-talkies)', marca: 'Midland', tipo: 'Walkie-talkie', nivel: 'basico',
+    resumen: 'Pack de dos walkies sin licencia con canales PMR446 y LPD: un buen punto de partida para que la familia se comunique sin móvil a corta distancia.',
+    specs: [['Canales', '93 (24 PMR446 + 69 LPD)'], ['Licencia', 'No necesaria (PMR446)'], ['Contenido', '2 equipos']],
+    pros: ['Se vende en pack de dos, listo para usar', 'Uso libre en la UE en los canales PMR446', 'Manejo sencillo para niños y mayores'],
+    contras: ['Alcance corto: unos pocos km en campo abierto y mucho menos en ciudad', 'Los canales LPD tienen reglas distintas según el país: usa los PMR446'],
+    idealPara: 'Familias que quieren coordinarse en un edificio, un barrio o una evacuación sin depender de la red móvil.',
+    amazonQuery: 'Midland XT60 walkie talkie PMR446', asin: 'B06WP384DF', fuente: 'https://www.amazon.es/dp/B06WP384DF',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -331,6 +341,7 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Pedernal de supervivencia': { key: 'prod-feuerstahl', alt: 'Pedernal de supervivencia genérico, sin marca' },
   'Navaja multiusos': { key: 'prod-navaja', alt: 'Navaja multiusos genérica, sin marca' },
   'Multiherramienta': { key: 'prod-multitool', alt: 'Multiherramienta genérica, sin marca' },
+  'Walkie-talkie': { key: 'prod-walkie', alt: 'Dos walkie-talkies genéricos, sin marca' },
   'Comida de emergencia': { key: 'prod-comida', alt: 'Raciones de comida de emergencia en envase genérico' },
 };
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
