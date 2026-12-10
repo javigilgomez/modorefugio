@@ -4,6 +4,7 @@ import Base from '../../../../layouts/Base.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import Photo from '../../../../components/Photo.astro';
 import Icon from '../../../../components/Icon.astro';
+import NivelBadge from '../../../../components/NivelBadge.astro';
 import ProductBox from '../../../../components/ProductBox.astro';
 import AffiliateNote from '../../../../components/AffiliateNote.astro';
 import Faq from '../../../../components/Faq.astro';
@@ -36,12 +37,14 @@ const schema = [
     <div class="container phero__inner">
       <Breadcrumbs items={crumbs} />
       <p class="eyebrow"><Icon name={cat.icon} size={16} /> Prepárate · {cat.nombre} · Guía</p>
+      {d.nivel && <p class="nivel-row"><NivelBadge nivel={d.nivel} /></p>}
       <h1>{d.h1}</h1>
       <p class="lead">{d.resumen}</p>
+      {d.nivel && d.nivelNota && <p class="nivel-note" set:html={d.nivelNota} />}
     </div>
   </section>
   <div class="container container--narrow section--tight">
-    <section class="clave">
+    <section class:list={['clave', { 'clave--prep': d.nivel === 'prepper' }]}>
       <h2><Icon name="list-checks" size={20} /> Lo esencial</h2>
       <ul>{d.clave.map((c) => <li set:html={c} />)}</ul>
     </section>
@@ -77,7 +80,11 @@ const schema = [
   <Newsletter />
 </Base>
 <style>
+  .nivel-row{margin:0 0 var(--space-3)}
+  .nivel-note{max-width:62ch;margin:var(--space-4) 0 0;padding:.6em .9em;border-left:4px solid var(--color-prepper);background:rgba(255,255,255,.1);border-radius:0 var(--radius-md) var(--radius-md) 0;color:rgba(250,247,240,.95);font-size:var(--size-sm)}
+  .nivel-note :global(a){color:#fff;text-decoration:underline}
   .clave{background:var(--color-surface);border:1px solid var(--color-border);border-top:6px solid var(--color-basic);border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);box-shadow:var(--shadow-md);margin:calc(-1 * var(--space-12)) 0 var(--space-8);position:relative}
+  .clave--prep{border-top-color:var(--color-prepper)}
   .clave h2{display:flex;gap:.4em;align-items:center;margin:0 0 .5em;font-size:var(--size-lg)}
   .clave ul{margin:0;padding-left:1.2em}
   .clave li{margin:.35em 0}
@@ -86,6 +93,6 @@ const schema = [
   .more ul{list-style:none;padding:0;display:grid;gap:var(--space-2)}
   .more a{display:flex;gap:.5em;align-items:center}
   .phero .phero__inner{padding-bottom:calc(var(--space-12) + var(--space-8))}
-  .prose :global(table){width:100%;border-collapse:collapse;font-size:var(--size-sm)}
+  .prose :global(table){display:block;max-width:100%;overflow-x:auto;width:100%;border-collapse:collapse;font-size:var(--size-sm)}
   .prose :global(th),.prose :global(td){border-bottom:1px solid var(--color-border);padding:.5em .6em;text-align:left;vertical-align:top}
 </style>

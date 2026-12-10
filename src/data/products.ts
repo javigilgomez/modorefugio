@@ -311,6 +311,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Familias que quieren coordinarse en un edificio, un barrio o una evacuación sin depender de la red móvil.',
     amazonQuery: 'Midland XT60 walkie talkie PMR446', asin: 'B06WP384DF', fuente: 'https://www.amazon.es/dp/B06WP384DF',
   },
+  // ---------- Despensa de larga duración (conservas) ----------
+  {
+    id: 'fackelmann-soft-abrelatas', nombre: 'Fackelmann Soft abrelatas manual', marca: 'Fackelmann', tipo: 'Abrelatas manual', nivel: 'basico',
+    resumen: 'Abrelatas manual de doble mango con filo de acero cromado: no necesita electricidad y funciona con latas de cualquier tamaño.',
+    specs: [['Tipo', 'Manual, doble mango'], ['Material', 'Acero cromado, polipropileno y elastómero'], ['Medidas', '19 × 6,5 cm']],
+    pros: ['Sin electricidad ni pilas', 'Mango antideslizante', 'Barato: compra uno de repuesto'],
+    contras: ['Es un modelo de cocina: con uso intensivo el filo se desgasta', 'Lávalo a mano y sécalo para que no se oxide'],
+    idealPara: 'Una despensa con 200 latas: un abrelatas roto es un problema serio. Ten dos.',
+    amazonQuery: 'abrelatas manual Fackelmann Soft', asin: 'B0086UDNPU', fuente: 'https://www.amazon.es/dp/B0086UDNPU',
+  },
+  {
+    id: 'fixedbyu-cubo-30l', nombre: 'FixedByU cubo hermético de 30 L (PP, apto alimentos)', marca: 'FixedByU', tipo: 'Cubo de almacenaje alimentario', nivel: 'avanzado',
+    resumen: 'Cubo de polipropileno de unos 30 L con tapa hermética y apilable, para guardar arroz, pasta, harina o avena a salvo de humedad y plagas.',
+    specs: [['Capacidad', '30 L (31,5 L según el fabricante)'], ['Material', 'Polipropileno (PP) de uso alimentario'], ['Cierre', 'Tapa hermética con sello, apilable']],
+    pros: ['Cierre hermético contra humedad y bichos', 'Apilable', 'Caben del orden de 20 kg de arroz (aprox.)'],
+    contras: ['Vacío es ligero pero lleno de arroz pesa más de 20 kg', 'Si guardas legumbres o harina, añade antes un sobre secante y no abras a menudo'],
+    idealPara: 'Pasar el arroz, la pasta y la harina del saco de papel a un envase que aguante años.',
+    amazonQuery: 'cubo hermético 30 litros alimentos FixedByU', asin: 'B0DB2CPB3H', fuente: 'https://www.amazon.es/dp/B0DB2CPB3H',
+  },
+  {
+    id: 'organizador-latas-fifo', nombre: 'Organizador de latas de despensa de 3 niveles (rampa FIFO)', marca: 'Genérico', tipo: 'Organizador de latas', nivel: 'avanzado',
+    resumen: 'Bandejas inclinadas y apilables: cargas las latas por detrás y salen por delante, así la más antigua se usa primero (FIFO) sin remover nada.',
+    specs: [['Formato', '3 filas × 6 niveles, modular'], ['Latas', 'Estándar, hasta 11,5 cm de alto'], ['Montaje', 'Sin herramientas']],
+    pros: ['Rotación FIFO automática', 'Se ve de un vistazo qué queda', 'Modular y apilable'],
+    contras: ['No admite latas altas (más de 11,5 cm)', 'Plástico: no es para guardar cientos de latas en un solo módulo'],
+    idealPara: 'La cocina o despensa donde guardas la capa de conservas que consumes a diario.',
+    amazonQuery: 'organizador latas despensa FIFO', asin: 'B0FJFQVYC1', fuente: 'https://www.amazon.es/dp/B0FJFQVYC1',
+  },
+  {
+    id: 'multicentrum-adultos', nombre: 'Multicentrum Adultos y Adolescentes (90 comprimidos)', marca: 'Multicentrum', tipo: 'Multivitamínico', nivel: 'avanzado',
+    resumen: 'Multivitamínico y multimineral con vitaminas A, C, D, B2, B3, B5, B6 y B12 y minerales como calcio, magnesio, hierro y selenio.',
+    specs: [['Formato', '90 comprimidos (unos 3 meses con una al día)'], ['Contiene', 'Vitaminas A, B, C y D; calcio, magnesio, hierro, selenio, zinc'], ['Sin', 'Lactosa ni gluten (según el fabricante)']],
+    pros: ['Tapa la vitamina C y la D que faltan en una despensa de conservas', 'Pastillas pequeñas y estables en seco'],
+    contras: ['No sustituye a una dieta variada', 'Revisa la caducidad y rota los botes; para 6 meses necesitas dos'],
+    idealPara: 'Un seguro barato frente a las carencias típicas de una dieta de conservas.',
+    amazonQuery: 'Multicentrum adultos 90 comprimidos', asin: 'B00W3RDLMC', fuente: 'https://www.amazon.es/dp/B00W3RDLMC',
+  },
+  {
+    id: 'leche-polvo-entera-1kg', nombre: 'Central Lechera Asturiana leche en polvo entera (1 kg)', marca: 'Central Lechera Asturiana', tipo: 'Leche en polvo', nivel: 'avanzado',
+    resumen: 'Leche entera en polvo en bolsa de 1 kg: calcio, proteína y calorías que duran meses sin nevera, para tomar, cocinar o hacer papillas.',
+    specs: [['Formato', 'Bolsa de 1 kg'], ['Tipo', 'Leche en polvo entera'], ['Uso', 'Se reconstituye con agua potable']],
+    pros: ['Calcio y proteína para meses', 'Ocupa poco espacio', 'Sirve para cocinar y para café o cacao'],
+    contras: ['Una vez abierta se humedece: pásala a un bote hermético', 'Necesita agua potable para reconstituirse'],
+    idealPara: 'El lácteo de la despensa larga: una persona consume unos 40-45 g al día, unos 8 kg en 6 meses.',
+    amazonQuery: 'leche en polvo entera 1 kg Central Lechera Asturiana', asin: 'B00XA5FJ9E', fuente: 'https://www.amazon.es/dp/B00XA5FJ9E',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -344,6 +390,14 @@ export const TIPO_PHOTO: Record<string, { key: string; alt: string }> = {
   'Walkie-talkie': { key: 'prod-walkie', alt: 'Dos walkie-talkies genéricos, sin marca' },
   'Comida de emergencia': { key: 'prod-comida', alt: 'Raciones de comida de emergencia en envase genérico' },
 };
+// Tipos de la despensa de conservas: sin ilustración propia todavía; usan la caja genérica con un texto alternativo propio.
+Object.assign(TIPO_PHOTO, {
+  'Abrelatas manual': { key: 'prod-generico', alt: 'Abrelatas manual genérico, ilustración sin marca' },
+  'Cubo de almacenaje alimentario': { key: 'prod-generico', alt: 'Cubo hermético para alimentos, ilustración sin marca' },
+  'Organizador de latas': { key: 'prod-generico', alt: 'Organizador de latas de despensa, ilustración sin marca' },
+  'Multivitamínico': { key: 'prod-generico', alt: 'Multivitamínico en comprimidos, ilustración sin marca' },
+  'Leche en polvo': { key: 'prod-generico', alt: 'Leche en polvo en bolsa, ilustración sin marca' },
+});
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
 const tiposSinFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);
 if (tiposSinFoto.length) {

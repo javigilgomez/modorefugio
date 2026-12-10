@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
+import NivelBadge from '../../components/NivelBadge.astro';
 import Photo from '../../components/Photo.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
@@ -35,7 +36,7 @@ const crumbs = [{ name: 'Prepárate', href: '/preparate/' }];
       <h2 class="t">Guías a fondo</h2>
       <div class="guias">
         {guias.map((g) => (
-          <a class="guia" href={`/preparate/${g.data.categoria}/${g.id}/`}><strong>{g.data.h1}</strong><small>{g.data.description}</small></a>
+          <a class="guia" href={`/preparate/${g.data.categoria}/${g.id}/`}>{g.data.nivel && <NivelBadge nivel={g.data.nivel} compact />}<strong>{g.data.h1}</strong><small>{g.data.description}</small></a>
         ))}
       </div>
     </section>

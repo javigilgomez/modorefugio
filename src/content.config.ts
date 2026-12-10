@@ -80,6 +80,8 @@ const guias = defineCollection({
     description: z.string(),
     categoria: z.string(),
     photo: z.string().optional(),
+    nivel: z.enum(['basico', 'avanzado', 'prepper']).optional(), // si se indica, la guía muestra la insignia de nivel junto al título
+    nivelNota: z.string().optional(), // frase bajo la entradilla que explica el nivel (HTML permitido)
     resumen: z.string(), // entradilla bajo el H1
     clave: z.array(z.string()).min(3).max(6), // "Lo esencial" (3-6 puntos)
     productos: z.array(z.string()).default([]),

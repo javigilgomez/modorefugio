@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Photo from './Photo.astro';
 import Icon from './Icon.astro';
+import NivelBadge from './NivelBadge.astro';
 import Checklist from './Checklist.astro';
 import ProductBox from './ProductBox.astro';
 import AffiliateNote from './AffiliateNote.astro';
@@ -81,7 +82,7 @@ const schema = [
         {guias.length > 0 && (
           <section class="guias">
             <h2>Guías a fondo de {cat.nombre.toLowerCase()}</h2>
-            <ul>{guias.map((g) => <li><a href={`${base}${g.id}/`}><strong>{g.data.h1}</strong></a><span>{g.data.description}</span></li>)}</ul>
+            <ul>{guias.map((g) => <li>{g.data.nivel && <NivelBadge nivel={g.data.nivel} compact />}<a href={`${base}${g.id}/`}><strong>{g.data.h1}</strong></a><span>{g.data.description}</span></li>)}</ul>
           </section>
         )}
 
