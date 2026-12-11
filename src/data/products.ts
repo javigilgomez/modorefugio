@@ -404,6 +404,52 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'Mantener cargada una estación de 250–1.000 Wh durante un apagón largo.',
     amazonQuery: 'ALLPOWERS SE100 placa solar 100W plegable', asin: 'B0FH24GTBX', fuente: 'https://www.amazon.es/dp/B0FH24GTBX',
   },
+  // ---------- Disco de supervivencia offline (guía 11-dic) ----------
+  {
+    id: 'sandisk-extreme-ssd-2tb', nombre: 'SanDisk Extreme Portable SSD 2 TB (USB-C, IP65)', marca: 'SanDisk', tipo: 'SSD externo resistente', nivel: 'avanzado',
+    resumen: 'SSD de bolsillo de 2 TB con carcasa resistente a salpicaduras y polvo (IP65) y caídas de hasta 3 m según el fabricante. Da para el disco principal de la guía con holgura para mapas, copias y un par de modelos de IA.',
+    specs: [['Capacidad', '2 TB'], ['Interfaz', 'USB-C'], ['Velocidad', 'Hasta 2.000 MB/s de lectura (fabricante)'], ['Resistencia', 'IP65 y caídas de hasta 3 m (fabricante)'], ['Cifrado', 'AES de 256 bits con contraseña']],
+    pros: ['Sin piezas móviles: aguanta golpes y vibraciones', 'Copiar y verificar una biblioteca grande es mucho más rápido que con un disco duro', 'Cifrado por contraseña para tu bóveda personal'],
+    contras: ['Un SSD guardado años sin corriente puede perder datos: hay que enchufarlo cada 6–12 meses', 'Más caro por TB que un disco duro'],
+    idealPara: 'El disco principal de la biblioteca offline de casa, para usar con el portátil y el móvil.',
+    amazonQuery: 'SanDisk Extreme Portable SSD 2TB', asin: 'B0GMX4CN7X', fuente: 'https://www.amazon.es/dp/B0GMX4CN7X', destacado: 'El disco principal',
+  },
+  {
+    id: 'wd-elements-2tb-usbc', nombre: 'WD Elements 2 TB disco duro portátil (USB-C)', marca: 'Western Digital', tipo: 'Disco duro externo', nivel: 'avanzado',
+    resumen: 'Disco duro mecánico de 2 TB con conexión USB-C. No es resistente por sí mismo, pero cuesta mucho menos por TB y sirve como segunda copia de la biblioteca que guardas en un cajón.',
+    specs: [['Capacidad', '2 TB'], ['Interfaz', 'USB-C (USB 2.0/3.0)'], ['Tipo', 'HDD mecánico de 2,5"'], ['Medidas', '15,2 × 10,4 × 4,1 cm'], ['Peso', '131 g']],
+    pros: ['Mucho más barato por TB', 'Un disco duro guardado no depende de la carga de celdas flash, así que aguanta mejor los años parado (si se mueve poco)', 'Buen segundo disco para la copia de seguridad'],
+    contras: ['Frágil frente a golpes con el disco girando', 'Necesita más energía que un SSD y es más lento'],
+    idealPara: 'La copia de respaldo del SSD: dos discos, dos tecnologías, dos sitios.',
+    amazonQuery: 'WD Elements 2TB USB-C disco duro portátil', asin: 'B0H2G6V8KQ', fuente: 'https://www.amazon.es/dp/B0H2G6V8KQ',
+  },
+  {
+    id: 'sandisk-ultra-dual-drive-go-256', nombre: 'SanDisk Ultra Dual Drive Go 256 GB (USB-C y USB-A)', marca: 'SanDisk', tipo: 'Memoria USB doble USB-C/USB-A', nivel: 'basico',
+    resumen: 'Pendrive con conector USB-C y USB-A giratorio: enchufa directo al móvil Android o al portátil. Es el soporte del kit esencial de la guía: Wikipedia en español, mapas de tu comunidad y tu documentación en un llavero.',
+    specs: [['Capacidad', '256 GB'], ['Conectores', 'USB-C y USB-A'], ['Velocidad', 'Hasta 400 MB/s de lectura (fabricante)'], ['Estándar', 'USB 3.2 Gen 1'], ['Peso', '3,7 g']],
+    pros: ['Se conecta al móvil sin adaptador', 'Cabe en un llavero o en la mochila de 72 horas', 'Suficiente para Wikipedia ES, Wikilibros, mapas y documentos'],
+    contras: ['256 GB no dan para vídeo ni modelos de IA grandes', 'La memoria flash también pierde carga si se guarda años sin usar'],
+    idealPara: 'Una copia ligera que puedes meter en la mochila de evacuación o dar a un familiar.',
+    amazonQuery: 'SanDisk Ultra Dual Drive Go 256GB USB-C', asin: 'B07YYJL21Z', fuente: 'https://www.amazon.es/dp/B07YYJL21Z',
+  },
+  {
+    id: 'amazon-basics-funda-disco', nombre: 'Amazon Basics funda para disco duro externo', marca: 'Amazon Basics', tipo: 'Funda para disco duro', nivel: 'basico',
+    resumen: 'Funda acolchada con cierre de cremallera, cinta interior para fijar el disco y bolsillo de malla para el cable. Protege de golpes y rozaduras el disco mientras lo llevas.',
+    specs: [['Medidas externas', '15,1 × 10,8 × 4,2 cm'], ['Peso', '90 g'], ['Cierre', 'Cremallera con cinta interior y bolsillo de malla']],
+    pros: ['Barata y ligera', 'Guarda disco y cable juntos', 'Cabe un disco de 2,5" y un SSD de bolsillo'],
+    contras: ['No es estanca: dentro de ella usa una bolsa hermética', 'Protege de golpes leves, no de aplastamientos'],
+    idealPara: 'Llevar el disco en la mochila sin que se rompa el conector ni se pierda el cable.',
+    amazonQuery: 'Amazon Basics funda disco duro externo', asin: 'B00F5CKWBA', fuente: 'https://www.amazon.es/dp/B00F5CKWBA',
+  },
+  {
+    id: 'peli-1010-microcase', nombre: 'Peli 1010 caja estanca IP67 (0,3 L)', marca: 'Peli', tipo: 'Caja estanca pequeña', nivel: 'avanzado',
+    resumen: 'Cajita rígida estanca al agua y al polvo (IP67) donde caben pendrives, tarjetas microSD, lector y el cable OTG. Aguanta de -23 a 93 °C y flota.',
+    specs: [['Certificación', 'IP67 (estanca al agua y al polvo)'], ['Volumen interior', '0,3 L'], ['Medidas interiores', '11,1 × 7,3 × 4,3 cm'], ['Temperatura', '-23 a 93 °C'], ['Peso vacía', '180 g']],
+    pros: ['Estanca de verdad (junta de goma)', 'Protege memorias y adaptadores de golpes y humedad', 'Flota si se cae al agua'],
+    contras: ['Un disco de 2,5" no cabe: sirve para pendrives, microSD y cables', 'Más cara que una funda de tela'],
+    idealPara: 'El kit esencial de 256 GB con sus adaptadores, listo en la mochila de evacuación.',
+    amazonQuery: 'Peli 1010 caja estanca', asin: 'B000EOQ3GW', fuente: 'https://www.amazon.es/dp/B000EOQ3GW',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -449,6 +495,13 @@ Object.assign(TIPO_PHOTO, {
   'Saco de dormir de invierno': { key: 'prod-generico', alt: 'Saco de dormir de invierno, ilustración sin marca' },
   'Manta térmica de emergencia': { key: 'prod-generico', alt: 'Mantas térmicas de emergencia, ilustración sin marca' },
   'Panel solar plegable': { key: 'prod-generico', alt: 'Panel solar plegable, ilustración sin marca' },
+});
+Object.assign(TIPO_PHOTO, {
+  'SSD externo resistente': { key: 'prod-generico', alt: 'SSD externo portátil resistente, ilustración sin marca' },
+  'Disco duro externo': { key: 'prod-generico', alt: 'Disco duro externo portátil, ilustración sin marca' },
+  'Memoria USB doble USB-C/USB-A': { key: 'prod-generico', alt: 'Memoria USB con conector USB-C y USB-A, ilustración sin marca' },
+  'Funda para disco duro': { key: 'prod-generico', alt: 'Funda acolchada para disco duro, ilustración sin marca' },
+  'Caja estanca pequeña': { key: 'prod-generico', alt: 'Caja estanca pequeña, ilustración sin marca' },
 });
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
 const tiposSinFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);
