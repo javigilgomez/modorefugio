@@ -80,5 +80,6 @@ export const PROMO = {
   clave: 'mr-promo-reyes-2026',
   hastaMs: Date.parse('2027-01-07T00:00:00+01:00'),
   guia: '/imprescindibles/regalos-supervivencia-prepper-navidad-reyes/',
-  asin: 'B0HF8JS5XR',
+  asin: '', // B0HF8JS5XR no disponible en Amazon.es (11-dic): se usa búsqueda
+  query: 'calendario de adviento herramientas supervivencia',
 };

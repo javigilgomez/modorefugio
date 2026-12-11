@@ -28,7 +28,7 @@ faq:
 fuentes:
   - { nombre: "Ficha X-Sense XC01-R en Amazon.es", url: "https://www.amazon.es/dp/B099ZLQX1G" }
   - { nombre: "Ficha X-Sense XC0C-SR en Amazon.es", url: "https://www.amazon.es/dp/B0D66LK5NP" }
-  - { nombre: "Ficha Kidde 10LLDCO en Amazon.es", url: "https://www.amazon.es/dp/B09LZ8222W" }
+  - { nombre: "Ficha Kidde 10LLDCO en Amazon.es", url: "https://www.amazon.es/s?k=Kidde+10LLDCO+detector+mon%C3%B3xido+de+carbono&tag=modorefugio-21" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
 actualizado: 2026-11-30
 ---
@@ -37,7 +37,7 @@ actualizado: 2026-11-30
 
 - **Para la mayoría:** [X-Sense XC0C-SR](https://www.amazon.es/dp/B0D66LK5NP?tag=modorefugio-21): sensor de 10 años, dos pilas AA comunes y pantalla con memoria de máximo.
 - **Para empezar con algo probado:** [X-Sense XC01-R](https://www.amazon.es/dp/B099ZLQX1G?tag=modorefugio-21), con LCD y pilas reemplazables, el modelo anterior de la misma marca.
-- **Si no quieres tocar pilas:** [Kidde 10LLDCO](https://www.amazon.es/dp/B09LZ8222W?tag=modorefugio-21), con litio sellado de 10 años. Ojo: en Amazon.es aparece enviado desde Amazon UK.
+- **Si no quieres tocar pilas:** [Kidde 10LLDCO](https://www.amazon.es/s?k=Kidde+10LLDCO+detector+mon%C3%B3xido+de+carbono&tag=modorefugio-21), con litio sellado de 10 años. Ojo: en Amazon.es aparece enviado desde Amazon UK.
 
 Los tres son autónomos, a pilas, con alarma de 85 dB y funcionan aunque se vaya la luz. Esa es justo la condición que importa en un apagón.
 
@@ -125,3 +125,5 @@ Tras el aviso, **no uses ese aparato** hasta que lo revise un profesional.
 ## ¿Y en Latinoamérica?
 
 La EN 50291 es una norma europea, pero en México y otros países de la región se venden detectores con normas equivalentes (por ejemplo UL 2034). Lo importante no cambia: aparato a pilas, certificado, con pantalla y colocado cerca de los dormitorios. Revisa siempre el manual para saber el rango de temperatura y de altitud admitidos si vives en una zona de montaña o altiplano.
+
+Si vas a usar una estufa de butano o catalítica durante un apagón, lee antes la guía de [calefacción sin luz en invierno](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/): dónde ponerla, cómo ventilar y qué aparatos no deben entrar nunca en casa.

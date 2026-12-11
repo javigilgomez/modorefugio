@@ -66,3 +66,5 @@ Un SAI (sistema de alimentación ininterrumpida) pequeño para el router y la ON
 - Nunca conectes una estación o un generador a un enchufe de la casa para «alimentar la instalación».
 - Generadores de combustión, solo en el exterior.
 - Guarda las estaciones a temperatura moderada y con carga parcial si no las usas en meses.
+
+Para elegir tamaño con números, mira la guía [batería portátil para apagones en casa: cuántos Wh necesitas](/preparate/energia-y-luz/bateria-portatil-apagones-casa/), con tabla de autonomía por aparato y criterios de compra.

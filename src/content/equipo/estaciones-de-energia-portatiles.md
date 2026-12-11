@@ -37,3 +37,5 @@ Las cifras que ves aquí son las que publica cada fabricante. La autonomía real
 ## ¿Y un generador de gasolina?
 
 Da más energía por menos dinero, pero solo puede funcionar en el exterior, hace ruido, necesita combustible (que no se puede almacenar libremente en casa) y no se puede conectar a la instalación sin un conmutador profesional. Para un piso, una estación portátil es casi siempre la mejor opción.
+
+¿No sabes qué capacidad elegir? La guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/) calcula cuántos Wh necesitas para router, CPAP o nevera y cuántas horas aguanta cada tamaño.

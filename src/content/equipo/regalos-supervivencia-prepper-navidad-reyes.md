@@ -28,8 +28,8 @@ faq:
   - q: "¿Estos regalos valen para alguien que no se considera prepper?"
     a: "Sí. Ninguno es raro: son cosas de camping, bricolaje y casa. Lo \"prepper\" es solo el uso que les des el día que falta la luz."
 fuentes:
-  - { nombre: "Ficha del calendario de herramientas en Amazon.es", url: "https://www.amazon.es/dp/B0HF8JS5XR" }
-  - { nombre: "Ficha Light My Fire Scout en Amazon.es", url: "https://www.amazon.es/dp/B07NQDFWTW" }
+  - { nombre: "Ficha del calendario de herramientas en Amazon.es", url: "https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21" }
+  - { nombre: "Ficha Light My Fire Scout en Amazon.es", url: "https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21" }
   - { nombre: "Ficha Victorinox Huntsman en Amazon.es", url: "https://www.amazon.es/dp/B000IAZDEU" }
   - { nombre: "Ficha Leatherman Wingman en Amazon.es", url: "https://www.amazon.es/dp/B079ZXQ6RH" }
   - { nombre: "Ficha PRUNUS J-369 en Amazon.es", url: "https://www.amazon.es/dp/B0BMPNPTZR" }
@@ -39,8 +39,8 @@ actualizado: 2026-12-05
 
 ## Nuestra selección rápida
 
-- **El regalo con más sorpresa:** [Calendario de herramientas con 24 accesorios](https://www.amazon.es/dp/B0HF8JS5XR?tag=modorefugio-21). Ideal para quien disfruta con el bricolaje o el aire libre.
-- **Un detalle económico:** [pedernal Light My Fire Scout](https://www.amazon.es/dp/B07NQDFWTW?tag=modorefugio-21) o el [filtro de agua LifeStraw](https://www.amazon.es/dp/B09SBPP9R9?tag=modorefugio-21).
+- **El regalo con más sorpresa:** [Calendario de herramientas con 24 accesorios](https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21). Ideal para quien disfruta con el bricolaje o el aire libre.
+- **Un detalle económico:** [pedernal Light My Fire Scout](https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21) o el [filtro de agua LifeStraw](https://www.amazon.es/s?k=LifeStraw+Peak+Series+personal&tag=modorefugio-21).
 - **El que nunca falla:** [navaja Victorinox Huntsman](https://www.amazon.es/dp/B000IAZDEU?tag=modorefugio-21).
 - **Para la casa y los apagones:** [frontal Black Diamond Spot 400](https://www.amazon.es/dp/B09NQL4S1L?tag=modorefugio-21), [powerbank Anker Zolo](https://www.amazon.es/dp/B0CZ9LH53B?tag=modorefugio-21) y [radio PRUNUS J-369](https://www.amazon.es/dp/B0BMPNPTZR?tag=modorefugio-21).
 - **El capricho:** [multiherramienta Leatherman Wingman](https://www.amazon.es/dp/B079ZXQ6RH?tag=modorefugio-21).
@@ -53,7 +53,7 @@ Por eso funcionan tan bien como regalo: la persona recibe algo que usa de verdad
 
 ## El calendario de 24 herramientas: ¿regalo de Navidad o de Reyes?
 
-El [calendario de herramientas con 24 accesorios](https://www.amazon.es/dp/B0HF8JS5XR?tag=modorefugio-21) se vende como calendario de Adviento, pero ahora que diciembre está en marcha lo mejor es verlo como **una caja de 24 sorpresas**. Dentro hay, según la ficha, puntas de destornillador, destornilladores de precisión, una pulsera magnética, una cinta métrica de 5 metros, una tarjeta multifunción, una linterna y un martillo multifunción.
+El [calendario de herramientas con 24 accesorios](https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21) se vende como calendario de Adviento, pero ahora que diciembre está en marcha lo mejor es verlo como **una caja de 24 sorpresas**. Dentro hay, según la ficha, puntas de destornillador, destornilladores de precisión, una pulsera magnética, una cinta métrica de 5 metros, una tarjeta multifunción, una linterna y un martillo multifunción.
 
 Dos cosas que conviene saber antes de comprarlo:
 
@@ -66,8 +66,8 @@ Si te parece buena idea, puedes darlo tal cual en Navidad o en Reyes, o abrir un
 
 Para compañeros de trabajo, amigos invisibles o para completar un regalo mayor, lo más seguro es un detalle que quepa en el bolsillo:
 
-- **[Pedernal Light My Fire Scout](https://www.amazon.es/dp/B07NQDFWTW?tag=modorefugio-21):** ferrocerio sueco con silbato, funciona mojado y sirve para encender una hoguera o un hornillo de camping.
-- **[LifeStraw Peak Series](https://www.amazon.es/dp/B09SBPP9R9?tag=modorefugio-21):** pajita filtrante para beber agua directamente de una fuente natural, un plan B para cualquier mochila. Más en nuestra guía de [filtros de agua](/imprescindibles/filtros-de-agua/).
+- **[Pedernal Light My Fire Scout](https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21):** ferrocerio sueco con silbato, funciona mojado y sirve para encender una hoguera o un hornillo de camping.
+- **[LifeStraw Peak Series](https://www.amazon.es/s?k=LifeStraw+Peak+Series+personal&tag=modorefugio-21):** pajita filtrante para beber agua directamente de una fuente natural, un plan B para cualquier mochila. Más en nuestra guía de [filtros de agua](/imprescindibles/filtros-de-agua/).
 - **[Victorinox Huntsman](https://www.amazon.es/dp/B000IAZDEU?tag=modorefugio-21):** la navaja suiza clásica, con sierra y tijeras, que dura décadas.
 
 ## Regalos para la casa y los apagones

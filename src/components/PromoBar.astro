@@ -1,13 +1,13 @@
 ---
 // Barra fina de campaña (Navidad y Reyes). Va en el flujo normal, debajo de la cabecera: sin overlay ni salto de layout.
 // El script del <head> (Base.astro) añade `promo-expired` / `promo-closed` a <html> antes del primer pintado.
-import { PROMO, amazonAsinUrl, AFFILIATE } from '../data/site';
+import { PROMO, amazonAsinUrl, amazonSearchUrl, AFFILIATE } from '../data/site';
 ---
 <div class="promo-bar" role="region" aria-label="Regalos para Reyes">
   <div class="container container--wide promo-bar__in">
     <p class="promo-bar__txt"><span aria-hidden="true">🎁</span> <strong>Regalo para Reyes:</strong> calendario con 24 herramientas de supervivencia</p>
     <div class="promo-bar__links">
-      <a class="promo-bar__a" href={amazonAsinUrl(PROMO.asin)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>
+      <a class="promo-bar__a" href={PROMO.asin ? amazonAsinUrl(PROMO.asin) : amazonSearchUrl(PROMO.query)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>
       <a class="promo-bar__a promo-bar__a--alt" href={PROMO.guia}>Ver guía de regalos</a>
     </div>
     <button class="promo-bar__x" type="button" aria-label="Cerrar aviso" data-promo-close>×</button>

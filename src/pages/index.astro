@@ -7,7 +7,7 @@ import PlaybookCard from '../components/PlaybookCard.astro';
 import CategoryCard from '../components/CategoryCard.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { CATEGORIAS } from '../data/categorias';
-import { SITE, PROMO, AFFILIATE, amazonAsinUrl } from '../data/site';
+import { SITE, PROMO, AFFILIATE, amazonAsinUrl, amazonSearchUrl } from '../data/site';
 const pbs = (await getCollection('playbooks')).sort((a, b) => a.data.orden - b.data.orden);
 const top = pbs.slice(0, 9);
 const eq = await getCollection('equipo');
@@ -46,7 +46,7 @@ const schema = [
           </div>
           <div class="ph__cta">
             <a class="btn btn--accent btn--lg" href={PROMO.guia}><Icon name="arrow-right" size={18} /> Ver la guía de regalos</a>
-            <a class="btn btn--ghost btn--lg" href={amazonAsinUrl(PROMO.asin)} rel={AFFILIATE.rel} target="_blank">Ver el calendario en Amazon</a>
+            <a class="btn btn--ghost btn--lg" href={PROMO.asin ? amazonAsinUrl(PROMO.asin) : amazonSearchUrl(PROMO.query)} rel={AFFILIATE.rel} target="_blank">Ver el calendario en Amazon</a>
           </div>
         </div>
       </div>

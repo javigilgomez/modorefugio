@@ -66,7 +66,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['En torno a 1 kWh de capacidad', 'Potencia para casi cualquier electrodoméstico doméstico', 'Admite mucha entrada solar', 'Carga completa en enchufe en unos 49 minutos según el fabricante'],
     contras: ['Pesa y ocupa bastante más', 'Inversión alta: solo compensa si sabes qué vas a alimentar'],
     idealPara: 'Personas con CPAP u otro equipo médico, teletrabajo crítico o apagones largos con nevera.',
-    amazonQuery: 'Anker SOLIX C1000 Gen 2', asin: 'B0FN7MSY4L', fuente: 'https://wattlong.com/models/', destacado: 'Para apagones largos',
+    amazonQuery: 'Anker SOLIX C1000 Gen 2', fuente: 'https://wattlong.com/models/', destacado: 'Para apagones largos',
   },
   // ---------- Radios ----------
   {
@@ -113,7 +113,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Sistema híbrido batería/pilas', 'Luz roja para no deslumbrar', 'Muy buena autonomía en modo bajo'],
     contras: ['Cable de carga no incluido', 'Precio superior a frontales de pilas'],
     idealPara: 'La frontal de casa y de la mochila de evacuación.',
-    amazonQuery: 'Petzl Actik Core', asin: 'B0FHJRVP3T', fuente: 'https://www.petzl.com/es/es/sport/productos/linternas-frontales-multisport/actik-core/ACTIK-CORE_SPO_a2mTx000000o12YIAQ.html', destacado: 'Buena para casi todo',
+    amazonQuery: 'Petzl Actik Core', fuente: 'https://www.petzl.com/es/es/sport/productos/linternas-frontales-multisport/actik-core/ACTIK-CORE_SPO_a2mTx000000o12YIAQ.html', destacado: 'Buena para casi todo',
   },
   {
     id: 'bd-spot-400', nombre: 'Black Diamond Spot 400', marca: 'Black Diamond', tipo: 'Linterna frontal', nivel: 'basico',
@@ -187,7 +187,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Imposible de usar mal', 'Barata y ligera', 'Vida útil larga en la mochila'],
     contras: ['Solo para beber en el momento: no llena botellas', 'No elimina virus ni químicos'],
     idealPara: 'Un plan B barato en cada mochila de la familia.',
-    amazonQuery: 'LifeStraw Peak Series Personal', asin: 'B09SBPP9R9', fuente: 'https://supervivencia.tienda/blog/lifestraw-vs-sawyer-vs-katadyn.html',
+    amazonQuery: 'LifeStraw Peak Series Personal', fuente: 'https://supervivencia.tienda/blog/lifestraw-vs-sawyer-vs-katadyn.html',
   },
   // ---------- Powerbanks ----------
   {
@@ -225,7 +225,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Pensadas para almacenar y olvidar', 'Se pueden comer sólidas o en papilla'],
     contras: ['Sabor funcional, no de ocio', 'Caras por caloría frente a conservas de supermercado'],
     idealPara: 'El fondo de reserva del prepper avanzado.',
-    amazonQuery: 'Katadyn NRG-5 ración emergencia', asin: 'B099SD7LM3', fuente: 'https://www.liofilizado.es/12277-racion-energetica-de-emergencia-20-anos.html',
+    amazonQuery: 'Katadyn NRG-5 ración emergencia', fuente: 'https://www.liofilizado.es/12277-racion-energetica-de-emergencia-20-anos.html',
   },
   // ---------- Detectores de monóxido de carbono ----------
   {
@@ -253,7 +253,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['No hay que cambiar pilas jamás', 'Certificación europea declarada'],
     contras: ['En la ficha de Amazon.es figura como producto de Amazon UK (envío internacional y plazos largos)', 'Si la batería falla, hay que sustituir todo el aparato'],
     idealPara: 'Quien prefiere colocarlo y olvidarse hasta su fecha de caducidad.',
-    amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', asin: 'B09LZ8222W', fuente: 'https://www.amazon.es/dp/B09LZ8222W',
+    amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', fuente: 'https://www.amazon.es/dp/B09LZ8222W',
   },
   // ---------- Regalos (guía Navidad y Reyes) ----------
   {
@@ -263,7 +263,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Muchos detalles pequeños en un solo regalo', 'Incluye linterna, cinta métrica y puntas de destornillador', 'Cabe en un cajón o en el maletero'],
     contras: ['Tiene muy pocas valoraciones todavía (producto nuevo de temporada)', 'Es más un kit de bricolaje y pequeñas reparaciones que de supervivencia pura', 'Las herramientas son pequeñas: no sustituyen a las de calidad'],
     idealPara: 'Quien disfruta con el bricolaje, el coche o el aire libre y le gustan los regalos con sorpresas.',
-    amazonQuery: 'Calendario de Adviento de herramientas 2026 24 accesorios de supervivencia', asin: 'B0HF8JS5XR', fuente: 'https://www.amazon.es/dp/B0HF8JS5XR', destacado: 'El regalo con 24 sorpresas',
+    amazonQuery: 'Calendario de Adviento de herramientas 2026 24 accesorios de supervivencia', fuente: 'https://www.amazon.es/dp/B0HF8JS5XR', destacado: 'El regalo con 24 sorpresas',
   },
   {
     id: 'light-my-fire-scout', nombre: 'Light My Fire Pedernal de supervivencia Scout', marca: 'Light My Fire', tipo: 'Pedernal de supervivencia', nivel: 'basico',
@@ -272,7 +272,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Funciona con humedad', 'Silbato de emergencia incluido', 'Pequeño, duradero y barato'],
     contras: ['Hay que practicar para encender fuego con él', 'Solo tiene sentido si se usa en el campo, no en el salón'],
     idealPara: 'Un detalle económico para quien va de camping, de monte o de pesca.',
-    amazonQuery: 'Light My Fire pedernal supervivencia Scout', asin: 'B07NQDFWTW', fuente: 'https://www.amazon.es/dp/B07NQDFWTW',
+    amazonQuery: 'Light My Fire pedernal supervivencia Scout', fuente: 'https://www.amazon.es/dp/B07NQDFWTW',
   },
   {
     id: 'victorinox-huntsman', nombre: 'Victorinox Huntsman', marca: 'Victorinox', tipo: 'Navaja multiusos', nivel: 'basico',
@@ -357,6 +357,53 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'El lácteo de la despensa larga: una persona consume unos 40-45 g al día, unos 8 kg en 6 meses.',
     amazonQuery: 'leche en polvo entera 1 kg Central Lechera Asturiana', asin: 'B00XA5FJ9E', fuente: 'https://www.amazon.es/dp/B00XA5FJ9E',
   },
+  // ---------- Calor sin luz (guía calefacción en apagón, 11-dic) ----------
+  {
+    id: 'cecotec-readywarm-5300-catalytic', nombre: 'Cecotec ReadyWarm 5300 Catalytic', marca: 'Cecotec', tipo: 'Estufa catalítica de gas butano', nivel: 'avanzado',
+    resumen: 'Estufa catalítica de interior: quema el gas sin llama abierta sobre una placa y da un calor suave y uniforme. Funciona sin enchufe, así que sigue calentando durante un apagón.',
+    specs: [['Potencia', '3.000 W (2 niveles)'], ['Tecnología', 'Catalítica, sin llama abierta'], ['Seguridad', 'Triple sistema de seguridad (fabricante)'], ['Bombona', 'Hasta 13 kg'], ['Peso', '7,8 kg']],
+    pros: ['Calor suave y uniforme para una habitación refugio', 'No necesita electricidad', 'Ruedas y asas para moverla'],
+    contras: ['Consume oxígeno: ventilación y detector de CO obligatorios', 'El fabricante la indica para uso puntual, no como calefacción principal'],
+    idealPara: 'Calentar una habitación refugio de 10–20 m² unas horas al día durante un apagón de invierno.',
+    amazonQuery: 'Cecotec ReadyWarm 5300 Catalytic', asin: 'B0G49G941Y', fuente: 'https://www.amazon.es/dp/B0G49G941Y', destacado: 'Calor más suave',
+  },
+  {
+    id: 'orbegozo-hbf-90', nombre: 'Orbegozo HBF 90', marca: 'Orbegozo', tipo: 'Estufa de gas butano (llama azul)', nivel: 'avanzado',
+    resumen: 'Estufa de butano clásica de llama azul con analizador de atmósfera que corta el gas si empeora el aire de la estancia. Más potencia que una catalítica para salones más grandes.',
+    specs: [['Potencia', '4.200 W'], ['Tecnología', 'Llama azul'], ['Seguridad', 'Triple sistema: fallo de llama y analizador atmosférico (fabricante)'], ['Gas', 'Butano y propano'], ['Peso', '8,2 kg']],
+    pros: ['Calienta rápido estancias de 20–30 m²', 'Analizador atmosférico integrado', 'Admite butano y propano'],
+    contras: ['Más consumo de gas y de oxígeno que una catalítica', 'Nunca en dormitorios ni baños ni encendida al dormir'],
+    idealPara: 'Un salón amplio y ventilado cuando la calefacción de la casa no funciona.',
+    amazonQuery: 'Orbegozo HBF 90 estufa butano', asin: 'B00FGX1BUY', fuente: 'https://www.amazon.es/dp/B00FGX1BUY', destacado: 'Más potencia',
+  },
+  {
+    id: 'bessport-saco-invierno', nombre: 'Bessport saco de dormir 3-4 estaciones (forro de franela)', marca: 'Bessport', tipo: 'Saco de dormir de invierno', nivel: 'basico',
+    resumen: 'Saco rectangular con forro de franela pensado para frío: en casa sin calefacción permite dormir caliente sin dejar ninguna estufa encendida.',
+    specs: [['Temperatura', '-5 a 15 °C (fabricante)'], ['Formato', 'Rectangular, 210 × 75 cm'], ['Relleno', 'Fibra sintética, forro de franela'], ['Peso', '2,1 kg']],
+    pros: ['Forma rectangular cómoda para dormir en casa', 'Se abre del todo y sirve de edredón', 'Lavable'],
+    contras: ['Voluminoso para una mochila de evacuación', 'Pesa más que un saco de plumón'],
+    idealPara: 'Un saco por persona para dormir en la habitación refugio durante un apagón de invierno.',
+    amazonQuery: 'Bessport saco de dormir invierno franela', asin: 'B09KC81WRC', fuente: 'https://www.amazon.es/dp/B09KC81WRC',
+  },
+  {
+    id: 'traxenta-mantas-termicas', nombre: 'Traxenta mantas térmicas de supervivencia (pack de 5)', marca: 'Traxenta', tipo: 'Manta térmica de emergencia', nivel: 'basico',
+    resumen: 'Mantas de aluminio de 160 × 210 cm: dentro del saco, entre dos mantas o colgadas en la ventana reflejan el calor hacia ti.',
+    specs: [['Tamaño', '160 × 210 cm'], ['Unidades', '5'], ['Material', 'Película aluminizada']],
+    pros: ['Muy baratas y ocupan casi nada', 'Sirven en casa, en el coche y en la mochila'],
+    contras: ['Hacen ruido y se rasgan', 'No sustituyen a una manta ni a un saco'],
+    idealPara: 'Capa extra en la cama, aislar una ventana y el kit del coche.',
+    amazonQuery: 'mantas térmicas emergencia pack 5', asin: 'B0CZHCXPH4', fuente: 'https://www.amazon.es/dp/B0CZHCXPH4',
+  },
+  // ---------- Panel solar (guía batería para apagones, 11-dic) ----------
+  {
+    id: 'allpowers-se100', nombre: 'ALLPOWERS SE100 panel solar plegable 100 W', marca: 'ALLPOWERS', tipo: 'Panel solar plegable', nivel: 'avanzado',
+    resumen: 'Panel monocristalino plegable de 100 W para recargar una estación de energía cuando el apagón dura días.',
+    specs: [['Potencia', '100 W'], ['Eficiencia', '23–25 % (fabricante)'], ['Conector', 'MC4, con cable a XT60'], ['Protección', 'IP68'], ['Peso', '4 kg']],
+    pros: ['Cable XT60 incluido: conecta directo a muchas estaciones', 'Ligero y plegable', 'Resistente al agua'],
+    contras: ['En invierno da unos 300–500 Wh en un día despejado: no mueve una nevera', 'Comprueba el conector y el voltaje de entrada de tu estación'],
+    idealPara: 'Mantener cargada una estación de 250–1.000 Wh durante un apagón largo.',
+    amazonQuery: 'ALLPOWERS SE100 placa solar 100W plegable', asin: 'B0FH24GTBX', fuente: 'https://www.amazon.es/dp/B0FH24GTBX',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -397,6 +444,11 @@ Object.assign(TIPO_PHOTO, {
   'Organizador de latas': { key: 'prod-generico', alt: 'Organizador de latas de despensa, ilustración sin marca' },
   'Multivitamínico': { key: 'prod-generico', alt: 'Multivitamínico en comprimidos, ilustración sin marca' },
   'Leche en polvo': { key: 'prod-generico', alt: 'Leche en polvo en bolsa, ilustración sin marca' },
+  'Estufa catalítica de gas butano': { key: 'prod-generico', alt: 'Estufa de gas catalítica, ilustración sin marca' },
+  'Estufa de gas butano (llama azul)': { key: 'prod-generico', alt: 'Estufa de gas butano, ilustración sin marca' },
+  'Saco de dormir de invierno': { key: 'prod-generico', alt: 'Saco de dormir de invierno, ilustración sin marca' },
+  'Manta térmica de emergencia': { key: 'prod-generico', alt: 'Mantas térmicas de emergencia, ilustración sin marca' },
+  'Panel solar plegable': { key: 'prod-generico', alt: 'Panel solar plegable, ilustración sin marca' },
 });
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
 const tiposSinFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);

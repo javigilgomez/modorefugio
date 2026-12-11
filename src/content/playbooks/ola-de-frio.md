@@ -86,3 +86,5 @@ actualizado: 2026-11-22
 Cada invierno se repiten las intoxicaciones por monóxido de carbono (CO) en España. El CO no huele, no se ve y produce dolor de cabeza, mareo y somnolencia antes de dejar inconsciente. Lo producen braseros, estufas, calderas en mal estado, barbacoas y generadores.
 
 **Un detector de CO cuesta poco y salva vidas.** Si suena o alguien tiene esos síntomas, abre ventanas, sal de la casa y llama al 112.
+
+Si además se va la luz, sigue la guía de [calefacción sin luz en un apagón de invierno](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/): habitación refugio, capas, sacos y estufas de interior con analizador de atmósfera.

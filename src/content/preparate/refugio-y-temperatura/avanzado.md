@@ -28,3 +28,5 @@ actualizado: 2026-11-22
 2. **Protección solar exterior.** Un toldo exterior bloquea mucho más calor que una cortina interior.
 3. **Calor de bajo consumo.** Una manta eléctrica de unas decenas de vatios puede funcionar horas con una estación de energía mediana, a diferencia de un radiador de 2.000 W.
 4. **Seguridad.** Cualquier combustión dentro de casa exige ventilación y detector de CO.
+
+Tienes el plan completo, con tabla de opciones de calor sin electricidad y cómo usar una estufa de butano con seguridad, en la guía de [calefacción sin luz en invierno](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/).

@@ -33,3 +33,5 @@ En un apagón de invierno, no intentes calentar toda la casa. Elige **una habita
 2. Ventila de noche creando corriente.
 3. Paños húmedos en nuca y muñecas, duchas templadas.
 4. Bebe agua de forma regular.
+
+> **¿Y si se va la luz en pleno invierno?** La guía [calefacción sin luz en un apagón de invierno](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/) explica cómo montar una habitación refugio, qué estufas son seguras dentro de casa y qué no usar nunca por el monóxido de carbono.

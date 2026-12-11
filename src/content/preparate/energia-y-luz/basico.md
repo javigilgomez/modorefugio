@@ -55,3 +55,5 @@ Si quieres saber cuántas horas te dura cada aparato con una batería concreta, 
 Tener el powerbank... descargado. Las baterías de litio pierden carga con el tiempo. Pon una alarma cada tres meses para recargarlo, o mejor aún, úsalo habitualmente y recárgalo siempre después.
 
 > **¿Quieres más autonomía?** El [nivel avanzado](/preparate/energia-y-luz/avanzado/) explica estaciones de energía, paneles solares, SAI para el router y cómo calcular cuántas horas te dura cada aparato.
+
+> **¿Cuánta batería necesitas?** La guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/) tiene la tabla de horas reales para router, móviles, CPAP y nevera según el tamaño de la batería.

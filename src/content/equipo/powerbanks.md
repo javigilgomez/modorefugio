@@ -23,3 +23,5 @@ actualizado: 2026-11-22
 ## mAh no es todo
 
 Los 20.000 mAh están medidos a la tensión de la batería interna (3,7 V). Al convertir a 5 V o más para el móvil hay pérdidas. Por eso un powerbank de 20.000 mAh no da 4 cargas de un móvil de 5.000 mAh, sino algo menos. Fíjate en los **Wh** (74 Wh en estos modelos) para comparar.
+
+Si además del móvil quieres mantener el router o un equipo médico, mira la guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/): cuándo basta una powerbank y cuándo hace falta una estación.
