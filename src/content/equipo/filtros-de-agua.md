@@ -1,6 +1,6 @@
 ---
-title: "Filtro de agua"
-description: "Qué filtro de agua portátil tener: Sawyer Mini, Katadyn BeFree AC y LifeStraw Peak Series Personal. Qué eliminan, cuánto duran y cuándo hay que hervir además."
+title: "Filtro de agua portátil para emergencias: Sawyer Mini, Katadyn BeFree y LifeStraw"
+description: "Qué filtro de agua portátil comprar para una emergencia: Sawyer Mini, Katadyn BeFree AC y LifeStraw Peak Series Personal comparados. Qué eliminan, cuánto duran y cuándo hay que hervir además."
 photo: agua
 nivel: avanzado
 categoria: agua
@@ -22,6 +22,8 @@ fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
 actualizado: 2026-11-22
 ---
+
+Tu filtro no sustituye a la reserva: primero [guarda agua](/preparate/agua/agua-de-emergencia-cuanta-guardar/) y deja el filtro para cuando se acabe.
 
 ## Filtrar no es potabilizar del todo
 

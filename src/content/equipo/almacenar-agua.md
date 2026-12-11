@@ -1,6 +1,6 @@
 ---
-title: "Cómo almacenar agua embotellada y en bidones en casa para emergencias"
-description: "Cómo guardar agua embotellada en casa: dónde, cuánto tiempo dura, cuánta necesitas y cómo rotarla. Y cuándo compensa pasar a bidones alimentarios de 20 L con grifo o al Aqua-Tainer."
+title: "Almacenar agua embotellada en casa: dónde guardarla, cuánto dura y cuánta"
+description: "Cómo almacenar agua embotellada en casa para una emergencia: dónde guardarla, cuánto dura, cuántos litros por persona (3 L al día) y cómo rotarla. Y cuándo pasar a bidones de 20 L con grifo o al Aqua-Tainer."
 photo: agua2
 nivel: basico
 categoria: agua
@@ -12,6 +12,8 @@ criterios:
   - { nombre: "Grifo y boca ancha", detalle: "El grifo evita derrames y la boca ancha facilita limpiarlo." }
   - { nombre: "Apilable", detalle: "Ahorra muchísimo espacio en el trastero." }
 faq:
+  - q: "¿Cuánta agua embotellada tengo que guardar en casa?"
+    a: "Unos 3 litros por persona y día: 9 litros por persona para 3 días, 36 litros en una familia de 4 y 42 litros por persona para dos semanas. Tienes la tabla completa en la guía de <a href=\"/preparate/agua/agua-de-emergencia-cuanta-guardar/\">cuánta agua de emergencia guardar</a>."
   - q: "¿Cómo se guarda el agua embotellada para una emergencia?"
     a: "En su envase original sin abrir, en un sitio fresco, oscuro y seco, lejos del sol, de la calefacción y de productos de limpieza, combustibles o pinturas. Ordénala por fecha y gasta primero la más antigua."
   - q: "¿Cuánto dura el agua embotellada guardada?"
@@ -29,8 +31,10 @@ fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Real Decreto 3/2023: calidad del agua de consumo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" }
   - { nombre: "Ficha Reliance Aqua-Tainer", url: "https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003" }
-actualizado: 2026-12-10
+actualizado: 2026-12-11
 ---
+
+**Respuesta rápida:** guarda agua embotellada sellada en su envase original, en un sitio fresco, oscuro y seco, lejos de productos químicos, y repártela en dos sitios. Cuenta con 3 litros por persona y día ([tabla de litros por personas y días](/preparate/agua/agua-de-emergencia-cuanta-guardar/)) y consume siempre la más antigua antes de su fecha de consumo preferente.
 
 ## Cómo almacenar agua embotellada
 
@@ -64,7 +68,7 @@ Desecha cualquier botella hinchada, dañada o con el agua turbia o con olor raro
 - **Nuestra recomendación:** **3 litros por persona y día**, porque además de beber hay que cocinar y tener una higiene mínima. Para una familia de 4 durante 3 días son unos **36 litros**.
 - Si quieres hacer la cuenta exacta para tu casa (bebés, mascotas, más días), usa la [calculadora de agua y comida](/herramientas/calculadora-agua-comida/).
 
-Tienes la lista completa, con mascotas y bebés, en [Prepárate: agua para emergencias](/preparate/agua/). Para una reserva de dos semanas y cómo potabilizar, mira el [nivel avanzado](/preparate/agua/avanzado/).
+Tienes la lista completa, con mascotas y bebés, en [Prepárate: agua para emergencias](/preparate/agua/). Si además montas una despensa larga, calcula el agua para cocinar con la [despensa prepper de 6 meses](/preparate/alimentos/despensa-prepper-6-meses-conservas/). Para una reserva de dos semanas y cómo potabilizar, mira el [nivel avanzado](/preparate/agua/avanzado/).
 
 ## Cuándo pasar a bidones
 

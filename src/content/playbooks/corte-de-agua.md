@@ -1,8 +1,8 @@
 ---
-title: "Corte de agua: el grifo se queda mudo"
+title: "Corte de agua en casa: qué hacer, cuánta agua guardar y cómo potabilizar"
 nombre: Corte de agua
 subtitle: "El grifo se queda mudo"
-description: "Sin agua en el grifo o con aviso de agua no potable: cómo racionar, potabilizar con seguridad, mantener la higiene y usar el WC sin agua."
+description: "Qué hacer si te cortan el agua o hay aviso de agua no potable: cuánta agua necesitas por persona, cómo racionarla, hervirla o filtrarla, mantener la higiene y usar el WC sin agua."
 icon: droplet-off
 photo: agua2
 grupo: suministros
@@ -61,6 +61,10 @@ prepara:
 categorias: [agua, higiene-y-saneamiento]
 comparativas: [almacenar-agua, filtros-de-agua]
 faq:
+  - q: "¿Qué hacer si te cortan el agua en casa?"
+    a: "Reserva el agua embotellada para beber y cocinar, llena recipientes limpios si aún sale algo, abre el grifo más bajo con la llave general cerrada para recoger el agua de las tuberías y pregunta a tu ayuntamiento o compañía cuánto durará. Si el agua es dudosa, hiérvela un minuto."
+  - q: "¿Cuánta agua necesito por persona si hay un corte de agua?"
+    a: "Unos 3 litros por persona y día entre beber, cocinar y una higiene mínima (la guía oficial para familias pide al menos 1,5 L para beber). Para 3 días son 9 litros por persona. Mira la tabla en <a href=\"/preparate/agua/agua-de-emergencia-cuanta-guardar/\">cuánta agua de emergencia guardar</a>."
   - q: "¿Cuánto tiempo hay que hervir el agua?"
     a: "La OMS recomienda llevarla a ebullición fuerte. En la práctica, un minuto de hervor fuerte basta para eliminar bacterias, virus y parásitos a altitudes normales. No elimina químicos ni metales."
   - q: "¿Los filtros portátiles hacen el agua potable?"
@@ -68,10 +72,12 @@ faq:
 fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Ministerio de Sanidad: agua de consumo", url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/calidadAguas/home.htm" }
-actualizado: 2026-11-22
+actualizado: 2026-12-11
 ---
 
 ## El orden importa: beber, cocinar, higiene
+
+¿Cuánta agua te hace falta? Parte de 3 litros por persona y día ([tabla por personas y días](/preparate/agua/agua-de-emergencia-cuanta-guardar/)).
 
 Cuando no hay agua corriente, el error más habitual es gastar el agua buena en la cisterna o en fregar. Organiza la reserva en tres usos:
 

@@ -99,3 +99,5 @@ El orden lo marca el frío que queda: **primero lo perecedero de la nevera, desp
 ## Para quien va un paso más allá
 
 Si quieres una despensa para semanas, con productos que se pueden comer fríos y otros para cocinar sin luz, sigue con el [nivel avanzado de alimentos](/preparate/alimentos/avanzado/) y el [nivel Prepper](/preparate/alimentos/prepper/).
+
+No olvides el agua: sin nevera ni fuego, la comida seca pide agua para beber y cocinar. Mira [cuánta agua de emergencia guardar](/preparate/agua/agua-de-emergencia-cuanta-guardar/) y, para periodos largos, la [despensa prepper de 6 meses con conservas](/preparate/alimentos/despensa-prepper-6-meses-conservas/).

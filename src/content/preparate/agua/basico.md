@@ -1,6 +1,6 @@
 ---
-title: "Almacenar agua para emergencias: cuánta guardar y cómo (nivel básico)"
-description: "Cómo almacenar agua embotellada o del grifo para una emergencia: cuántos litros por persona, dónde guardarla y cada cuánto renovarla. La lista básica en 5 minutos."
+title: "Agua de emergencia: cuánta guardar en casa y cómo almacenarla"
+description: "Agua de emergencia: guarda 3 litros por persona y día (36 L para 4 personas y 3 días). Cómo almacenar agua embotellada o del grifo, dónde y cada cuánto renovarla. Lista básica."
 categoria: agua
 nivel: basico
 resumen: "Guarda al menos 3 litros por persona y día para 3 días. Agua embotellada sellada, en un sitio fresco y oscuro, y renuévala antes de su fecha."
@@ -15,6 +15,8 @@ productos: [helguefer-bg20, lifestraw-personal]
 comparativas: [almacenar-agua, filtros-de-agua]
 playbooks: [corte-de-agua, apagon, dana-inundacion, terremoto]
 faq:
+  - q: "¿Qué es el agua de emergencia y cuánta tengo que tener?"
+    a: "Es la reserva de agua potable que guardas en casa por si falla el suministro. Como mínimo, 3 litros por persona y día durante 3 días: 9 litros por persona y 36 litros para una familia de 4. Para dos semanas, 42 litros por persona."
   - q: "¿Cuánta agua necesito por persona en una emergencia?"
     a: "Calcula unos 3 litros por persona y día: alrededor de 2 para beber y 1 para cocinar y una higiene mínima. Con calor, si haces esfuerzo o en el caso de embarazadas y lactantes, más."
   - q: "¿Caduca el agua embotellada?"
@@ -28,8 +30,12 @@ faq:
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
-actualizado: 2026-11-22
+actualizado: 2026-12-11
 ---
+
+## Respuesta rápida: cuánta agua de emergencia guardar
+
+**3 litros por persona y día durante 3 días**: 9 litros por persona y 36 litros para una familia de 4. Agua embotellada sellada, en un sitio fresco y oscuro, y renovada antes de su fecha de consumo preferente. La cifra oficial de Protección Civil es de 1,5 L por persona y día solo para beber; nosotros sumamos cocinar y una higiene mínima. Tienes la tabla para 3, 7 y 14 días en la guía [cuánta agua de emergencia guardar](/preparate/agua/agua-de-emergencia-cuanta-guardar/).
 
 ## Por qué el agua va primero
 
@@ -41,7 +47,7 @@ Puedes pasar días sin comer, pero no sin beber. Y el agua es lo primero que se 
 - Mejor repartida en dos sitios (por ejemplo, despensa y trastero) que toda junta.
 - Las garrafas de 5–8 litros son el término medio: se transportan bien y ocupan poco.
 
-Tienes los detalles (formatos, cuánto dura y cuándo pasar a bidones) en la guía de [cómo almacenar agua embotellada](/imprescindibles/almacenar-agua/). Si quieres el número exacto para tu casa, usa la [calculadora de agua y comida](/herramientas/calculadora-agua-comida/).
+Tienes los detalles (formatos, cuánto dura y cuándo pasar a bidones) en la guía de [cómo almacenar agua embotellada](/imprescindibles/almacenar-agua/). Si quieres el número exacto para tu casa, usa la [calculadora de agua y comida](/herramientas/calculadora-agua-comida/). Cuando la despensa crezca, mira cuánta agua necesita cocinar con alimentos secos en la [despensa prepper de 6 meses](/preparate/alimentos/despensa-prepper-6-meses-conservas/).
 
 ## El truco de la rotación
 

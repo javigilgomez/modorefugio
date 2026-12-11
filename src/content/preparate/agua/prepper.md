@@ -32,6 +32,8 @@ actualizado: 2026-11-22
 
 ## La cuenta que mata el mito del «año de agua»
 
+Antes de nada, ten cubierta la base: la [reserva de 3 días](/preparate/agua/agua-de-emergencia-cuanta-guardar/) y la [reserva de 2 semanas](/preparate/agua/avanzado/). Y si montas una [despensa de 6 meses con conservas](/preparate/alimentos/despensa-prepper-6-meses-conservas/), suma el agua para cocinar.
+
 Una persona necesita unos 3 litros diarios para beber y cocinar. Son más de 1.000 litros al año por cabeza, y **más de 4.000 para una familia de cuatro** solo para beber, sin lavarte. Eso son cuatro depósitos IBC de una tonelada. En un piso no cabe, en una casa con jardín sí, pero la mayoría de los Prepper serios hacen otra cosa: **reserva corta + fuente renovable + potabilización fiable**.
 
 Piensa en tres capas:

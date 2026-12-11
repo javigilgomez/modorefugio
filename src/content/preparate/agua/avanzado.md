@@ -30,6 +30,8 @@ actualizado: 2026-11-22
 
 ## Dimensiona tu reserva
 
+Si aún no tienes los 3 días cubiertos, empieza por la guía de [cuánta agua de emergencia guardar](/preparate/agua/agua-de-emergencia-cuanta-guardar/).
+
 | Personas | 3 días (básico) | 14 días (avanzado) |
 |---|---|---|
 | 1 | 9 L | 42 L |
