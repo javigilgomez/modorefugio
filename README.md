@@ -81,3 +81,8 @@ El modo oscuro («Refugio también de noche») sigue `prefers-color-scheme`, tie
 - Newsletter y AdSense desactivados (hace falta proveedor y un CMP certificado).
 - Algunas fuentes externas (p. ej. un PDF de Interior) bloquean a los robots; hay que revisarlas a mano de vez en cuando.
 - El artículo de Euronews citado en documentos/dinero devolvió 406 en una comprobación automática.
+
+## Tarjetas Open Graph por pagina
+
+- Cada pagina indexable tiene su tarjeta 1200x630 en public/og/<ruta-con-guiones>.png (Base.astro la usa si existe; si no, la prop image o /og/default.png).
+- Tras anadir o retitular paginas: npm run build:site && python3 scripts/gen-og.py && npm run build:site (usa fuentes del sistema Bricolage Grotesque + Inter; registro en scripts/og-manifest.json). Playbooks, categorias y default.png los sigue generando scripts/postbuild.mjs.
