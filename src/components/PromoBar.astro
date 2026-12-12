@@ -38,4 +38,11 @@ import { PROMO, amazonAsinUrl, amazonSearchUrl, AFFILIATE } from '../data/site';
     .promo-bar__x { position: absolute; right: .5rem; top: .3rem; }
     .promo-bar__in { position: relative; }
   }
+  @media (max-width: 640px) {
+    .promo-bar__in { flex-wrap: nowrap; padding-block: .3rem; min-height: 2.25rem; }
+    .promo-bar__txt { flex: 1 1 auto; flex-basis: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .promo-bar__links { order: 0; flex-basis: auto; }
+    .promo-bar__a:not(.promo-bar__a--alt) { display: none; }
+    .promo-bar__x { position: static; }
+  }
 </style>

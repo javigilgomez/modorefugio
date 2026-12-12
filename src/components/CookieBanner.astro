@@ -70,4 +70,14 @@ import { ADS, ANALYTICS } from '../data/site';
   .cookie__btns{display:flex;gap:var(--space-2);flex-wrap:wrap}
   .cookie__opts{display:flex;flex-wrap:wrap;gap:var(--space-4);margin-top:var(--space-3);font-size:var(--size-sm)}
   .cookie__opts label{display:flex;gap:.4em;align-items:center}
+  [hidden].cookie__opts,.cookie__opts[hidden]{display:none}
+  @media (max-width:700px){
+    .cookie{padding:var(--space-2)}
+    .cookie__in{padding:var(--space-3);gap:var(--space-2);max-height:70svh;overflow:auto}
+    .cookie__t{display:none}
+    .cookie__d{font-size:.78rem;line-height:1.35}
+    .cookie__btns{width:100%;flex-wrap:nowrap}
+    .cookie__btns :global(.btn){flex:1 1 0;min-height:38px;padding-inline:.4em;font-size:.8rem;justify-content:center}
+  }
+  @media (max-width:700px){.cookie__d{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cookie:has(.cookie__opts:not([hidden])) .cookie__d{-webkit-line-clamp:unset;display:block;overflow:visible}}
 </style>

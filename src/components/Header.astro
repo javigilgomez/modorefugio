@@ -46,6 +46,7 @@ const masActive = mas.some((m) => is(m.href));
     <div class="bar__end">
       <button class="iconbtn theme-btn" id="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Modo claro / oscuro"><span class="t-moon"><Icon name="moon" size={20} /></span><span class="t-sun"><Icon name="sun" size={20} /></span></button>
       <a href="/playbook/" class="btn btn--playbook btn--sm now"><Icon name="siren" size={16} /> ¿Pasa ahora?</a>
+      <a href="/calculadora/" class="btn btn--accent btn--sm calc-pill"><Icon name="calculator" size={16} /><span>Calcular</span></a>
       <button class="iconbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
         <span class="menu-icon menu-icon--open"><Icon name="menu" size={24} /></span>
         <span class="menu-icon menu-icon--close"><Icon name="x" size={24} /></span>
@@ -187,4 +188,13 @@ const masActive = mas.some((m) => is(m.href));
   :global(body.nav-open) header.site{z-index:var(--z-modal);background:var(--color-bg)}
 
   .nav--drawer > .d-list-top{display:flex;align-items:center;gap:.7em;padding:1em .5em;font-size:var(--size-lg);font-weight:650;text-decoration:none;color:var(--color-heading);border-bottom:1px solid var(--color-border);min-height:52px}
+  .calc-pill{display:none}
+  @media (max-width:1100px){
+    .bar{gap:var(--space-2)}
+    .bar__end{gap:var(--space-1)}
+    .calc-pill{display:inline-flex;align-items:center;gap:.35em;white-space:nowrap;min-height:36px;padding-inline:.8em}
+    .iconbtn{min-width:40px;min-height:40px;padding:.4rem}
+  }
+  @media (max-width:420px){.logo img{height:28px}}
+  @media (max-width:370px){.calc-pill span{display:none}.calc-pill{padding-inline:.7em}}
 </style>

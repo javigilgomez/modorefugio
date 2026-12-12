@@ -181,3 +181,5 @@ a.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);color:inheri
 :root[data-theme="dark"] .prose a{color:var(--color-link)}
 :root[data-theme="dark"] .cmp thead th{background:var(--color-surface-raised);color:var(--color-heading)}
 html{transition:none}
+
+@media (max-width:1100px){:root{--header-height:56px}}

@@ -18,7 +18,7 @@ const schema = [
 ---
 <Base title="Modo Refugio · Prepárate para apagones, DANAs y emergencias" description={SITE.description} schema={schema}>
   <section class="hero">
-    <div class="hero__img"><Photo k="hero" eager sizes="100vw" /></div>
+    <div class="hero__img"><Photo k="home" eager sizes="(min-width:900px) 100vw, 100vw" widths={[480, 800, 1200, 1600]} alt="Familia en un piso durante un apagón, con linterna LED, radio de manivela, agua y mochila de emergencia sobre la mesa" /></div>
     <div class="container hero__in">
       <p class="eyebrow"><Icon name="shield-check" size={16} /> La guía de preparación en español</p>
       <h1>Prepárate sin miedo.<br /><span>Actúa con un plan.</span></h1>
@@ -32,6 +32,12 @@ const schema = [
         {pbs.slice(0, 6).map((p) => <a href={`/playbook/${p.id}/`}><Icon name={p.data.icon} size={16} /> {p.data.nombre}</a>)}
         <a href="/playbook/" class="more">Ver los {pbs.length} →</a>
       </div>
+      <ul class="hero__stats" aria-label="Key facts">
+        <li><strong>72 h</strong><span>autonomía mínima que recomienda la UE</span></li>
+        <li><strong>{pbs.length}</strong><span>planes de acción para cuando pasa</span></li>
+        <li><strong>{CATEGORIAS.length}</strong><span>áreas de preparación del hogar</span></li>
+        <li><strong>PDF</strong><span>listas para imprimir y llevar en el kit</span></li>
+      </ul>
     </div>
   </section>
 
@@ -82,6 +88,17 @@ const schema = [
           <span class="path__go">Calcular mi lista <Icon name="arrow-right" size={18} /></span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--tight steps" aria-labelledby="steps-h">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow"><Icon name="compass" size={16} /> Sin agobios</p><h2 id="steps-h">Empieza aquí en 3 pasos</h2></div></div>
+      <ol class="steps__grid">
+        <li><a class="step" href="/empieza-aqui/que-nivel-eres/"><span class="step__n">1</span><span class="step__ic"><Icon name="sparkles" size={22} /></span><h3>Descubre tu nivel</h3><p>Test de 2 minutos: dónde estás y por dónde seguir.</p><span class="step__go">Hacer el test <Icon name="arrow-right" size={16} /></span></a></li>
+        <li><a class="step" href="/empieza-aqui/kit-basico-en-una-tarde/"><span class="step__n">2</span><span class="step__ic"><Icon name="clock" size={22} /></span><h3>Monta tu kit básico</h3><p>Una tarde y una lista corta: agua, comida, luz y botiquín.</p><span class="step__go">Ver el kit <Icon name="arrow-right" size={16} /></span></a></li>
+        <li><a class="step" href="/calculadora/"><span class="step__n">3</span><span class="step__ic"><Icon name="calculator" size={22} /></span><h3>Calcula tu reserva</h3><p>Cantidades exactas según quién vive en casa.</p><span class="step__go">Abrir calculadora <Icon name="arrow-right" size={16} /></span></a></li>
+      </ol>
     </div>
   </section>
 
@@ -188,21 +205,6 @@ const schema = [
   .ph__txt p:last-child{margin:0}
   .ph__cta{display:flex;flex-wrap:wrap;gap:var(--space-3);flex:none}
   @media (max-width:640px){.ph{padding:var(--space-5)}.ph__cta{flex-direction:column;width:100%}.ph__cta .btn{width:100%;justify-content:center}}
-  .hero{position:relative;color:#fff;background:var(--pine-900);isolation:isolate;overflow:hidden}
-  .hero__img{position:absolute;inset:0;z-index:-1}
-  .hero__img :global(img){width:100%;height:100%;object-fit:cover;opacity:.55}
-  .hero__img::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(9,28,24,.95) 0%,rgba(9,28,24,.75) 45%,rgba(9,28,24,.25) 100%)}
-  .hero__in{padding-block:clamp(4rem,10vw,8rem)}
-  .hero h1{color:#fff;font-size:clamp(2.6rem,6.5vw,5rem);line-height:1.02;max-width:14ch;margin:0 0 .35em}
-  .hero h1 span{color:var(--amber-300)}
-  .hero .lead{color:rgba(250,247,240,.88);max-width:56ch}
-  .hero .eyebrow{color:var(--amber-300)}
-  .hero__cta{display:flex;gap:var(--space-3);flex-wrap:wrap;margin:var(--space-8) 0}
-  .hero__now{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center;font-size:var(--size-sm)}
-  .hero__now span{color:rgba(250,247,240,.7);margin-right:var(--space-2)}
-  .hero__now a{display:inline-flex;gap:.4em;align-items:center;padding:.4em .8em;border-radius:var(--radius-pill);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;text-decoration:none}
-  .hero__now a:hover{background:var(--color-playbook);border-color:var(--color-playbook)}
-  .hero__now .more{background:none;border:none;color:var(--amber-300)}
   .paths{margin-top:calc(-1*var(--space-12));position:relative;padding-top:0}
   .path{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-8);border-radius:var(--radius-xl,24px);text-decoration:none;color:var(--color-text);background:var(--color-surface);box-shadow:var(--shadow-lg);border-top:6px solid var(--color-primary);transition:transform var(--motion-base);min-width:0;height:100%;box-sizing:border-box;overflow:hidden}
   .path:hover{transform:translateY(-3px)}
@@ -244,4 +246,58 @@ const schema = [
   .starts{display:grid;gap:var(--space-2);margin-top:var(--space-8)}
   .starts a{display:flex;gap:.6em;align-items:center;font-weight:600;color:var(--color-primary)}
   .eq h3{font-size:var(--size-lg);margin:0 0 .2em}
+  /* ===== Landing v2: hero con foto, franja de datos, pasos, calculadora ===== */
+  .hero{position:relative;color:#fff;background:var(--pine-900);isolation:isolate;overflow:hidden}
+  .hero__img{position:relative;aspect-ratio:16/10;max-height:42svh;min-height:200px}
+  .hero__img :global(img){width:100%;height:100%;object-fit:cover;display:block}
+  .hero__img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,28,24,.15) 0%,rgba(9,28,24,0) 40%,var(--pine-900) 100%)}
+  .hero__in{position:relative;padding-block:0 calc(var(--space-12) + var(--space-6));margin-top:-1.75rem}
+  .hero h1{color:#fff;font-size:clamp(2rem,8.4vw,2.6rem);line-height:1.04;max-width:20ch;margin:0 0 .4em}
+  .hero h1 span{color:var(--amber-300)}
+  .hero .lead{color:rgba(250,247,240,.9);max-width:56ch;font-size:1rem;margin:0}
+  .hero .eyebrow{color:var(--amber-300);margin:0 0 .6em}
+  .hero__cta{display:grid;gap:var(--space-3);margin:var(--space-5) 0 var(--space-4)}
+  .hero__cta :global(.btn){width:100%;justify-content:center;min-height:48px}
+  .hero__now{display:flex;gap:var(--space-2);align-items:center;font-size:var(--size-sm);overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .hero__now::-webkit-scrollbar{display:none}
+  .hero__now span{color:rgba(250,247,240,.7);margin-right:var(--space-1);white-space:nowrap}
+  .hero__now a{display:inline-flex;gap:.4em;align-items:center;padding:.4em .8em;border-radius:var(--radius-pill);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;text-decoration:none;white-space:nowrap;flex:none}
+  .hero__now a:hover{background:var(--color-playbook);border-color:var(--color-playbook)}
+  .hero__now .more{background:none;border:none;color:var(--amber-300)}
+  .hero__stats{list-style:none;margin:var(--space-6) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+  .hero__stats li{display:flex;flex-direction:column;gap:.15em;padding:var(--space-3) var(--space-4);border-radius:var(--radius-md);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);min-width:0}
+  .hero__stats strong{font:800 var(--size-2xl)/1 var(--font-heading);color:var(--amber-300)}
+  .hero__stats span{font-size:var(--size-xs);line-height:1.35;color:rgba(250,247,240,.82)}
+  @media (min-width:900px){
+    .hero{display:flex;align-items:center;min-height:min(640px,calc(100svh - 120px))}
+    .hero__img{position:absolute;inset:0;aspect-ratio:auto;max-height:none;min-height:0;z-index:-1}
+    .hero__img :global(img){object-position:70% 50%}
+    .hero__img::after{background:linear-gradient(100deg,rgba(9,28,24,.94) 0%,rgba(9,28,24,.82) 34%,rgba(9,28,24,.28) 66%,rgba(9,28,24,.05) 100%),linear-gradient(0deg,rgba(9,28,24,.6) 0%,rgba(9,28,24,0) 35%)}
+    .hero__in{margin-top:0;padding-block:clamp(2.5rem,5vw,4rem) calc(var(--space-12) + var(--space-8));width:100%}
+    .hero h1{font-size:clamp(2.6rem,4.6vw,3.7rem);max-width:none}
+    .hero .lead{font-size:var(--size-lg);max-width:48ch}
+    .hero__cta{grid-auto-flow:column;grid-auto-columns:max-content;margin:var(--space-6) 0 var(--space-5)}
+    .hero__cta :global(.btn){width:auto}
+    .hero__stats{grid-template-columns:repeat(4,minmax(0,1fr));max-width:56rem;margin-top:var(--space-8)}
+  }
+  .steps__grid{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-4);grid-template-columns:repeat(3,minmax(0,1fr))}
+  .step{position:relative;display:flex;flex-direction:column;gap:var(--space-2);height:100%;box-sizing:border-box;padding:var(--space-6);border-radius:var(--radius-lg);background:var(--color-surface);border:1px solid var(--color-border);text-decoration:none;color:var(--color-text);transition:transform var(--motion-base),box-shadow var(--motion-base);overflow:hidden}
+  .step:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .step__n{position:absolute;right:var(--space-4);top:var(--space-2);font:800 4.5rem/1 var(--font-heading);color:var(--color-secondary-soft);pointer-events:none}
+  .step__ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:var(--radius-pill);background:var(--color-primary);color:var(--color-on-primary)}
+  .step h3{margin:var(--space-2) 0 0;font-size:var(--size-xl);position:relative}
+  .step p{margin:0;color:var(--color-text-muted);position:relative}
+  .step__go{margin-top:auto;padding-top:var(--space-2);display:flex;gap:.4em;align-items:center;font-weight:700;color:var(--color-primary)}
+  @media (max-width:800px){.steps__grid{grid-template-columns:1fr}.step{padding:var(--space-5)}.step__n{font-size:3.5rem}}
+  .calcteaser .ct{background:linear-gradient(135deg,var(--pine-900),#1d4a3f);border:0;color:#fff;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+  .calcteaser .ct::before{content:'';position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(252,211,77,.28),transparent 70%);pointer-events:none}
+  .calcteaser .ct h2{color:#fff}
+  .calcteaser .ct :global(.muted){color:rgba(250,247,240,.82)}
+  .calcteaser .ct .eyebrow{color:var(--amber-300)}
+  .ct__form label{color:#fff}
+  .ct__form button{background:var(--amber-300);color:var(--pine-900);border-color:var(--amber-300)}
+  .eq .card{transition:transform var(--motion-base),box-shadow var(--motion-base)}
+  .eq .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  @media (max-width:899px){.hero .lead{font-size:.95rem}.hero__img{aspect-ratio:16/9}}
+  @media (min-width:900px){.hero__now{flex-wrap:wrap;overflow:visible}}
 </style>
