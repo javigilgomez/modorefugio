@@ -84,6 +84,8 @@ const guias = defineCollection({
     nivelNota: z.string().optional(), // frase bajo la entradilla que explica el nivel (HTML permitido)
     resumen: z.string(), // entradilla bajo el H1
     clave: z.array(z.string()).min(3).max(6), // "Lo esencial" (3-6 puntos)
+    kit: z.array(z.object({ rol: z.string(), prod: z.string(), motivo: z.string() })).default([]), // caja "Kit mínimo recomendado" arriba
+    kitExtra: z.array(z.string()).default([]),
     productos: z.array(z.string()).default([]),
     playbooks: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),

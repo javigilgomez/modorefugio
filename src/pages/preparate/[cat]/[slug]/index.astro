@@ -13,7 +13,8 @@ import PlaybookCard from '../../../../components/PlaybookCard.astro';
 import Newsletter from '../../../../components/Newsletter.astro';
 import CalcCta from '../../../../components/CalcCta.astro';
 import { catById } from '../../../../data/categorias';
-import { SITE } from '../../../../data/site';
+import { SITE, AFFILIATE, amazonAsinUrl, amazonSearchUrl } from '../../../../data/site';
+import { prodById } from '../../../../data/products';
 export async function getStaticPaths() {
   return (await getCollection('guias')).map((g) => ({ params: { cat: g.data.categoria, slug: g.id }, props: { g } }));
 }
@@ -44,6 +45,23 @@ const schema = [
     </div>
   </section>
   <div class="container container--narrow section--tight">
+    {d.kit.length > 0 && AFFILIATE.enabled && (
+      <section class="kitmin" aria-labelledby="kitmin-h">
+        <h2 id="kitmin-h"><Icon name="shopping-cart" size={20} /> Kit mínimo recomendado</h2>
+        <div class="kitmin__grid">
+          {d.kit.map((k) => { const p = prodById(k.prod); return (
+            <div class="kitmin__card">
+              <p class="kitmin__rol">{k.rol}</p>
+              <h3>{p.nombre}</h3>
+              <p class="kitmin__why">{k.motivo}</p>
+              <a class="btn btn--accent btn--sm" href={p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>Ver precio en Amazon</a>
+            </div>
+          ); })}
+        </div>
+        {d.kitExtra.length > 0 && <p class="kitmin__extra">Complementos: {d.kitExtra.map((id, i) => { const p = prodById(id); return (<>{i > 0 && ' · '}<a href={p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>{p.nombre}</a></>); })}</p>}
+        <p class="kitmin__note">Enlaces de afiliado de Amazon. Detalles y alternativas, más abajo.</p>
+      </section>
+    )}
     <section class:list={['clave', { 'clave--prep': d.nivel === 'prepper' }]}>
       <h2><Icon name="list-checks" size={20} /> Lo esencial</h2>
       <ul>{d.clave.map((c) => <li set:html={c} />)}</ul>

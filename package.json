@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/postbuild.mjs",
+    "build": "astro build && node scripts/tag-amazon.mjs && node scripts/postbuild.mjs",
     "build:site": "astro build",
     "pdf": "node scripts/postbuild.mjs",
     "preview": "astro preview --host 0.0.0.0 --port 4321",

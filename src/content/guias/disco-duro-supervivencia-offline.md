@@ -12,6 +12,11 @@ clave:
   - "<strong>Tres tamaños:</strong> kit esencial de unos 30 GB en un pendrive de 128–256 GB; disco de trabajo de unos 200 GB dentro de un SSD de 1 TB; archivo completo de 1–2 TB en un disco de 2–4 TB."
   - "<strong>Los pesos reales importan:</strong> Wikipedia en español con imágenes son unos <strong>34 GB</strong> y sin imágenes unos <strong>12 GB</strong>; los mapas de toda España en OsmAnd suman unos <strong>2,5 GB</strong> (datos de 2026)."
   - "<strong>Un archivo para décadas exige mantenimiento:</strong> el estándar JEDEC solo exige 1 año de retención a 30 °C a un SSD de consumo gastado. Léelo entero cada <strong>6 meses</strong>, guarda copias en otra tecnología y renuévalo cada pocos años."
+kit:
+  - { rol: "Kit esencial (mochila)", prod: sandisk-ultra-dual-drive-go-256, motivo: "256 GB con USB-C y USB-A: mapas, documentos y manuales básicos en el bolsillo." }
+  - { rol: "Disco principal (casa)", prod: sandisk-extreme-ssd-2tb, motivo: "SSD de 2 TB resistente (IP65) para Wikipedia, mapas, manuales y la biblioteca completa." }
+  - { rol: "Copia de seguridad", prod: wd-elements-2tb-usbc, motivo: "Disco duro de 2 TB: segunda copia en otra tecnología, guardada en otro sitio." }
+kitExtra: [peli-1010-microcase, amazon-basics-funda-disco]
 productos: [sandisk-ultra-dual-drive-go-256, peli-1010-microcase, sandisk-extreme-ssd-2tb, wd-elements-2tb-usbc, amazon-basics-funda-disco]
 playbooks: [caida-mundial-de-internet, apagon, ciberataque, llamarada-solar]
 faq:

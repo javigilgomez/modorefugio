@@ -12,6 +12,10 @@ const { id, compact = false, rank } = Astro.props;
 const p = prodById(id);
 const href = p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery);
 const ph = tipoPhoto(p.tipo);
+// Enlace de ficha: si apunta a Amazon, siempre con tag de afiliado y dominio del sitio.
+const srcAsin = /amazon\.[a-z.]+\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i.exec(p.fuente || '')?.[1];
+const srcIsAmz = /amazon\./i.test(p.fuente || '');
+const srcHref = srcIsAmz ? (srcAsin ? amazonAsinUrl(srcAsin) : href) : p.fuente;
 ---
 <article class:list={['pbox', { 'pbox--compact': compact }]} id={`p-${p.id}`}>
   <div class="pbox__media">
@@ -39,7 +43,7 @@ const ph = tipoPhoto(p.tipo);
     )}
     <div class="pbox__cta">
       {AFFILIATE.enabled && <a class="btn btn--accent" href={href} rel={AFFILIATE.rel} target="_blank" data-aff={p.id}><Icon name="shopping-cart" size={18} /> Ver precio en Amazon</a>}
-      <a class="pbox__src xs" href={p.fuente} rel="noopener nofollow" target="_blank">Especificaciones del fabricante ↗</a>
+      <a class="pbox__src xs" href={srcHref} rel={srcIsAmz ? AFFILIATE.rel : "noopener nofollow"} target="_blank">Especificaciones del fabricante ↗</a>
     </div>
   </div>
 </article>
