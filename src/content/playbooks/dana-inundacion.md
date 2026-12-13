@@ -108,3 +108,4 @@ En España puedes consultar el **Sistema Nacional de Cartografía de Zonas Inund
 - Si llueve con intensidad y hay aviso, **para en un lugar alto y seguro** y espera.
 - Nunca entres en un paso subterráneo ni cruces un tramo con agua.
 - Si el agua sube alrededor del coche, **sal antes de que cubra las puertas**. Desabróchate el cinturón, baja la ventanilla y sube al techo o a terreno alto.
+- Lleva en el coche un rompecristales con corta-cinturones al alcance del conductor. Qué más llevar, nivel a nivel, en el [kit de emergencia para el coche](/preparate/mochila-72h/kit-emergencia-coche/).

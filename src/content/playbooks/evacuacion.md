@@ -78,3 +78,5 @@ actualizado: 2026-11-22
 Las órdenes de evacuación suelen dar muy poco margen. Quien tiene la mochila preparada sale en cinco minutos; quien no, pierde un tiempo precioso buscando cargadores y documentos, o sale sin su medicación.
 
 La clave es que tu [mochila de 72 horas](/preparate/mochila-72h/) esté **hecha, a mano y revisada cada seis meses**.
+
+Si sales en coche, prepara también el maletero: tienes la lista por niveles en el [kit de emergencia para el coche](/preparate/mochila-72h/kit-emergencia-coche/), y recuerda la regla de no bajar nunca de medio depósito.
