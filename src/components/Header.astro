@@ -29,13 +29,13 @@ const masActive = mas.some((m) => is(m.href));
             ))}
           </div>
           <div class="mega__foot">
-            <a href="/preparate/#por-riesgo">Prepárate por riesgo →</a>
+            {' '}<a href="/preparate/#por-riesgo">Prepárate por riesgo →</a>{' '}
             <span><span class="badge badge--basic">Básico</span> <span class="badge badge--advanced">Avanzado</span> <a class="badge badge--prepper" href="/preparate/prepper/">Prepper</a></span>
           </div>
         </div>
       </div>
       <a href="/playbook/" class="nav__pb" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
-      <a href={CALC} class="nav__calc" aria-current={is('/calculadora') ? 'page' : undefined}><Icon name="calculator" size={18} /> Calculadora</a>
+      <a href={CALC} class="nav__calc" aria-current={is('/calculadora') ? 'page' : undefined}><Icon name="calculator" size={18} /> Calculadora</a>{' '}
       <div class="nav__drop nav__drop--more">
         <a href="/empieza-aqui/" class:list={['nav__more', { 'is-active': masActive }]} aria-haspopup="true">Más <Icon name="chevron-down" size={16} /></a>
         <div class="mega mega--sm">
@@ -55,16 +55,16 @@ const masActive = mas.some((m) => is(m.href));
   </div>
 </header>
 <nav class="nav nav--drawer" id="nav" aria-label="Principal" aria-hidden="true" inert>
-  <a href={CALC} class="d-calc"><Icon name="calculator" size={22} /> <span><strong>Calculadora</strong><small>Tu lista de la compra en 30 segundos</small></span></a>
+  <a href={CALC} class="d-calc"><Icon name="calculator" size={22} /> <span><strong>Calculadora</strong> <small>Tu lista de la compra en 30 segundos</small></span></a>{' '}
   <details class="d-acc" open={is('/preparate')}>
     <summary><span>Prepárate</span><Icon name="chevron-down" size={20} /></summary>
     <div class="d-list">
       <a href="/preparate/">Ver todas las áreas</a>
       {CATEGORIAS.map((c) => (<a href={`/preparate/${c.id}/`}><Icon name={c.icon} size={18} /> {c.nombre}</a>))}
-      <a href="/preparate/prepper/">Nivel Prepper</a>
+      {' '}<a href="/preparate/prepper/">Nivel Prepper</a>
     </div>
   </details>
-  <a href="/playbook/" class="d-list-top" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>
+  <a href="/playbook/" class="d-list-top" aria-current={is('/playbook') ? 'page' : undefined}><Icon name="siren" size={18} /> The Playbook</a>{' '}
   <details class="d-acc" open={masActive}>
     <summary><span>Más</span><Icon name="chevron-down" size={20} /></summary>
     <div class="d-list">
