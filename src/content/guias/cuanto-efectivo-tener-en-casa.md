@@ -18,7 +18,7 @@ faq:
   - q: "¿Para cuántos días es esa cantidad?"
     a: "Las autoridades que cita el BCE hablan de cubrir lo esencial durante unas 72 horas, el mismo plazo del kit de emergencia que propone la Comisión Europea."
   - q: "¿Hay un límite para guardar dinero en casa?"
-    a: "No hay un límite legal para guardarlo. Lo que está limitado es pagar en efectivo: en España, 1.000 euros en operaciones en las que interviene un empresario o profesional (Ley 11/2021). Para una emergencia normal no te afecta."
+    a: "No hay un límite legal para guardarlo. Lo que está limitado es pagar en efectivo: en España, 1.000 euros en operaciones en las que interviene un empresario o profesional ([Ley 11/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473)). Para una emergencia normal no te afecta."
   - q: "¿Billetes grandes o pequeños?"
     a: "Pequeños. Con los datáfonos caídos, las tiendas que abren suelen tener poco cambio. Con billetes de 5, 10 y 20 € y algunas monedas pagas lo justo."
   - q: "¿Me cubre el seguro de hogar si me roban el efectivo?"
@@ -31,14 +31,14 @@ fuentes:
   - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
   - { nombre: "BOE: Ley 11/2021, de medidas de prevención y lucha contra el fraude fiscal", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" }
 publicado: 2026-12-10
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 ## Por qué hace falta efectivo en una emergencia
 
-El 28 de abril de 2025, durante el apagón, los datáfonos, los cajeros y los pagos con el móvil dejaron de funcionar durante horas. Las tiendas que pudieron abrir solo cobraban en efectivo. El Banco de España lo resume así en su blog: el efectivo es «el único medio de pago que podemos utilizar hoy en día sin un equipo, electricidad o internet».
+El 28 de abril de 2025, durante el apagón, los datáfonos, los cajeros y los pagos con el móvil dejaron de funcionar durante horas. Las tiendas que pudieron abrir solo cobraban en efectivo. El Banco de España lo resume así en [su blog](https://www.bde.es/wbe/es/noticias-eventos/blog/como-pagamos-cuando-todo-se-apaga-la-experiencia-del-apagon-en-espana.html): el efectivo es «el único medio de pago que podemos utilizar hoy en día sin un equipo, electricidad o internet».
 
-No hace falta un apagón general. Basta con una caída del sistema de pagos de tu banco, un [ciberataque](/playbook/ciberataque/), una [caída de internet](/playbook/caida-mundial-de-internet/) o una [evacuación](/playbook/evacuacion/) en la que sales de casa sin la cartera. Por eso la *Guía práctica para las familias* de Protección Civil y el Ministerio de Educación incluye el «dinero en efectivo y llaves de repuesto» entre los elementos esenciales del kit.
+No hace falta un apagón general. Basta con una caída del sistema de pagos de tu banco, un [ciberataque](/playbook/ciberataque/), una [caída de internet](/playbook/caida-mundial-de-internet/) o una [evacuación](/playbook/evacuacion/) en la que sales de casa sin la cartera. Por eso la [*Guía práctica para las familias*](https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html) de Protección Civil y el Ministerio de Educación incluye el «dinero en efectivo y llaves de repuesto» entre los elementos esenciales del kit.
 
 ## La cifra: 70-100 € por persona
 

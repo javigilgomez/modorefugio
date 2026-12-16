@@ -5,12 +5,13 @@ import Icon from '../../../components/Icon.astro';
 import Sources from '../../../components/Sources.astro';
 const crumbs = [{ name: 'Herramientas', href: '/herramientas/' }, { name: 'Calculadora de agua y comida', href: '/herramientas/calculadora-agua-comida/' }];
 ---
-<Base title="Calculadora de agua y comida de emergencia" description="Calcula cuánta agua y comida guardar para una emergencia según las personas de tu casa, mascotas y días de autonomía." crumbs={crumbs}>
+<Base title="Calculadora de agua y comida de emergencia" description="Calcula cuánta agua y comida guardar para una emergencia según las personas de tu casa, mascotas y días de autonomía." schema={[{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calculadora de agua y comida de emergencia', url: 'https://modorefugio.com/herramientas/calculadora-agua-comida/', applicationCategory: 'LifestyleApplication', operatingSystem: 'All', inLanguage: 'es', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, publisher: { '@type': 'Organization', name: 'Modo Refugio', url: 'https://modorefugio.com/' } }]} modified={new Date('2026-12-16')} crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="calculator" size={16} /> Herramienta</p>
     <h1>¿Cuánta agua y comida necesito?</h1>
     <p class="lead">Calcula tu reserva de emergencia. Usamos 3 litros por persona y día (beber, cocinar e higiene mínima) y unas 2.000 kcal por adulto y día.</p>
+    <p class="muted"><small>Última actualización: <time datetime="2026-12-16">16 de diciembre de 2026</time>. <a href="/sobre-nosotros/#calculadoras">Cómo calculamos</a>.</small></p>
 
     <aside class="callout" style="margin:var(--space-6) 0;padding:var(--space-4) var(--space-5);border-radius:var(--radius-md);background:var(--color-secondary-soft);min-width:0;max-width:100%;box-sizing:border-box">
       <p style="margin:0"><strong>Nueva:</strong> la <a href="/calculadora/">calculadora de reserva</a> te arma la lista de la compra completa (agua, comida, higiene, botiquín, luz, energía) con enlaces a Amazon, en 72 horas, Avanzado o Prepper. Esta página sigue siendo el cálculo rápido de litros y raciones.</p>

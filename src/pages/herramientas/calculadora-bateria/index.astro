@@ -13,12 +13,13 @@ const devs = [
   { id: 'ventilador', n: 'Ventilador', w: 40 },
 ];
 ---
-<Base title="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?" description="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón." crumbs={crumbs}>
+<Base title="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?" description="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón." schema={[{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calculadora de autonomía de batería', url: 'https://modorefugio.com/herramientas/calculadora-bateria/', applicationCategory: 'LifestyleApplication', operatingSystem: 'All', inLanguage: 'es', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, publisher: { '@type': 'Organization', name: 'Modo Refugio', url: 'https://modorefugio.com/' } }]} modified={new Date('2026-12-16')} crumbs={crumbs}>
   <section class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="battery-charging" size={16} /> Herramienta</p>
     <h1>¿Cuánto me dura la batería?</h1>
     <p class="lead">Elige la capacidad y lo que quieres conectar. Aplicamos un 85 % de eficiencia real (las pérdidas del inversor son normales). Los consumos son orientativos: mira la etiqueta de tus aparatos.</p>
+    <p class="muted"><small>Última actualización: <time datetime="2026-12-16">16 de diciembre de 2026</time>. <a href="/sobre-nosotros/#calculadoras">Cómo calculamos</a>.</small></p>
     <form id="bat" class="bat">
       <label class="cap">Capacidad de la batería (Wh)
         <input type="number" name="wh" min="20" max="10000" value="1024" />

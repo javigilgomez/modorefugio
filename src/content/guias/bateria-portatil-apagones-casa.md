@@ -1,5 +1,5 @@
 ---
-title: "Batería portátil para apagones en casa: cuántos Wh necesitas y cuál comprar (tabla)"
+title: "Batería de emergencia para apagones en casa: cuántos Wh necesitas y cuál comprar (tabla)"
 h1: "Batería portátil para apagones en casa: cuántos Wh necesitas de verdad y cuál comprar"
 description: "Qué batería o estación de energía comprar para un apagón en casa: cuántos Wh necesitas para router, móviles, CPAP o nevera, tabla de autonomía real, LiFePO4 o litio, carga solar y criterios de compra, con modelos verificados en Amazon.es."
 categoria: energia-y-luz
@@ -36,10 +36,10 @@ fuentes:
   - { nombre: "IATA: Lithium Battery Guidance (Wh = mAh × V ÷ 1.000)", url: "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf" }
   - { nombre: "112 Andalucía: recomendaciones ante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
 publicado: 2026-12-11
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
-El apagón del 28 de abril de 2025 dejó a casi toda la península sin luz durante horas. Quien tenía una batería cargada mantuvo el móvil, la radio y, a veces, el router. Quien no, se quedó a oscuras e incomunicado. Pero "una batería" puede ser una powerbank de 30 € o una estación de 1.000 €. Esta guía te ayuda a calcular **cuánta energía necesitas de verdad** y a no pagar de más ni quedarte corto.
+La batería que necesitas depende de qué quieres mantener encendido y durante cuántas horas: se calcula con **vatios × horas**. Aquí tienes esa cuenta, una tabla por aparatos y qué capacidad elegir, desde una powerbank de 30 € hasta una estación de 1.000 €, para no pagar de más ni quedarte corto. En el apagón del 28 de abril de 2025, quien tenía una batería cargada mantuvo el móvil, la radio y, a veces, el router.
 
 ## La cuenta en 30 segundos: vatios × horas
 

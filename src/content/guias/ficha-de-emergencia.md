@@ -30,14 +30,14 @@ fuentes:
   - { nombre: "Google: información de emergencia en Android", url: "https://support.google.com/android/answer/9319337?hl=es" }
   - { nombre: "Ready.gov: planes familiares de comunicación", url: "https://www.ready.gov/plan" }
 publicado: 2026-12-10
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 ## Para qué sirve (y por qué en papel)
 
 En una emergencia pasan dos cosas a la vez: **puede que no puedas hablar** (estás herido, desorientado o eres un niño asustado) y **puede que el móvil no sirva** (sin batería, sin cobertura o bloqueado). La ficha de emergencia resuelve las dos cosas con un papel.
 
-La *Guía práctica para las familias* de Protección Civil y el Ministerio de Educación lo recoge en el plan familiar: tener una lista de teléfonos importantes (112, centro de salud, colegio, familiares), **guardar una tarjeta con contactos de emergencia en las mochilas escolares o en la cartera** y, en el caso de las personas mayores, mantener actualizada una lista con sus datos médicos y contactos de confianza.
+La [*Guía práctica para las familias*](https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html) de Protección Civil y el Ministerio de Educación lo recoge en el plan familiar: tener una lista de teléfonos importantes (112, centro de salud, colegio, familiares), **guardar una tarjeta con contactos de emergencia en las mochilas escolares o en la cartera** y, en el caso de las personas mayores, mantener actualizada una lista con sus datos médicos y contactos de confianza.
 
 ## La ficha personal: qué poner
 

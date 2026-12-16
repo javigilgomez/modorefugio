@@ -42,7 +42,7 @@ fuentes:
   - { nombre: "Motor16 (25/11/2026): el chaleco reflectante sigue siendo obligatorio con la V16", url: "https://www.motor16.com/las-ultimas-noticias/chaleco-reflectante-obligatorio-multa-200/" }
   - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
 publicado: 2026-12-10
-actualizado: 2026-12-13
+actualizado: 2026-12-16
 ---
 
 ## Por qué un kit en el coche
@@ -53,7 +53,7 @@ El kit del coche no es la [mochila de 72 horas](/preparate/mochila-72h/) de casa
 
 ## Lo obligatorio
 
-- **Baliza V16 conectada.** Desde el 1 de enero de 2026 es el único dispositivo legal para señalizar un vehículo inmovilizado en la vía y **sustituye a los triángulos**, según la DGT. Se pone en el techo sin salir a la calzada. Tiene que ser **conectada**: envía su posición a la plataforma de la DGT. [Ver baliza V16 conectada en Amazon](https://www.amazon.es/dp/B0FHBDDBNT?tag=modorefugio-21).
+- **Baliza V16 conectada.** Desde el 1 de enero de 2026 es el único dispositivo legal para señalizar un vehículo inmovilizado en la vía y **sustituye a los triángulos**, según la [DGT](https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/). Se pone en el techo sin salir a la calzada. Tiene que ser **conectada**: envía su posición a la plataforma de la DGT. [Ver baliza V16 conectada en Amazon](https://www.amazon.es/dp/B0FHBDDBNT?tag=modorefugio-21).
 - **Chaleco reflectante** de alta visibilidad, a mano dentro del habitáculo (no en el maletero). Sigue siendo obligatorio aunque lleves la V16. [Ver chaleco reflectante en Amazon](https://www.amazon.es/dp/B0HHJM5PB8?tag=modorefugio-21).
 - **Rueda de repuesto** (o de uso temporal) con sus herramientas, o un kit de reparación de pinchazos si tu coche viene así de fábrica.
 

@@ -7,7 +7,7 @@ import { OWNER, SITE } from '../../data/site';
 const crumbs = [{ name: 'Sobre Modo Refugio', href: '/sobre-nosotros/' }];
 const credits = allCredits();
 ---
-<Base title="Sobre Modo Refugio: quiénes somos y cómo trabajamos" description="Qué es Modo Refugio, cómo elaboramos los contenidos, qué fuentes oficiales usamos, cómo nos financiamos y cómo contactar." crumbs={crumbs}>
+<Base title="Sobre Modo Refugio: quiénes somos y cómo trabajamos" description="Qué es Modo Refugio, cómo elaboramos los contenidos, qué fuentes oficiales usamos, cómo nos financiamos y cómo contactar." crumbs={crumbs} modified={new Date('2026-12-16')}>
   <article class="container container--narrow section--tight">
     <Breadcrumbs items={crumbs} />
     <p class="eyebrow"><Icon name="tent" size={16} /> Sobre nosotros</p>
@@ -22,6 +22,23 @@ const credits = allCredits();
         <li><strong>Revisión.</strong> Cada página muestra su fecha de actualización. Revisamos los contenidos al menos una vez al año y tras cada emergencia relevante.</li>
         <li><strong>No sustituimos a las autoridades.</strong> Si hay una emergencia, sigue siempre sus indicaciones y llama al 112.</li>
       </ul>
+      <h3 id="fuentes">Qué manuales oficiales consultamos</h3>
+      <ul>
+        <li><a href="https://www.proteccioncivil.es/gestion-riesgos/recomendaciones">Recomendaciones de autoprotección de Protección Civil</a> (Ministerio del Interior). Sus fichas por riesgo, como <a href="https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/hidrologicos/inundaciones">inundaciones</a>, <a href="https://www.proteccioncivil.es/coordinacion/gestion-riesgos/geologicos/terremotos">terremotos</a>, <a href="https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/meterologicos/frio-intenso-nevadas">frío intenso y nevadas</a> o <a href="https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/incendios-forestales">incendios forestales</a>, son la base de los playbooks.</li>
+        <li>La <a href="https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html">Guía práctica para las familias (Plan de emergencias)</a> del Ministerio del Interior y el Ministerio de Educación: plan familiar, kit de emergencia, puntos de encuentro y el mínimo de 1,5 litros de agua por persona y día.</li>
+        <li>La <a href="https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es">Estrategia de Preparación de la Unión</a> de la Comisión Europea (marzo de 2025): el objetivo de 72 horas de autonomía que usamos como nivel básico.</li>
+        <li><a href="https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system">ES-Alert</a>, el sistema de avisos a la población, y los <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos">avisos meteorológicos de AEMET</a>, con su <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos/ayuda">guía para interpretar los niveles</a>.</li>
+        <li>El Ministerio de Sanidad, para <a href="https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/calorExtremo/home.htm">calor extremo</a> y <a href="https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/frioExtremo/home.htm">frío extremo</a>, y la <a href="https://www.aesan.gob.es/AECOSAN/web/para_el_consumidor/seccion/seguridad_alimentaria_en_casa.htm">AESAN</a> para la seguridad alimentaria en casa.</li>
+        <li>Cuando una cifra depende de una norma, enlazamos el texto del BOE, como el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-628">Real Decreto 3/2023 de agua de consumo</a> o la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473">Ley 11/2021</a> (límite de pagos en efectivo).</li>
+      </ul>
+      <p>Cada guía enlaza al final sus fuentes concretas. Si recomendamos más que el mínimo oficial (por ejemplo, 3 litros de agua al día en lugar de 1,5), lo decimos y explicamos por qué.</p>
+      <h3 id="calculadoras">Cómo calculan nuestras herramientas</h3>
+      <ul>
+        <li><strong><a href="/calculadora/">Calculadora de reserva</a>.</strong> Tres niveles: 72 horas (3 días), Avanzado (14 días) y Prepper (28 días). Agua para beber y cocinar: 2 litros por persona y día (1,5 L para beber y 0,5 L para cocinar), más 1 litro por persona y día de agua de uso desde el nivel Avanzado. Comida: unas 2.200 kcal por adulto y día; cada niño cuenta como el 70 % de un adulto. Las cantidades se redondean al alza a envases reales (botellas de 1,5 L, bidones de 20 L, packs). Todo se calcula en tu navegador y no se envía nada.</li>
+        <li><strong><a href="/herramientas/calculadora-agua-comida/">Calculadora de agua y comida</a>.</strong> 3 litros por persona y día (beber, cocinar e higiene mínima), un 30 % más si marcas calor, y 0,06 litros por kilo de peso y día para cada perro o gato. Comida: 2.000 kcal por adulto y 1.500 kcal por niño menor de 12 años y día. Las equivalencias usan garrafas de 8 litros y latas de legumbres de unas 350 kcal.</li>
+        <li><strong><a href="/herramientas/calculadora-bateria/">Calculadora de batería</a>.</strong> Horas de autonomía = capacidad en Wh × 0,85 ÷ suma de los vatios de lo que conectas. El 0,85 descuenta las pérdidas normales del inversor. Cargas de móvil = Wh × 0,85 ÷ 15 Wh por carga. Los consumos por defecto (router 15 W, bombilla LED 8 W, nevera 60 W de media) son orientativos: usa los de la etiqueta de tus aparatos.</li>
+      </ul>
+      <p>Las cifras sirven para planificar. Durante una emergencia mandan siempre las indicaciones de las autoridades.</p>
       <h2 id="financiacion">Cómo nos financiamos</h2>
       <p>El contenido es gratuito. Algunos enlaces a productos son de afiliado (Amazon): si compras, recibimos una pequeña comisión sin coste para ti. Nunca aceptamos pagos por aparecer en Imprescindibles. Más detalles en <a href="/divulgacion-afiliados/">Divulgación de afiliados</a>.</p>
       <h2 id="contacto">Contacto</h2>
@@ -32,6 +49,7 @@ const credits = allCredits();
         {credits.map(([k, c]) => <li><a href={c.url} rel="nofollow noopener" target="_blank">{c.alt || k}</a> — {c.autorUrl ? <a href={c.autorUrl} rel="nofollow noopener" target="_blank">{c.autor}</a> : c.autor} · {c.fuente} · {c.licenciaUrl ? <a href={c.licenciaUrl} rel="nofollow noopener" target="_blank">{c.licencia}</a> : c.licencia}</li>)}
       </ul>
       <p>Iconos: <a href="https://lucide.dev" rel="noopener" target="_blank">Lucide</a> (licencia ISC). Tipografías: Bricolage Grotesque, Inter y Special Elite (SIL Open Font License).</p>
+      <p class="muted"><small>Última actualización: <time datetime="2026-12-16">16 de diciembre de 2026</time>.</small></p>
     </div>
   </article>
 </Base>

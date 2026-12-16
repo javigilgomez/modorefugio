@@ -8,6 +8,7 @@ import ProductBox from '../../../components/ProductBox.astro';
 import AffiliateNote from '../../../components/AffiliateNote.astro';
 import Faq from '../../../components/Faq.astro';
 import Sources from '../../../components/Sources.astro';
+import FotosReales from '../../../components/FotosReales.astro';
 import Newsletter from '../../../components/Newsletter.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { prodById } from '../../../data/products';
@@ -29,7 +30,7 @@ const schema = [
 ];
 const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery));
 ---
-<Base title={d.title} description={d.description} type="article" crumbs={crumbs} schema={schema}>
+<Base title={d.title} description={d.description} type="article" modified={d.actualizado} crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
@@ -76,6 +77,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
       <p><strong>Cómo elegimos este equipo.</strong> Seleccionamos modelos disponibles en España con buena reputación y especificaciones publicadas. Aún no hemos hecho pruebas de laboratorio propias: cuando las hagamos, lo indicaremos claramente con los resultados medidos. Las comisiones de afiliado no influyen en qué modelos mostramos ni en el orden. <a href="/divulgacion-afiliados/">Más sobre nuestro método</a>.</p>
     </div>
     <Faq items={d.faq} />
+    <FotosReales slug={e.id} />
     <Sources items={d.fuentes} updated={d.actualizado} />
     <AffiliateNote />
     <p><a class="btn btn--ghost" href={`/preparate/${cat.id}/`}><Icon name="arrow-left" size={16} /> Volver a Prepárate: {cat.nombre}</a></p>

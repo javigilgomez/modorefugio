@@ -41,7 +41,7 @@ const schema = [
   ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : []),
 ];
 ---
-<Base title={d.title} description={d.description} type="article" image={`/og/preparate-${cat.id}.png`} crumbs={crumbs} schema={schema}>
+<Base title={d.title} description={d.description} type="article" modified={d.actualizado} image={`/og/preparate-${cat.id}.png`} crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={cat.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">

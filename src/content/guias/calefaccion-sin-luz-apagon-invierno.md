@@ -38,10 +38,10 @@ fuentes:
   - { nombre: "OCU: calefacción en casa", url: "https://www.ocu.org/vivienda-y-energia/calefaccion" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
 publicado: 2026-12-11
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
-Un apagón en verano es incómodo. En enero, con 3 °C en la calle, es otra cosa: en pocas horas la casa se enfría, y lo que más gente lleva al hospital cada invierno no es el frío en sí, sino **lo que se usa para combatirlo**. Esta guía te dice cómo mantener a tu familia caliente sin electricidad, qué aparatos son seguros dentro de casa y cuáles no deberían entrar nunca.
+Sin electricidad, casi todas las calefacciones de una casa se paran y, con 3 °C en la calle, la vivienda se enfría en pocas horas. El mayor riesgo no es el frío en sí, sino **lo que se usa para combatirlo**: es lo que más gente lleva al hospital cada invierno. Aquí tienes cómo mantener a tu familia caliente sin electricidad, qué aparatos son seguros dentro de casa y cuáles no deberían entrar nunca.
 
 ## Por qué se para la calefacción cuando se va la luz
 
@@ -159,4 +159,4 @@ Quedarse no siempre es lo más seguro. Plantéate ir con un familiar, a un hotel
 - Hay en casa un **bebé, una persona mayor o un enfermo** que depende de calor o de un equipo eléctrico.
 - El apagón va a durar **más de 2–3 días** y no tienes forma segura de calentarte.
 
-Sigue los avisos de Protección Civil, del 112 de tu comunidad y de la AEMET. Los pasos del día a día los tienes en el [playbook de ola de frío](/playbook/ola-de-frio/) y en el [playbook de apagón](/playbook/apagon/).
+Sigue los avisos de [Protección Civil](https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/meterologicos/frio-intenso-nevadas), del 112 de tu comunidad y de la [AEMET](https://www.aemet.es/es/eltiempo/prediccion/avisos). El Ministerio de Sanidad tiene además sus [recomendaciones ante el frío extremo](https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/frioExtremo/home.htm). Los pasos del día a día los tienes en el [playbook de ola de frío](/playbook/ola-de-frio/) y en el [playbook de apagón](/playbook/apagon/).

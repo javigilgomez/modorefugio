@@ -52,10 +52,10 @@ fuentes:
   - { nombre: "VeraCrypt: cifrado de volúmenes", url: "https://veracrypt.io/" }
   - { nombre: "KeePassXC: gestor de contraseñas offline", url: "https://keepassxc.org/" }
 publicado: 2026-12-11
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
-Hay cortes de internet que duran horas y se olvidan. Y hay escenarios, poco probables pero reales, en los que la red **no vuelve**: una tormenta solar extrema que daña transformadores y cables submarinos, un fallo sistémico de las grandes plataformas, una guerra que ataca la infraestructura, o un colapso económico que deja sin mantenimiento los centros de datos. No hace falta que ocurra de golpe ni que sea total en todo el planeta. Basta con que lo que hoy damos por hecho (buscar un síntoma, consultar un manual, pagar con el móvil, hablar con un especialista) **deje de estar disponible durante años**.
+Una biblioteca offline es una copia local del conocimiento práctico (salud, reparaciones, huerta, mapas, educación) para cuando internet no está. La mayoría de cortes duran horas, pero hay escenarios, poco probables y reales, en los que la red **no vuelve**: una tormenta solar extrema que daña transformadores y cables submarinos, un fallo sistémico de las grandes plataformas, una guerra que ataca la infraestructura, o un colapso económico que deja sin mantenimiento los centros de datos. No hace falta que ocurra de golpe ni que sea total en todo el planeta. Basta con que lo que hoy damos por hecho (buscar un síntoma, consultar un manual, pagar con el móvil, hablar con un especialista) **deje de estar disponible durante años**.
 
 En ese caso, la pregunta deja de ser «¿cómo aguanto una semana sin WhatsApp?». Pasa a ser: **¿cómo sigue una familia, y una comunidad, curando, reparando, cultivando, educando y sabiendo qué le pertenece, cuando casi todo el conocimiento está guardado en servidores que ya no responden?**
 
@@ -124,7 +124,7 @@ Si hay que moverse, lo primero que consultarás es **dónde estás, por dónde i
 
 **Qué hacer según la autoridad**
 
-- Las fichas de autoprotección de **Protección Civil** (incendio, inundación, terremoto, apagón) en PDF, y las recomendaciones locales.
+- Las [fichas de autoprotección](https://www.proteccioncivil.es/gestion-riesgos/recomendaciones) de **Protección Civil** (incendio, inundación, terremoto, apagón) en PDF, y las recomendaciones locales.
 - Los teléfonos locales: **112**, ayuntamiento, centro de salud, policía local, gas, electricidad y agua. Aunque dejen de funcionar, son datos útiles para organizarse con los vecinos.
 - Ready.gov en español (archivo de Kiwix, ≈ 1,9 GB): son guías de EE. UU., pero la parte general de apagones, inundaciones y kits es útil. Adapta los teléfonos y la normativa a España.
 - Las pautas del [walkie-talkie en emergencias](/preparate/comunicaciones/como-usar-walkie-talkie-emergencia/) (canales, claves y horarios de escucha), por si falla la telefonía durante mucho tiempo.

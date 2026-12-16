@@ -1,0 +1,21 @@
+---
+import { FOTOS_REALES } from '../data/fotos-reales';
+interface Props { slug: string; title?: string }
+const { slug, title = 'Nuestro kit, en fotos reales' } = Astro.props;
+const fotos = (FOTOS_REALES[slug] ?? FOTOS_REALES['*'] ?? []).slice(0, 5);
+---
+{fotos.length > 0 && (
+  <section class="fotos-reales">
+    <h2>{title}</h2>
+    <div class="fr-grid">
+      {fotos.map((f) => (<figure><img src={f.src} alt={f.alt} loading="lazy" decoding="async" width={f.w ?? 800} height={f.h ?? 600} />{f.pie && <figcaption>{f.pie}</figcaption>}</figure>))}
+    </div>
+  </section>
+)}
+<style>
+  .fotos-reales{margin:var(--space-8) 0}
+  .fr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:var(--space-3)}
+  .fr-grid figure{margin:0}
+  .fr-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
+  .fr-grid figcaption{font-size:var(--size-sm);opacity:.8;margin-top:.3em}
+</style>

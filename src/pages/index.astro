@@ -13,7 +13,7 @@ const top = pbs.slice(0, 9);
 const eq = await getCollection('equipo');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: 'es', description: SITE.description },
-  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/brand/logo-stacked.png', sameAs: Object.values(SITE.social) },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/brand/logo-stacked.png' },
 ];
 ---
 <Base title="Modo Refugio · Prepárate para apagones, DANAs y emergencias" description={SITE.description} schema={schema}>
@@ -38,6 +38,15 @@ const schema = [
         <li><strong>{CATEGORIAS.length}</strong><span>áreas de preparación del hogar</span></li>
         <li><strong>PDF</strong><span>listas para imprimir y llevar en el kit</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight trust" aria-labelledby="trust-h">
+    <div class="container trust__in">
+      <p class="eyebrow"><Icon name="shield-check" size={16} /> Por qué fiarte</p>
+      <h2 id="trust-h">Fuentes oficiales, explicadas claro</h2>
+      <p class="muted">Nuestras guías parten de las <a href="https://www.proteccioncivil.es/gestion-riesgos/recomendaciones">recomendaciones de autoprotección de Protección Civil</a>, la <a href="https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html">Guía práctica para las familias</a> del Ministerio del Interior y el de Educación, los <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos">avisos de AEMET</a> y la <a href="https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es">Estrategia de Preparación de la Comisión Europea</a>. Cada página enlaza sus fuentes y muestra su fecha de revisión, y las calculadoras explican de dónde sale cada cifra.</p>
+      <a class="btn btn--primary" href="/sobre-nosotros/#metodo">Quiénes somos y cómo trabajamos</a>
     </div>
   </section>
 
@@ -301,3 +310,5 @@ const schema = [
   @media (max-width:899px){.hero .lead{font-size:.95rem}.hero__img{aspect-ratio:16/9}}
   @media (min-width:900px){.hero__now{flex-wrap:wrap;overflow:visible}}
 </style>
+
+<style>.trust__in{max-width:62rem}.trust__in .muted a{color:inherit;text-decoration:underline}</style>

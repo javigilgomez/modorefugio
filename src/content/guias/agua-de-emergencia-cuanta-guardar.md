@@ -34,12 +34,12 @@ fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Real Decreto 3/2023: calidad del agua de consumo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" }
 publicado: 2026-12-11
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
 ## Cuánta agua guardar: la tabla
 
-Parte de **3 litros por persona y día**. Es la suma de unos 2 litros para beber y 1 litro para cocinar y una higiene mínima. La guía oficial para familias de Protección Civil y Educación fija **1,5 litros por persona y día como mínimo para tres días**: es el suelo, no el objetivo.
+Parte de **3 litros por persona y día**. Es la suma de unos 2 litros para beber y 1 litro para cocinar y una higiene mínima. La [guía oficial para familias](https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html) de Protección Civil y Educación fija **1,5 litros por persona y día como mínimo para tres días**: es el suelo, no el objetivo.
 
 | Personas | 3 días (kit básico) | 7 días | 14 días (reserva avanzada) |
 |---|---|---|---|

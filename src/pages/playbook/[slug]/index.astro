@@ -36,7 +36,7 @@ const schema: Record<string, unknown>[] = [
 ];
 if (d.faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: strip(f.a) } })) });
 ---
-<Base title={d.title} description={d.description} type="article" image={`/og/playbook-${pb.id}.png`} schema={schema} crumbs={crumbs}>
+<Base title={d.title} description={d.description} type="article" modified={d.actualizado} image={`/og/playbook-${pb.id}.png`} schema={schema} crumbs={crumbs}>
   <section class="phero phero--playbook">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">

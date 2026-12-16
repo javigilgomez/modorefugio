@@ -1,5 +1,5 @@
 ---
-title: "Comida sin nevera: qué llevar de viaje, de camping o en un apagón"
+title: "Comida para camping sin nevera (y para viajes o un apagón): lista y menús"
 h1: "Comida sin nevera (y sin fuego): qué llevar de viaje, de camping o en un apagón"
 description: "Lista de comida que aguanta sin nevera para viajes, camping o un corte de luz: qué alimentos llevar, cuáles evitar, menús sin cocinar y reglas de seguridad alimentaria de la OMS y la AESAN."
 categoria: alimentos
@@ -23,14 +23,14 @@ faq:
   - q: "¿El jamón serrano y el chorizo necesitan nevera?"
     a: "Los embutidos curados enteros o en pieza aguantan a temperatura ambiente en sitio fresco y seco. Los envasados al vacío o loncheados suelen indicar en el envase si hay que guardarlos en frío; si lo pone, hazle caso."
   - q: "¿Cuánto dura la comida de la nevera en un apagón?"
-    a: "Según la AESAN, con la puerta cerrada el frigorífico mantiene los alimentos por debajo de 5 °C unas 4 horas, y el congelador mantiene la congelación al menos de 24 a 48 horas si no se abre. Si el corte supera las 4 horas, tira los perecederos de la nevera (carne, pescado, huevos, leche, queso fresco y sobras). Nunca pruebes un alimento para saber si está bien."
+    a: "Según la [AESAN](https://www.aesan.gob.es/AECOSAN/web/para_el_consumidor/seccion/seguridad_alimentaria_en_casa.htm), con la puerta cerrada el frigorífico mantiene los alimentos por debajo de 5 °C unas 4 horas, y el congelador mantiene la congelación al menos de 24 a 48 horas si no se abre. Si el corte supera las 4 horas, tira los perecederos de la nevera (carne, pescado, huevos, leche, queso fresco y sobras). Nunca pruebes un alimento para saber si está bien."
 fuentes:
   - { nombre: "OMS: Cinco claves para la inocuidad de los alimentos (PDF en español)", url: "https://iris.who.int/bitstream/handle/10665/331595/WHO-SDE-PHE-FOS-01.1-spa.pdf" }
   - { nombre: "AESAN: seguridad alimentaria en el hogar", url: "https://www.aesan.gob.es/AECOSAN/web/para_el_consumidor/seccion/seguridad_alimentaria_en_casa.htm" }
   - { nombre: "laSexta (29/04/2025): recomendaciones de la AESAN sobre la nevera tras el apagón", url: "https://www.lasexta.com/noticias/sociedad/cuanto-dura-comida-nevera-apagon-cuatro-horas-frigorifico-48-congelador_20250429681098745d71dc778a939a84.html" }
   - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
 publicado: 2026-12-10
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 ## La regla que lo simplifica todo
@@ -65,7 +65,7 @@ Por eso conviene comprar **latas y briks pequeños**: una lata de atún de 80 g 
 - **Mayonesa casera** y ensaladas preparadas con mayonesa.
 - **Fruta cortada** y ensaladas aliñadas de antemano.
 
-¿Por qué? Porque la OMS, en sus *Cinco claves para la inocuidad de los alimentos*, sitúa la **zona de peligro entre 5 °C y 60 °C**: ahí las bacterias se multiplican rápido. Y recomienda **no dejar alimentos cocinados más de 2 horas a temperatura ambiente**. Con calor (un maletero en agosto, una tienda de campaña al sol) ese margen se reduce.
+¿Por qué? Porque la OMS, en sus [*Cinco claves para la inocuidad de los alimentos*](https://iris.who.int/bitstream/handle/10665/331595/WHO-SDE-PHE-FOS-01.1-spa.pdf), sitúa la **zona de peligro entre 5 °C y 60 °C**: ahí las bacterias se multiplican rápido. Y recomienda **no dejar alimentos cocinados más de 2 horas a temperatura ambiente**. Con calor (un maletero en agosto, una tienda de campaña al sol) ese margen se reduce.
 
 ## Menús sin nevera y sin fuego
 

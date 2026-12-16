@@ -43,10 +43,10 @@ fuentes:
   - { nombre: "CDC: Botulism", url: "https://www.cdc.gov/botulism/" }
   - { nombre: "AESAN: seguridad alimentaria en el hogar", url: "https://www.aesan.gob.es/AECOSAN/web/para_el_consumidor/seccion/seguridad_alimentaria_en_casa.htm" }
 publicado: 2026-12-10
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
-Una reserva de tres días cabe en una mochila. Una reserva de **seis meses** es otra cosa: es una despensa que sustituye al supermercado durante un corte largo de suministro, una crisis económica, una cuarentena o un invierno de problemas de abastecimiento. Aquí no vale improvisar con "unas latas de atún": en seis meses se nota si falta vitamina C, si sobra sal o si te cansas de comer lo mismo. Esta guía te da **las cuentas, la lista y el método** para montarla.
+Una despensa de **seis meses** sustituye al supermercado durante un corte largo de suministro, una crisis económica, una cuarentena o un invierno con problemas de abastecimiento. Se apoya en secos baratos (arroz, pasta, legumbres, avena, harina y aceite) y en conservas, y hay que vigilar tres cosas que en seis meses se notan: la vitamina C, la sal y la monotonía. Aquí tienes **las cuentas, la lista y el método** para montarla.
 
 ## Qué es una despensa de 6 meses (y qué no es)
 
@@ -241,7 +241,7 @@ El motivo es el **botulismo**: la toxina de *Clostridium botulinum* no se ve, ni
 
 ## Sal, azúcar y agua para cocinar con estos alimentos
 
-**Sal.** Las conservas llevan sal añadida (la legumbre de bote, el atún al natural y la carne en lata, bastante). La OMS recomienda **menos de 5 g de sal al día** (unos 2 g de sodio). Aclara con agua las legumbres de bote, prefiere las "sin sal añadida" cuando existan y cocina los secos sin sal, rectificando al final. Aun así, compra **1 kg de sal yodada** por persona: sirve para cocinar la base seca durante meses y aporta yodo.
+**Sal.** Las conservas llevan sal añadida (la legumbre de bote, el atún al natural y la carne en lata, bastante). La [OMS recomienda](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) **menos de 5 g de sal al día** (unos 2 g de sodio). Aclara con agua las legumbres de bote, prefiere las "sin sal añadida" cuando existan y cocina los secos sin sal, rectificando al final. Aun así, compra **1 kg de sal yodada** por persona: sirve para cocinar la base seca durante meses y aporta yodo.
 
 **Azúcar.** La OMS recomienda que los azúcares libres sean **menos del 10 % de las calorías** (unos 55 g en 2.250 kcal; mejor menos del 5 %). En la despensa, el azúcar y la miel sirven para dar energía a gachas, café y para mejorar el ánimo, no para vivir de ellos: unos 3 kg de azúcar y 1 kg de miel por persona dan de sobra.
 
