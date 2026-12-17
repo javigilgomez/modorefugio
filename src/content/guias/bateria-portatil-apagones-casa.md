@@ -10,7 +10,7 @@ clave:
   - "<strong>LiFePO4 mejor que litio-ion:</strong> 3.000 ciclos o más frente a 500–1.000, más estable ante el calor y más vida guardada. Cuesta y pesa algo más."
   - "<strong>Potencia, no solo capacidad:</strong> la salida en W tiene que superar la suma de lo que enchufas a la vez, y el pico de arranque de una nevera puede triplicar su consumo normal."
   - "<strong>Para apagones largos, sol:</strong> un panel plegable de 100 W da 300–500 Wh en un día de invierno despejado en España: suficiente para router, móviles y luz."
-productos: [ecoflow-river-2, ecoflow-river-2-pro, anker-solix-c1000, anker-zolo-20000, allpowers-se100]
+productos: [ecoflow-river-2, ecoflow-river-2-pro, jackery-explorer-1000-v2, anker-zolo-20000, allpowers-se100]
 playbooks: [apagon, llamarada-solar, ciberataque, caida-mundial-de-internet]
 faq:
   - q: "¿Qué batería necesito para un apagón en casa?"
@@ -36,7 +36,7 @@ fuentes:
   - { nombre: "IATA: Lithium Battery Guidance (Wh = mAh × V ÷ 1.000)", url: "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf" }
   - { nombre: "112 Andalucía: recomendaciones ante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
 publicado: 2026-12-11
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 La batería que necesitas depende de qué quieres mantener encendido y durante cuántas horas: se calcula con **vatios × horas**. Aquí tienes esa cuenta, una tabla por aparatos y qué capacidad elegir, desde una powerbank de 30 € hasta una estación de 1.000 €, para no pagar de más ni quedarte corto. En el apagón del 28 de abril de 2025, quien tenía una batería cargada mantuvo el móvil, la radio y, a veces, el router.

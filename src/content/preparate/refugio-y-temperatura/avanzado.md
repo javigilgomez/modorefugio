@@ -11,7 +11,7 @@ checklist:
   - { item: "Láminas o toldos exteriores para fachadas al sol" }
   - { item: "Burletes, cortinas térmicas y alfombras" }
   - { item: "Estación de energía para ventiladores o mantas eléctricas de bajo consumo" }
-productos: [ecoflow-river-2-pro, anker-solix-c1000]
+productos: [ecoflow-river-2-pro, jackery-explorer-1000-v2]
 comparativas: [estaciones-de-energia-portatiles]
 playbooks: [ola-de-frio, ola-de-calor, apagon, emergencia-nuclear]
 faq:
@@ -19,7 +19,7 @@ faq:
     a: "Las estufas de butano están pensadas para interiores, pero consumen oxígeno y generan CO si hay mala combustión. Úsalas con ventilación, revisadas, con detector de CO y nunca en dormitorios mientras duermes."
 fuentes:
   - { nombre: "OMS: directrices sobre vivienda y salud", url: "https://www.who.int/publications/i/item/9789241550376" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Lo que más rinde

@@ -11,12 +11,12 @@ checklist:
   - { item: "Respaldo de energía dimensionado para equipos médicos" }
   - { item: "Tarjetas de información médica en el móvil y en papel" }
   - { item: "Red de apoyo: dos familias o amigos con los que ayudarse" }
-productos: [anker-solix-c1000]
+productos: [jackery-explorer-1000-v2]
 comparativas: [estaciones-de-energia-portatiles]
 playbooks: [apagon, evacuacion, emergencia-nuclear, pandemia]
 fuentes:
   - { nombre: "Comisión Europea: preparación inclusiva (nov. 2026)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/ip_26_2324/IP_26_2324_ES.pdf" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## El simulacro de una tarde

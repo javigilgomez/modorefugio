@@ -12,7 +12,7 @@ checklist:
   - { item: "Batería o estación de energía para CPAP, concentrador de oxígeno u otros equipos", nota: "Consulta con el fabricante el consumo y la compatibilidad." }
   - { item: "Nevera portátil o bolsas isotérmicas para medicación que requiere frío" }
   - { item: "Tarjeta con información médica de cada persona (diagnósticos, medicación, alergias, contactos)" }
-productos: [anker-solix-c1000, ecoflow-river-2-pro]
+productos: [jackery-explorer-1000-v2, ecoflow-river-2-pro]
 comparativas: [estaciones-de-energia-portatiles]
 playbooks: [apagon, pandemia, terremoto, ola-de-calor]
 faq:
@@ -20,7 +20,7 @@ faq:
     a: "Solo si sabes usarlo. Un torniquete mal colocado puede causar daño. Si quieres incluirlo, fórmate antes en un curso de primeros auxilios con control de hemorragias."
 fuentes:
   - { nombre: "Cruz Roja Española (cursos de primeros auxilios)", url: "https://www2.cruzroja.es/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Si alguien depende de un equipo eléctrico

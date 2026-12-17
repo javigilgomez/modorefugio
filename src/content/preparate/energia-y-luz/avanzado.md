@@ -12,7 +12,7 @@ checklist:
   - { item: "Cables y adaptadores: XT60/MC4, USB-C PD, mechero de coche" }
   - { item: "Luces LED recargables por estancia" }
   - { item: "Plan de carga: recargar la estación al 80–100 % cada 3 meses" }
-productos: [ecoflow-river-2, bluetti-elite-30-v2, jackery-explorer-240-v2, ecoflow-river-2-pro, anker-solix-c1000]
+productos: [ecoflow-river-2, bluetti-elite-30-v2, jackery-explorer-240-v2, ecoflow-river-2-pro, jackery-explorer-1000-v2]
 comparativas: [estaciones-de-energia-portatiles, powerbanks]
 playbooks: [apagon, ola-de-calor, ola-de-frio, caida-mundial-de-internet]
 faq:
@@ -49,7 +49,7 @@ Prueba nuestra [calculadora de batería](/herramientas/calculadora-bateria/) par
 
 - **250–300 Wh** (RIVER 2, Elite 30 V2, Explorer 240 v2): comunicaciones, luz y móviles durante un día. Pesan 3,5–4,3 kg.
 - **700–800 Wh** (RIVER 2 Pro): suma portátil, ventilador o nevera a ratos.
-- **1 kWh o más** (SOLIX C1000 Gen 2): nevera, equipos médicos o teletrabajo durante un apagón largo.
+- **1 kWh o más** (Jackery Explorer 1000 v2): nevera, equipos médicos o teletrabajo durante un apagón largo.
 
 Fíjate en dos cifras: la **capacidad** (Wh, cuánto tiempo) y la **potencia de salida** (W, qué aparatos puede mover). Un hervidor de 2.000 W no funcionará con una estación de 300 W aunque tenga batería.
 
