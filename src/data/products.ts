@@ -252,7 +252,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Calorías densas en poco espacio', 'Aguantan calor del maletero'],
     contras: ['Sabor monótono', 'Solo para emergencia real, no para el día a día'],
     idealPara: 'Mochila de evacuación y coche.',
-    amazonQuery: 'Datrex 3600 racion emergencia', fuente: 'https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/', destacado: 'Para la mochila',
+    amazonQuery: 'Datrex 3600 racion emergencia', asin: 'B0014EL48S', fuente: 'https://www.datrex.com/product/datrex-emergency-food-ration-20-pack-case/', destacado: 'Para la mochila',
   },
   {
     id: 'convar-7', nombre: 'NRG-5 (ración de emergencia 500 g)', marca: 'Katadyn', tipo: 'Comida de emergencia', nivel: 'avanzado',
@@ -261,7 +261,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Pensadas para almacenar y olvidar', 'Se pueden comer sólidas o en papilla'],
     contras: ['Sabor funcional, no de ocio', 'Caras por caloría frente a conservas de supermercado'],
     idealPara: 'El fondo de reserva del prepper avanzado.',
-    amazonQuery: 'Katadyn NRG-5 ración emergencia', fuente: 'https://www.liofilizado.es/12277-racion-energetica-de-emergencia-20-anos.html',
+    amazonQuery: 'Katadyn NRG-5 ración emergencia', asin: 'B071DMB8NC', fuente: 'https://www.liofilizado.es/12277-racion-energetica-de-emergencia-20-anos.html',
   },
   // ---------- Detectores de monóxido de carbono ----------
   {
@@ -285,21 +285,21 @@ export const PRODUCTOS: Producto[] = [
   {
     id: 'kidde-10lldco', nombre: 'Kidde 10LLDCO', marca: 'Kidde', tipo: 'Detector de monóxido de carbono', nivel: 'basico',
     resumen: 'Detector con batería de litio sellada para toda su vida útil (10 años) y certificación EN 50291-1:2018. Sin pilas que cambiar.',
-    specs: [['Alimentación', 'Litio sellado, 10 años'], ['Alarma', '85 dB a 3 m'], ['Pantalla', 'Digital en ppm con lectura de máximo'], ['Medidas', '116 × 72 × 40 mm'], ['Peso', '140 g'], ['Norma', 'EN 50291-1:2018']],
+    specs: [['Alimentación', 'Litio sellado, 10 años'], ['Alarma', '85 dB a 3 m'], ['Pantalla', 'Digital en ppm con lectura de máximo'], ['Medidas', '119 × 72 × 39 mm'], ['Peso', '160 g'], ['Norma', 'EN 50291-1:2018']],
     pros: ['No hay que cambiar pilas jamás', 'Certificación europea declarada'],
-    contras: ['En la ficha de Amazon.es figura como producto de Amazon UK (envío internacional y plazos largos)', 'Si la batería falla, hay que sustituir todo el aparato'],
+    contras: ['Pocas valoraciones en Amazon.es comparado con los X-Sense', 'Si la batería falla, hay que sustituir todo el aparato'],
     idealPara: 'Quien prefiere colocarlo y olvidarse hasta su fecha de caducidad.',
-    amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', fuente: 'https://www.amazon.es/dp/B09LZ8222W',
+    amazonQuery: 'Kidde 10LLDCO detector monóxido de carbono', asin: 'B00F351Q6O', fuente: 'https://www.amazon.es/dp/B00F351Q6O',
   },
   // ---------- Regalos (guía Navidad y Reyes) ----------
   {
-    id: 'toffcaea-calendario-herramientas', nombre: 'Calendario de herramientas, 24 accesorios (TOFFCAEA)', marca: 'TOFFCAEA', tipo: 'Calendario de herramientas', nivel: 'basico',
-    resumen: 'Caja con 24 ventanas y un accesorio práctico en cada una. Según la ficha incluye puntas de destornillador, destornilladores de precisión, pulsera magnética, cinta métrica de 5 m, tarjeta multifunción, linterna y martillo multifunción. Como regalo de Reyes sirve igual: no hace falta abrir una ventana al día.',
-    specs: [['Contenido', '24 accesorios (según la ficha de Amazon)'], ['Medidas', '30 × 20 × 0,1 cm (plano)'], ['Peso', '800 g'], ['Material de la caja', 'Cartón, papel y plástico']],
-    pros: ['Muchos detalles pequeños en un solo regalo', 'Incluye linterna, cinta métrica y puntas de destornillador', 'Cabe en un cajón o en el maletero'],
-    contras: ['Tiene muy pocas valoraciones todavía (producto nuevo de temporada)', 'Es más un kit de bricolaje y pequeñas reparaciones que de supervivencia pura', 'Las herramientas son pequeñas: no sustituyen a las de calidad'],
-    idealPara: 'Quien disfruta con el bricolaje, el coche o el aire libre y le gustan los regalos con sorpresas.',
-    amazonQuery: 'Calendario de Adviento de herramientas 2026 24 accesorios de supervivencia', fuente: 'https://www.amazon.es/dp/B0HF8JS5XR', destacado: 'El regalo con 24 sorpresas',
+    id: 'esvyit-calendario-aventura', nombre: 'Calendario de aventura al aire libre, 24 días (Esvyit)', marca: 'Esvyit', tipo: 'Calendario de accesorios outdoor', nivel: 'basico',
+    resumen: 'Caja con 24 ventanas y un accesorio de senderismo, ciclismo o acampada en cada una. Según la ficha incluye, entre otros, bastones de trekking plegables, una brújula, gafas y guantes de ciclismo y un calentador de cuello, muchos en color naranja de alta visibilidad. Como regalo de Reyes sirve igual: no hace falta abrir una ventana al día.',
+    specs: [['Contenido', '24 accesorios outdoor (según la ficha de Amazon)'], ['Peso', '1,48 kg'], ['Uso', 'Senderismo, ciclismo y acampada'], ['Fabricante', 'Esvyit']],
+    pros: ['Muchos detalles útiles para el monte en un solo regalo', 'Incluye brújula y bastones plegables', 'Colores llamativos, fáciles de ver en el campo'],
+    contras: ['Pocas valoraciones todavía (producto de temporada)', 'Es un surtido de accesorios básicos: no sustituye a equipo de calidad', 'El contenido exacto puede variar según el lote: revisa la ficha antes de comprar'],
+    idealPara: 'Quien sale al monte, en bici o de acampada y disfruta con los regalos con sorpresas.',
+    amazonQuery: 'Calendario Adviento 2026 kit supervivencia accesorios senderismo', asin: 'B0HJ26287J', fuente: 'https://www.amazon.es/dp/B0HJ26287J', destacado: 'El regalo con 24 sorpresas',
   },
   {
     id: 'light-my-fire-scout', nombre: 'Light My Fire Pedernal de supervivencia Scout', marca: 'Light My Fire', tipo: 'Pedernal de supervivencia', nivel: 'basico',
@@ -308,7 +308,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Funciona con humedad', 'Silbato de emergencia incluido', 'Pequeño, duradero y barato'],
     contras: ['Hay que practicar para encender fuego con él', 'Solo tiene sentido si se usa en el campo, no en el salón'],
     idealPara: 'Un detalle económico para quien va de camping, de monte o de pesca.',
-    amazonQuery: 'Light My Fire pedernal supervivencia Scout', fuente: 'https://www.amazon.es/dp/B07NQDFWTW',
+    amazonQuery: 'Light My Fire Swedish FireSteel 2.0 Scout', asin: 'B00B46VQIY', fuente: 'https://www.amazon.es/dp/B00B46VQIY',
   },
   {
     id: 'victorinox-huntsman', nombre: 'Victorinox Huntsman', marca: 'Victorinox', tipo: 'Navaja multiusos', nivel: 'basico',

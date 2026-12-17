@@ -12,7 +12,7 @@ checklist:
   - { item: "Agua envasada de larga duración para mochila y coche", nota: "Bolsas o latas de 5 años." }
   - { item: "Bidones plegables vacíos", nota: "Para recoger agua de reparto o llenar si avisan de un corte." }
   - { item: "Etiquetas con fecha de llenado en cada bidón" }
-productos: [helguefer-bg20, reliance-aqua-tainer, sawyer-mini, katadyn-befree, datrex-agua]
+productos: [helguefer-bg20, sawyer-mini, katadyn-befree, datrex-agua]
 comparativas: [almacenar-agua, filtros-de-agua]
 playbooks: [corte-de-agua, dana-inundacion, terremoto, desabastecimiento]
 faq:
@@ -25,7 +25,7 @@ faq:
 fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Ministerio de Sanidad: agua de consumo", url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/calidadAguas/home.htm" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Dimensiona tu reserva

@@ -28,16 +28,16 @@ faq:
 fuentes:
   - { nombre: "Ficha X-Sense XC01-R en Amazon.es", url: "https://www.amazon.es/dp/B099ZLQX1G" }
   - { nombre: "Ficha X-Sense XC0C-SR en Amazon.es", url: "https://www.amazon.es/dp/B0D66LK5NP" }
-  - { nombre: "Ficha Kidde 10LLDCO en Amazon.es", url: "https://www.amazon.es/s?k=Kidde+10LLDCO+detector+mon%C3%B3xido+de+carbono&tag=modorefugio-21" }
+  - { nombre: "Ficha Kidde 10LLDCO en Amazon.es", url: "https://www.amazon.es/dp/B00F351Q6O?tag=modorefugio-21" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
-actualizado: 2026-11-30
+actualizado: 2026-12-17
 ---
 
 ## Nuestra recomendación rápida
 
 - **Para la mayoría:** [X-Sense XC0C-SR](https://www.amazon.es/dp/B0D66LK5NP?tag=modorefugio-21): sensor de 10 años, dos pilas AA comunes y pantalla con memoria de máximo.
 - **Para empezar con algo probado:** [X-Sense XC01-R](https://www.amazon.es/dp/B099ZLQX1G?tag=modorefugio-21), con LCD y pilas reemplazables, el modelo anterior de la misma marca.
-- **Si no quieres tocar pilas:** [Kidde 10LLDCO](https://www.amazon.es/s?k=Kidde+10LLDCO+detector+mon%C3%B3xido+de+carbono&tag=modorefugio-21), con litio sellado de 10 años. Ojo: en Amazon.es aparece enviado desde Amazon UK.
+- **Si no quieres tocar pilas:** [Kidde 10LLDCO](https://www.amazon.es/dp/B00F351Q6O?tag=modorefugio-21), con litio sellado de 10 años y pantalla que guarda el pico de CO desde el último reinicio.
 
 Los tres son autónomos, a pilas, con alarma de 85 dB y funcionan aunque se vaya la luz. Esa es justo la condición que importa en un apagón.
 

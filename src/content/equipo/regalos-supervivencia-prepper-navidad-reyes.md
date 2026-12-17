@@ -1,11 +1,11 @@
 ---
 title: "Regalos de supervivencia y prepper para Navidad y Reyes"
-description: "Ideas de regalos de supervivencia y prepper para Navidad y Reyes: calendario de 24 herramientas, navaja suiza, pedernal, filtro de agua, frontal, powerbank, radio y multiherramienta. Para todos los bolsillos."
+description: "Ideas de regalos de supervivencia y prepper para Navidad y Reyes: calendario de aventura con 24 accesorios, navaja suiza, pedernal, filtro de agua, frontal, powerbank, radio y multiherramienta. Para todos los bolsillos."
 photo: mochila
 nivel: basico
 categoria: mochila-72h
-intro: "Si en tu casa hay alguien que va de camping, de monte o simplemente \"se prepara para todo\", este año tienes regalo fácil. Hemos reunido 8 ideas útiles de verdad para Navidad y Reyes, de detalles pequeños a un capricho, con la que más sorpresa da primero: un calendario con 24 herramientas."
-productos: [toffcaea-calendario-herramientas, light-my-fire-scout, lifestraw-personal, victorinox-huntsman, bd-spot-400, anker-zolo-20000, prunus-j369, leatherman-wingman]
+intro: "Si en tu casa hay alguien que va de camping, de monte o simplemente \"se prepara para todo\", este año tienes regalo fácil. Hemos reunido 8 ideas útiles de verdad para Navidad y Reyes, de detalles pequeños a un capricho, con la que más sorpresa da primero: un calendario con 24 accesorios de aventura."
+productos: [esvyit-calendario-aventura, light-my-fire-scout, lifestraw-personal, victorinox-huntsman, bd-spot-400, anker-zolo-20000, prunus-j369, leatherman-wingman]
 criterios:
   - { nombre: "Que se use", detalle: "El mejor regalo prepper es el que acaba en el bolsillo, la mochila o el cajón de casa. Una navaja o una frontal se usan cada semana; un artilugio raro, una vez." }
   - { nombre: "Marca con servicio y repuestos", detalle: "Victorinox, Leatherman, Black Diamond o Anker tienen años de historial. Para un regalo, es mejor una marca conocida que un genérico sin opiniones." }
@@ -17,8 +17,8 @@ faq:
     a: "Una frontal (Black Diamond Spot 400) o un powerbank con cable integrado (Anker Zolo): se usan desde el primer día y sirven en cualquier apagón. Si quieres algo para el monte, la navaja Victorinox Huntsman es un clásico que no falla."
   - q: "¿Qué puedo regalar por menos de 30 €?"
     a: "El pedernal Light My Fire Scout, el filtro LifeStraw Peak Series o el powerbank Anker Zolo son los más ajustados de esta guía. Los precios de Amazon cambian a diario, así que mira el actual antes de comprar."
-  - q: "¿El calendario de herramientas sirve como regalo de Reyes si ya ha empezado diciembre?"
-    a: "Sí. Aunque se vende como calendario de Adviento (24 ventanas), nada obliga a abrir una al día. Se regala como caja con 24 sorpresas, o se abre una ventana al día desde el 1 de enero hasta el 24. Eso sí: es un kit de herramientas pequeñas, más de bricolaje y pequeñas reparaciones que de supervivencia pura, y es un producto nuevo con pocas valoraciones."
+  - q: "¿El calendario de aventura sirve como regalo de Reyes si ya ha empezado diciembre?"
+    a: "Sí. Aunque se vende como calendario de Adviento (24 ventanas), nada obliga a abrir una al día. Se regala como caja con 24 sorpresas, o se abre una ventana al día desde el 1 de enero hasta el 24. Eso sí: es un surtido de accesorios básicos de senderismo, ciclismo y acampada, no equipo de supervivencia de gama alta, y es un producto de temporada con pocas valoraciones."
   - q: "¿Hasta cuándo puedo pedir para que llegue antes de Reyes?"
     a: "Depende del vendedor, del envío y de tu código postal, y Amazon lo muestra en cada ficha (\"llegará el...\"). Como regla general, no lo dejes para los últimos días: pide con unos 10 días de margen antes del 6 de enero, y más si el producto sale de fuera de España. Antes de pagar, comprueba la fecha estimada de entrega que te indica la ficha."
   - q: "¿Puedo llevar una navaja o una multiherramienta encima?"
@@ -28,19 +28,19 @@ faq:
   - q: "¿Estos regalos valen para alguien que no se considera prepper?"
     a: "Sí. Ninguno es raro: son cosas de camping, bricolaje y casa. Lo \"prepper\" es solo el uso que les des el día que falta la luz."
 fuentes:
-  - { nombre: "Ficha del calendario de herramientas en Amazon.es", url: "https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21" }
-  - { nombre: "Ficha Light My Fire Scout en Amazon.es", url: "https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21" }
+  - { nombre: "Ficha del calendario de aventura en Amazon.es", url: "https://www.amazon.es/dp/B0HJ26287J?tag=modorefugio-21" }
+  - { nombre: "Ficha Light My Fire Scout en Amazon.es", url: "https://www.amazon.es/dp/B00B46VQIY?tag=modorefugio-21" }
   - { nombre: "Ficha Victorinox Huntsman en Amazon.es", url: "https://www.amazon.es/dp/B000IAZDEU" }
   - { nombre: "Ficha Leatherman Wingman en Amazon.es", url: "https://www.amazon.es/dp/B079ZXQ6RH" }
   - { nombre: "Ficha PRUNUS J-369 en Amazon.es", url: "https://www.amazon.es/dp/B0BMPNPTZR" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
-actualizado: 2026-12-05
+actualizado: 2026-12-17
 ---
 
 ## Nuestra selección rápida
 
-- **El regalo con más sorpresa:** [Calendario de herramientas con 24 accesorios](https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21). Ideal para quien disfruta con el bricolaje o el aire libre.
-- **Un detalle económico:** [pedernal Light My Fire Scout](https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21) o el [filtro de agua LifeStraw](https://www.amazon.es/s?k=LifeStraw+Peak+Series+personal&tag=modorefugio-21).
+- **El regalo con más sorpresa:** [Calendario de aventura con 24 accesorios](https://www.amazon.es/dp/B0HJ26287J?tag=modorefugio-21). Ideal para quien sale al monte, en bici o de acampada.
+- **Un detalle económico:** [pedernal Light My Fire Scout](https://www.amazon.es/dp/B00B46VQIY?tag=modorefugio-21) o el [filtro de agua LifeStraw](https://www.amazon.es/dp/B09SBPP9R9?tag=modorefugio-21).
 - **El que nunca falla:** [navaja Victorinox Huntsman](https://www.amazon.es/dp/B000IAZDEU?tag=modorefugio-21).
 - **Para la casa y los apagones:** [frontal Black Diamond Spot 400](https://www.amazon.es/dp/B09NQL4S1L?tag=modorefugio-21), [powerbank Anker Zolo](https://www.amazon.es/dp/B0CZ9LH53B?tag=modorefugio-21) y [radio PRUNUS J-369](https://www.amazon.es/dp/B0BMPNPTZR?tag=modorefugio-21).
 - **El capricho:** [multiherramienta Leatherman Wingman](https://www.amazon.es/dp/B079ZXQ6RH?tag=modorefugio-21).
@@ -51,13 +51,13 @@ Un regalo de supervivencia o "prepper" no tiene por qué ser un búnker en minia
 
 Por eso funcionan tan bien como regalo: la persona recibe algo que usa de verdad, no otro objeto de adorno, y encima la deja mejor preparada. Si quieres saber qué le falta, tienes nuestra [lista del kit de 72 horas](/empieza-aqui/kit-72-horas/) y la [calculadora de reserva](/calculadora/) para elegir con criterio.
 
-## El calendario de 24 herramientas: ¿regalo de Navidad o de Reyes?
+## El calendario de aventura de 24 días: ¿regalo de Navidad o de Reyes?
 
-El [calendario de herramientas con 24 accesorios](https://www.amazon.es/s?k=calendario+de+adviento+herramientas+supervivencia&tag=modorefugio-21) se vende como calendario de Adviento, pero ahora que diciembre está en marcha lo mejor es verlo como **una caja de 24 sorpresas**. Dentro hay, según la ficha, puntas de destornillador, destornilladores de precisión, una pulsera magnética, una cinta métrica de 5 metros, una tarjeta multifunción, una linterna y un martillo multifunción.
+El [calendario de aventura con 24 accesorios](https://www.amazon.es/dp/B0HJ26287J?tag=modorefugio-21) se vende como calendario de Adviento, pero ahora que diciembre está en marcha lo mejor es verlo como **una caja de 24 sorpresas**. Dentro hay, según la ficha, accesorios de senderismo, ciclismo y acampada: entre ellos bastones de trekking plegables, una brújula, gafas y guantes de ciclismo y un calentador de cuello, muchos en naranja de alta visibilidad.
 
 Dos cosas que conviene saber antes de comprarlo:
 
-- **No es equipo de supervivencia en serio.** Son herramientas pequeñas de bricolaje y pequeñas reparaciones. Para un adolescente o un manitas, un regalo curioso y con gracia; para alguien que busca equipo para el monte, mejor una navaja o una multiherramienta de las de abajo.
+- **No es equipo de supervivencia en serio.** Son accesorios outdoor básicos. Para un adolescente o alguien que empieza a salir al monte, un regalo curioso y con gracia; para alguien que busca equipo para el monte, mejor una navaja o una multiherramienta de las de abajo.
 - **Tiene pocas valoraciones.** Es un producto nuevo de temporada. Nos parece un buen regalo divertido, pero lo decimos claro para que no esperes herramientas de calidad profesional.
 
 Si te parece buena idea, puedes darlo tal cual en Navidad o en Reyes, o abrir una ventana al día hasta el 24 de enero. Eso es lo bueno de un regalo que no depende de una fecha.
@@ -66,8 +66,8 @@ Si te parece buena idea, puedes darlo tal cual en Navidad o en Reyes, o abrir un
 
 Para compañeros de trabajo, amigos invisibles o para completar un regalo mayor, lo más seguro es un detalle que quepa en el bolsillo:
 
-- **[Pedernal Light My Fire Scout](https://www.amazon.es/s?k=Light+My+Fire+Scout+pedernal&tag=modorefugio-21):** ferrocerio sueco con silbato, funciona mojado y sirve para encender una hoguera o un hornillo de camping.
-- **[LifeStraw Peak Series](https://www.amazon.es/s?k=LifeStraw+Peak+Series+personal&tag=modorefugio-21):** pajita filtrante para beber agua directamente de una fuente natural, un plan B para cualquier mochila. Más en nuestra guía de [filtros de agua](/imprescindibles/filtros-de-agua/).
+- **[Pedernal Light My Fire Scout](https://www.amazon.es/dp/B00B46VQIY?tag=modorefugio-21):** ferrocerio sueco con silbato, funciona mojado y sirve para encender una hoguera o un hornillo de camping.
+- **[LifeStraw Peak Series](https://www.amazon.es/dp/B09SBPP9R9?tag=modorefugio-21):** pajita filtrante para beber agua directamente de una fuente natural, un plan B para cualquier mochila. Más en nuestra guía de [filtros de agua](/imprescindibles/filtros-de-agua/).
 - **[Victorinox Huntsman](https://www.amazon.es/dp/B000IAZDEU?tag=modorefugio-21):** la navaja suiza clásica, con sierra y tijeras, que dura décadas.
 
 ## Regalos para la casa y los apagones
@@ -90,7 +90,7 @@ Si quieres más impacto, junta tres de estas piezas en una caja o en una mochila
 
 1. **Kit de apagón:** frontal + powerbank + radio.
 2. **Kit de monte:** navaja + pedernal + filtro.
-3. **Kit de aventurero:** calendario de herramientas + multiherramienta.
+3. **Kit de aventurero:** calendario de aventura + multiherramienta.
 
 Y si lo que regalas es la mochila entera, empieza por la [mochila de evacuación de 72 horas](/preparate/mochila-72h/).
 

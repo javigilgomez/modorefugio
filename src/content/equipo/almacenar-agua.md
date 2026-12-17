@@ -5,7 +5,7 @@ photo: agua2
 nivel: basico
 categoria: agua
 intro: "Para empezar, agua embotellada sellada, en un sitio fresco y oscuro, y rotada: la que bebes cada día. Cuando quieras más de unos días de reserva, compensa pasar a agua del grifo en bidones de uso alimentario, opacos y con grifo."
-productos: [helguefer-bg20, reliance-aqua-tainer, datrex-agua]
+productos: [helguefer-bg20, datrex-agua]
 criterios:
   - { nombre: "Uso alimentario", detalle: "El recipiente debe ser apto para contacto con alimentos (HDPE alimentario, libre de BPA)." }
   - { nombre: "Tamaño", detalle: "20 L es el máximo razonable para mover a mano (pesa más de 20 kg lleno)." }
@@ -33,7 +33,6 @@ fuentes:
   - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias (1,5 L por persona y día)", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Real Decreto 3/2023: calidad del agua de consumo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" }
-  - { nombre: "Ficha Reliance Aqua-Tainer", url: "https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003" }
 actualizado: 2026-12-17
 ---
 

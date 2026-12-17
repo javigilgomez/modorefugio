@@ -257,12 +257,23 @@ const SIN_AFILIADO = new Set([
   'g-elektro', 'g-wunde', 'g-zecke',
   'k-alu', 'k-geschirr',
   't-hund', 't-katze', 't-streu', 't-kot',
+  // Ola 4 (17/12): sin afiliado en genéricos sin ficha verificada (ropa, papelería, farmacia, mascota, bricolaje genérico)
+  'f-gefroren', 'f-langzeit', 'f-vakuum', 'b-flasche', 'h-notklo', 'h-schuessel', 'g-aug', 'g-kurs', 'g-tourni', 'g-nahtstr',
+  'l-solar', 's-gen', 's-kanister', 'i-karte', 'i-antenne', 'k-holz', 'wo-thermo', 'wo-hand', 'wo-fenster', 'wo-zelt',
+  'si-cord', 'd-mappe', 'd-tresor2', 'r-filterrs', 'ki-spiel', 't-box', 't-napf', 't-apo', 't-chip',
 ]);
 const ASIN_VERIFICADO: Record<string, string> = {
   'l-stirn': 'B09X9PHB9W', 'l-aa': 'B093C9B1HK', 'si-co': 'B0D66LK5NP', 'si-multi': 'B000IAZDEU', 'si-loesch': 'B0CBKBSJLL', 'si-pfeife': 'B00FOJRF64', 'si-tape': 'B002ZXV57C',
   'i-radio': 'B0BMPNPTZR', 'i-pmr': 'B06WP384DF', 'k-gas': 'B08P2WXGZL', 'k-kartusche': 'B09J7Y4PPW', 'k-dose': 'B0086UDNPU',
   'g-kasten': 'B0BDGCLB3C', 'g-thermo': 'B003X5WLVU', 'g-ffp2': 'B09HZNPXFX', 'g-decke': 'B0CZHCXPH4', 'h-handsch': 'B07TG89CCW',
   's-auto': 'B0CZ7BL16W', 'd-tresor': 'B0DPHT6M99',
+  // Ola 4 (17/12): fichas comprobadas hoy en amazon.es
+  'w-tabs': 'B006QJN2OA', 'w-fass': 'B0FJVXYFHJ', 'f-notration': 'B0014EL48S', 'b-thermo': 'B0GGDQ6PWS', 'h-eimer': 'B01L1WXZVQ', 'g-auto': 'B0BDGCLB3C',
+  'l-laterne': 'B07Y3XG9LM', 'l-aaa': 'B094YMYM5G', 'l-streich': 'B0DY7ZBYX7', 'l-akku': 'B00KQ2L9NY', 'l-kurbel': 'B0BMPNPTZR', 'l-knick': 'B07SJ7H6Q5', 'l-reserve': 'B084P89TPL',
+  's-kabel': 'B09LPXJ3RX', 's-usv': 'B081TJ3X7Q', 's-ps2': 'B0BFQD5RMJ', 's-solar': 'B0FH24GTBX', 'i-welt': 'B077Z2P28F',
+  'k-thermo': 'B0GGDQ6PWS', 'k-topf': 'B0DRYQZ85N', 'k-spiritus': 'B000LN7HUC', 'k-esbit': 'B082YMQHL6',
+  'wo-decke': 'B0G6JRFK3G', 'wo-ventil': 'B0992KV5SK', 'wo-schlaf': 'B0BTP9MKMK', 'si-rauch': 'B008YU1BDS', 'si-feuer': 'B0D2RLGQL4', 'si-handsch': 'B09NF2DPXM', 'si-schutz': 'B013KOHPVE',
+  'd-usb': 'B07L9KWG5V', 'r-ruck': 'B0CQ5FYZY3', 'r-kind': 'B0F99GF4L8', 'r-flasche': 'B08PG3GMQ8', 'r-poncho': 'B07SRJ2VSQ', 'r-kompass': 'B00F1CW1U4', 'ki-kuschel': 'B08VHPXZPJ',
 };
 for (const it of ITEMS) {
   if (SIN_AFILIADO.has(it.id)) { delete it.query; delete it.asin; }

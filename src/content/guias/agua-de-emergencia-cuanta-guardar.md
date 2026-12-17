@@ -11,7 +11,7 @@ clave:
   - "<strong>Cómo guardarla:</strong> en su envase original sellado, en un sitio fresco, oscuro y seco, lejos de lejía, gasolina o pinturas, y repartida en dos sitios."
   - "<strong>Cuánto dura:</strong> el agua embotellada lleva fecha de consumo preferente: consúmela y repónla antes. Tira botellas hinchadas, dañadas o con olor raro."
   - "<strong>A partir de unos días:</strong> pasa a bidones alimentarios de 20 L con grifo llenos con agua del grifo, y renuévalos cada 6 meses."
-productos: [helguefer-bg20, reliance-aqua-tainer, datrex-agua, lifestraw-personal]
+productos: [helguefer-bg20, datrex-agua, lifestraw-personal]
 playbooks: [corte-de-agua, apagon, dana-inundacion, desabastecimiento]
 faq:
   - q: "¿Cuánta agua de emergencia necesito por persona?"
@@ -34,7 +34,7 @@ fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Real Decreto 3/2023: calidad del agua de consumo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" }
 publicado: 2026-12-11
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 ## Cuánta agua guardar: la tabla
