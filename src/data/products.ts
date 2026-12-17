@@ -450,6 +450,61 @@ export const PRODUCTOS: Producto[] = [
     idealPara: 'El kit esencial de 256 GB con sus adaptadores, listo en la mochila de evacuación.',
     amazonQuery: 'Peli 1010 caja estanca', asin: 'B000EOQ3GW', fuente: 'https://www.amazon.es/dp/B000EOQ3GW',
   },
+  // ---------- Cocinar sin luz: hornillos (guía 17-dic) ----------
+  {
+    id: 'campingaz-camp-bistro-3', nombre: 'Campingaz Camp Bistro 3', marca: 'Campingaz', tipo: 'Cocina de gas portátil (maletín)', nivel: 'basico',
+    resumen: 'La cocina de maletín de toda la vida: un fuego de 2.200 W sobre una base ancha y estable, con encendido piezoeléctrico y maletín rígido. Admite ollas y sartenes de hasta 26 cm, así que sirve para cocinar de verdad, no solo para calentar agua.',
+    specs: [['Potencia', '2.200 W'], ['Consumo', '160 g/h'], ['Autonomía', 'Hasta 1 h 20 min por cartucho CP 250'], ['Recipientes', '12–26 cm'], ['Peso', '1,6 kg']],
+    pros: ['Base ancha: la olla no vuelca', 'Encendido piezo: no necesita cerillas', 'El cartucho de válvula se puede quitar aunque no esté vacío'],
+    contras: ['Solo para exterior: balcón, terraza o patio abiertos', 'Pierde fuerza con frío intenso (por debajo de unos 5 °C)'],
+    idealPara: 'La cocina principal de un apagón en casa con balcón o terraza: arroz, pasta, legumbres de bote calientes y agua para la familia.',
+    amazonQuery: 'Campingaz Camp Bistro 3', asin: 'B09KNQL782', fuente: 'https://www.amazon.es/dp/B09KNQL782', destacado: 'La más práctica',
+  },
+  {
+    id: 'campingaz-bistro-dlx-stopgaz', nombre: "Campingaz Camp'Bistro DLX Stopgaz", marca: 'Campingaz', tipo: 'Cocina de gas portátil (maletín)', nivel: 'basico',
+    resumen: 'La misma idea que la Bistro 3, con acero inoxidable y el sistema Stopgaz, que corta el gas si la llama se apaga (por una corriente de aire, por ejemplo). Es la más segura de esta guía si en casa hay niños o vas a cocinar con viento.',
+    specs: [['Potencia', '2.200 W'], ['Seguridad', 'Stopgaz (corte de gas sin llama) y protección contra sobrecalentamiento'], ['Consumo', '160 g/h'], ['Autonomía', '1 h 25 min por cartucho CP 250'], ['Peso', '1,8 kg']],
+    pros: ['Corta el gas si se apaga la llama', 'Superficie de acero inoxidable: se limpia en un momento', 'Maletín de transporte incluido'],
+    contras: ['Cuesta bastante más que la Bistro 3', 'Igual que todas: no apta para interior'],
+    idealPara: 'Familias que quieren el máximo de seguridad en una cocina de cartucho.',
+    amazonQuery: "Campingaz Camp'Bistro DLX Stopgaz", asin: 'B07DF2CLML', fuente: 'https://www.amazon.es/dp/B07DF2CLML', destacado: 'La más segura',
+  },
+  {
+    id: 'campingaz-206-s', nombre: 'Campingaz Camping 206 S', marca: 'Campingaz', tipo: 'Hornillo de gas de camping', nivel: 'basico',
+    resumen: 'El hornillo clásico que va montado sobre su cartucho: pequeño, ligero (280 g) y barato. Ideal para la mochila de emergencia o como segundo fuego, aunque es menos estable que una cocina de maletín.',
+    specs: [['Potencia', '1.250 W'], ['Consumo', '90 g/h'], ['Cartucho', 'C206 GLS perforable (190 g)'], ['Autonomía', 'Más de 2 h por cartucho'], ['Peso', '280 g']],
+    pros: ['Muy compacto: cabe en la mochila de 72 horas', 'Gasta poco gas', 'Los cartuchos C206 se encuentran en muchas ferreterías y gasolineras'],
+    contras: ['Centro de gravedad alto: ojo con ollas grandes', 'Encendido con mechero o cerillas', 'El butano del C206 rinde mal con frío'],
+    idealPara: 'Calentar agua y comida para 1–2 personas, en la mochila de evacuación o de reserva en casa.',
+    amazonQuery: 'Campingaz Camping 206 S hornillo', asin: 'B0001P08WY', fuente: 'https://www.amazon.es/dp/B0001P08WY', destacado: 'Para la mochila',
+  },
+  {
+    id: 'campingaz-cp250-pack4', nombre: 'Campingaz CP 250 (pack de 4 cartuchos)', marca: 'Campingaz', tipo: 'Cartucho de gas', nivel: 'basico',
+    resumen: 'Cartuchos de válvula de 220 g con mezcla de butano e isobutano para las cocinas Camp Bistro. Se pueden desconectar a medias y volver a conectar, así que no hace falta gastar uno entero de golpe.',
+    specs: [['Contenido', '220 g de butano/isobutano'], ['Tipo', 'Válvula (se puede desconectar)'], ['Medidas', 'Ø 6,9 × 18 cm'], ['Compatible', 'Cocinas Camp Bistro y Festivo (fabricante)'], ['Unidades', '4']],
+    pros: ['La mezcla con isobutano aguanta mejor el frío que el butano puro', 'Válvula autosellante: se guarda a medio usar', 'Cuatro cartuchos: unos 3–4 días de cocina sencilla para una familia'],
+    contras: ['No sirve para el hornillo 206 S (usa C206)', 'Guárdalos lejos de fuentes de calor y del sol'],
+    idealPara: 'La reserva de combustible para la cocina de maletín: cuenta un cartucho por día y familia.',
+    amazonQuery: 'Campingaz CP250 pack 4 cartuchos', asin: 'B00OLPWHTC', fuente: 'https://www.amazon.es/dp/B00OLPWHTC',
+  },
+  {
+    id: 'campingaz-c206-gls-pack3', nombre: 'Campingaz C206 GLS (pack de 3 cartuchos)', marca: 'Campingaz', tipo: 'Cartucho de gas', nivel: 'basico',
+    resumen: 'Cartuchos perforables de 190 g de butano para el hornillo 206 S. El sistema GLS (Gas Lock System) permite desmontarlos con gas dentro de forma segura.',
+    specs: [['Contenido', '190 g de butano'], ['Tipo', 'Perforable con cierre GLS'], ['Compatible', 'Hornillos Campingaz 206 y similares'], ['Unidades', '3']],
+    pros: ['El combustible de camping más fácil de encontrar en España', 'Barato por gramo de gas'],
+    contras: ['Butano puro: por debajo de unos 5 °C pierde mucha presión', 'Solo para hornillos de cartucho perforable'],
+    idealPara: 'La reserva para el hornillo 206 S: con 3 cartuchos tienes unas 6 horas de fuego.',
+    amazonQuery: 'Campingaz C206 GLS pack 3', asin: 'B0F3TX39XW', fuente: 'https://www.amazon.es/dp/B0F3TX39XW',
+  },
+  {
+    id: 'esbit-hornillo-bolsillo-cortavientos', nombre: 'Esbit hornillo de bolsillo con cortavientos', marca: 'Esbit', tipo: 'Hornillo de combustible sólido', nivel: 'basico',
+    resumen: 'Un hornillo plegable de acero que funciona con pastillas de combustible sólido: ni gas, ni válvulas, ni nada que se estropee. Cada pastilla de 27 g arde unos 15 minutos. Es el plan B que cabe en un bolsillo.',
+    specs: [['Combustible', 'Pastillas sólidas Esbit (incluye 2 × 27 g)'], ['Combustión', 'Unos 15 min por pastilla de 27 g'], ['Alturas de olla', '2'], ['Material', 'Acero galvanizado'], ['Peso', '170 g']],
+    pros: ['Las pastillas se guardan años y no tienen fugas', 'Cabe en la mochila, en la guantera o en el kit del coche', 'Cortavientos incluido'],
+    contras: ['Calienta despacio: para agua y latas, no para cocinar de verdad', 'Deja olor y algo de hollín en la olla'],
+    idealPara: 'El respaldo de emergencia en la mochila de 72 horas o en el coche, y el plan B si se acaba el gas.',
+    amazonQuery: 'Esbit hornillo bolsillo cortavientos', asin: 'B082YMQHL6', fuente: 'https://www.amazon.es/dp/B082YMQHL6', destacado: 'Plan B',
+  },
 ];
 
 export const prodById = (id: string) => {
@@ -502,6 +557,12 @@ Object.assign(TIPO_PHOTO, {
   'Memoria USB doble USB-C/USB-A': { key: 'prod-generico', alt: 'Memoria USB con conector USB-C y USB-A, ilustración sin marca' },
   'Funda para disco duro': { key: 'prod-generico', alt: 'Funda acolchada para disco duro, ilustración sin marca' },
   'Caja estanca pequeña': { key: 'prod-generico', alt: 'Caja estanca pequeña, ilustración sin marca' },
+});
+Object.assign(TIPO_PHOTO, {
+  'Cocina de gas portátil (maletín)': { key: 'prod-cocina-gas', alt: 'Cocina de gas portátil tipo maletín con un fuego, ilustración sin marca' },
+  'Hornillo de gas de camping': { key: 'prod-hornillo-gas', alt: 'Hornillo de gas de camping montado sobre su cartucho, ilustración sin marca' },
+  'Cartucho de gas': { key: 'prod-cartucho-gas', alt: 'Cartuchos de gas para hornillo, ilustración sin marca' },
+  'Hornillo de combustible sólido': { key: 'prod-hornillo-solido', alt: 'Hornillo plegable de pastillas de combustible sólido, ilustración sin marca' },
 });
 const GENERIC_PHOTO = { key: 'prod-generico', alt: 'Producto genérico, ilustración sin marca' };
 const tiposSinFoto = [...new Set(PRODUCTOS.map((p) => p.tipo))].filter((t) => !TIPO_PHOTO[t]);

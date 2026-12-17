@@ -55,7 +55,11 @@ export const PHOTO_FILES: Record<string, string> = {
   "prod-navaja": "producto-navaja-multiusos",
   "prod-multitool": "producto-multiherramienta",
   "prod-kalender": "producto-calendario-adviento",
-  "prod-walkie": "producto-walkie-talkie"
+  "prod-walkie": "producto-walkie-talkie",
+  "prod-cocina-gas": "producto-cocina-gas-portatil",
+  "prod-hornillo-gas": "producto-hornillo-gas-camping",
+  "prod-cartucho-gas": "producto-cartucho-gas",
+  "prod-hornillo-solido": "producto-hornillo-combustible-solido"
 };
 for (const [k, f] of Object.entries(PHOTO_FILES)) if (map[f] && !map[k]) map[k] = map[f];
 export interface Credit { autor: string; autorUrl?: string; fuente: string; url: string; licencia: string; licenciaUrl?: string; alt: string }

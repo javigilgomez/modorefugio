@@ -355,5 +355,29 @@
   "fuente": "Modo Refugio",
   "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
   "alt": "Dos walkie-talkies genéricos, sin marca"
+ },
+ "prod-cocina-gas": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Cocina de gas portátil tipo maletín con un fuego, ilustración sin marca"
+ },
+ "prod-hornillo-gas": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Hornillo de gas de camping montado sobre su cartucho, ilustración sin marca"
+ },
+ "prod-cartucho-gas": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Cartuchos de gas para hornillo, ilustración sin marca"
+ },
+ "prod-hornillo-solido": {
+  "autor": "Imagen generada para Modo Refugio",
+  "fuente": "Modo Refugio",
+  "licencia": "Uso propio del sitio (tipo de producto genérico, sin marca)",
+  "alt": "Hornillo plegable de pastillas de combustible sólido, ilustración sin marca"
  }
 }

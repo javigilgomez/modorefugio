@@ -51,3 +51,5 @@ Un adulto necesita del orden de 2.000–2.500 kcal al día (más si hace esfuerz
 - Hornillo de cartucho o de bombona en el **exterior** o balcón abierto.
 - Ollas con tapa y técnicas de **cocción pasiva**: llevas a ebullición unos minutos y terminas la cocción envolviendo la olla en mantas o en una caja aislada. Ahorra mucho combustible.
 - Legumbres en remojo desde la noche anterior para reducir el tiempo de cocción.
+
+¿Qué hornillo comprar y cuántos cartuchos guardar? Lo tienes en la guía [hornillo de camping para emergencias y apagones](/preparate/alimentos/hornillo-camping-emergencias-apagon/), con una tabla de gas por personas y días.
