@@ -98,4 +98,14 @@ const guias = defineCollection({
   }),
 });
 
-export const collections = { playbooks, preparate, equipo, guias };
+// Contenido ampliado de las paginas "Preparate por riesgo": /preparate/riesgo/<slug>/ (el id coincide con el del playbook)
+const riesgos = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/riesgos' }),
+  schema: z.object({
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    fuentes: z.array(fuente).default([]),
+    actualizado: z.coerce.date(),
+  }),
+});
+
+export const collections = { playbooks, preparate, equipo, guias, riesgos };

@@ -38,7 +38,7 @@ fuentes:
   - { nombre: "OCU: calefacción en casa", url: "https://www.ocu.org/vivienda-y-energia/calefaccion" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
 publicado: 2026-12-11
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 Sin electricidad, casi todas las calefacciones de una casa se paran y, con 3 °C en la calle, la vivienda se enfría en pocas horas. El mayor riesgo no es el frío en sí, sino **lo que se usa para combatirlo**: es lo que más gente lleva al hospital cada invierno. Aquí tienes cómo mantener a tu familia caliente sin electricidad, qué aparatos son seguros dentro de casa y cuáles no deberían entrar nunca.
@@ -133,6 +133,9 @@ El **monóxido de carbono (CO)** es un gas que no huele, no se ve y no irrita. S
 - **El coche en marcha en el garaje** para calentarte o cargar el móvil.
 
 Un **detector de monóxido de carbono** con pilas cuesta menos que una bombona de butano y es la compra más importante de esta guía si vas a usar cualquier aparato de combustión. Tienes la comparativa completa en [detectores de monóxido de carbono](/imprescindibles/detector-monoxido-carbono/).
+
+
+Con cualquier estufa, brasero o vela encendidos, ten también un extintor de polvo ABC y una manta ignífuga a mano, lejos del foco de calor: en la guía de [extintor para casa](/preparate/seguridad/extintor-para-casa/) explicamos cuál comprar y cómo usarlo.
 
 ## Qué tener preparado: lista de compra para un apagón de invierno
 

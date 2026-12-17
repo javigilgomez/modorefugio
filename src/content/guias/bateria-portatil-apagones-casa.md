@@ -101,7 +101,7 @@ Una batería de emergencia pasa años guardada y se usa a fondo cuando toca: **L
 
 - **En el enchufe**, en cuanto vuelva la luz: las estaciones actuales se cargan en 1 hora o menos. Es la razón para tenerla siempre al 100 %.
 - **Con el coche**, por la toma de 12 V: lenta (unos 100 W), y siempre con el coche **en el exterior** y el motor en marcha a ratos. Nunca en un garaje cerrado.
-- **Con paneles solares plegables**: un panel de 100 W da unos 300–500 Wh en un día despejado de invierno en la mayor parte de España, y bastante más en verano. Comprueba que el conector del panel (XT60, Anderson, MC4) coincide con tu estación o compra el [cable adaptador](/imprescindibles/estaciones-de-energia-portatiles/) adecuado.
+- **Con paneles solares plegables**: un panel de 100 W da unos 300–500 Wh en un día despejado de invierno en la mayor parte de España, y bastante más en verano. Comprueba que el conector del panel (XT60, Anderson, MC4) coincide con tu estación o compra el [cable adaptador](/imprescindibles/estaciones-de-energia-portatiles/) adecuado. Qué panel elegir según tu estación y cuánto produce en cada zona de España, en la guía de [paneles solares portátiles](/imprescindibles/paneles-solares-portatiles/).
 - **Un generador de gasolina** solo tiene sentido en casas con jardín y siempre al aire libre, lejos de ventanas: los gases matan.
 
 ## Criterios de compra: lo que mirar en la ficha

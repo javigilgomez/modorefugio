@@ -25,7 +25,7 @@ faq:
     a: "Las de litio aguantan más años guardadas, funcionan mejor con frío y pesan menos, pero son más caras. Las alcalinas sirven si las revisas y renuevas. Nunca guardes pilas dentro de los aparatos durante años: pueden sulfatarse."
 fuentes:
   - { nombre: "112 Andalucía: recomendaciones ante un apagón", url: "https://www.juntadeandalucia.es/presidencia/portavoz/emergencias112/204138/junta/activa/situacion2/plan/emergencias/proteccion/civil/apagon" }
-actualizado: 2026-12-10
+actualizado: 2026-12-17
 ---
 
 ## Linternas, no velas
@@ -54,6 +54,6 @@ Si quieres saber cuántas horas te dura cada aparato con una batería concreta, 
 
 Tener el powerbank... descargado. Las baterías de litio pierden carga con el tiempo. Pon una alarma cada tres meses para recargarlo, o mejor aún, úsalo habitualmente y recárgalo siempre después.
 
-> **¿Quieres más autonomía?** El [nivel avanzado](/preparate/energia-y-luz/avanzado/) explica estaciones de energía, paneles solares, SAI para el router y cómo calcular cuántas horas te dura cada aparato.
+> **¿Quieres más autonomía?** El [nivel avanzado](/preparate/energia-y-luz/avanzado/) explica estaciones de energía, paneles solares, SAI para el router y cómo calcular cuántas horas te dura cada aparato. Si el apagón puede durar días, mira también qué [panel solar portátil](/imprescindibles/paneles-solares-portatiles/) encaja con tu batería.
 
 > **¿Cuánta batería necesitas?** La guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/) tiene la tabla de horas reales para router, móviles, CPAP y nevera según el tamaño de la batería.

@@ -85,7 +85,7 @@ Tras un apagón, un temporal o una inundación aparecen los oportunistas: falsos
 
 - [ ] Detector de humo en el pasillo de los dormitorios, probado este mes.
 - [ ] Detector de CO si tienes caldera, estufa o chimenea.
-- [ ] Extintor ABC accesible y manta ignífuga en la cocina.
+- [ ] Extintor ABC accesible y manta ignífuga en la cocina (aquí explicamos [qué extintor comprar para casa y cómo usarlo](/preparate/seguridad/extintor-para-casa/)).
 - [ ] Linterna en la mesilla de cada dormitorio.
 - [ ] Todos saben cerrar agua, gas y luz.
 - [ ] Teléfonos de urgencia del gas y del 112 apuntados en papel.

@@ -54,6 +54,8 @@ actualizado: 2026-12-17
 - **Para el coche o la mochila de 72 h:** Jackery Explorer 240 v2, la más ligera (3,6 kg) con USB-C de 100 W.
 - **Para apagones largos o equipos médicos:** Jackery Explorer 1000 v2, en la clase de 1 kWh, con 1.500 W de salida y hasta 400 W de entrada solar.
 
+¿Vas a recargarla con el sol? Compara modelos de 28 a 220 W, conectores y producción real en invierno y en verano en nuestra guía de [paneles solares portátiles para apagones](/imprescindibles/paneles-solares-portatiles/).
+
 ## Qué estación según tu casa
 
 - **Piso en ciudad, sin balcón:** entre 256 y 288 Wh es suficiente para lo que de verdad importa en las primeras 24 horas: router, móviles, luces LED y radio. Más capacidad pesa y cuesta más de lo que podrás recargar sin sol.

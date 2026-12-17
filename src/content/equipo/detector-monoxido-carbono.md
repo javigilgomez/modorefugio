@@ -92,6 +92,9 @@ En ambos casos, **no lo dejes a pilas bajas todo el invierno**: pon una alarma e
 
 Existen detectores combinados de humo y CO. Pueden ser cómodos, pero si falla uno de los dos sensores sustituyes ambos, y la colocación ideal no siempre es la misma (el humo sube al techo; el CO se mezcla con el aire de la habitación). Para un piso normal, un detector de CO independiente más un detector de humo en el pasillo es más flexible.
 
+
+El detector de CO no avisa del humo de un incendio: combínalo con un detector de humo y, si usas estufas o hornillos en un apagón, con un extintor y una manta ignífuga a mano. Lo explicamos en la guía de [extintor para casa](/preparate/seguridad/extintor-para-casa/).
+
 ## Dónde colocarlo
 
 1. **Siempre sigue el manual de tu modelo.** Las alturas recomendadas varían.

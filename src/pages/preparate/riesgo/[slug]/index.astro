@@ -1,5 +1,7 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
+import Faq from '../../../../components/Faq.astro';
+import Sources from '../../../../components/Sources.astro';
 import Base from '../../../../layouts/Base.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import Photo from '../../../../components/Photo.astro';
@@ -18,11 +20,15 @@ const { pb } = Astro.props;
 const d = pb.data;
 const equipo = (await getCollection('equipo')).filter((e) => d.comparativas.includes(e.id));
 const n = d.nombre.toLowerCase();
+const rx = (await getCollection('riesgos')).find((r) => r.id === pb.id);
+const RxContent = rx ? (await render(rx)).Content : null;
+const modified = rx ? rx.data.actualizado : d.actualizado;
+const rxFaq = rx ? rx.data.faq : [];
 const title = `Cómo prepararse para ${PARA[pb.id] ?? n}: lista básica y avanzada`;
 const crumbs = [{ name: 'Prepárate', href: '/preparate/' }, { name: `Por riesgo: ${d.nombre}`, href: `/preparate/riesgo/${pb.id}/` }];
 ---
 <Base title={title} description={`Qué tener preparado antes: lista básica para todos y nivel avanzado para ${n}. Con enlaces al playbook de qué hacer cuando pasa.`} crumbs={crumbs} image={`/og/playbook-${pb.id}.png`}
-  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'es', dateModified: d.actualizado.toISOString(), mainEntityOfPage: `${SITE.url}/preparate/riesgo/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }]}>
+  schema={[{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: 'es', dateModified: modified.toISOString(), mainEntityOfPage: `${SITE.url}/preparate/riesgo/${pb.id}/`, author: { '@type': 'Organization', name: SITE.name } }, ...(rxFaq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: rxFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) }] : [])]}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
@@ -45,6 +51,13 @@ const crumbs = [{ name: 'Prepárate', href: '/preparate/' }, { name: `Por riesgo
         <Checklist id={`riesgo-${pb.id}-a`} items={d.prepara.avanzado} recommend />
       </section>
     </div>
+    {RxContent && (
+      <div class="rx">
+        <article class="prose"><RxContent /></article>
+        <Faq items={rxFaq} />
+        <Sources items={rx!.data.fuentes} updated={modified} />
+      </div>
+    )}
     <div class="pbcta">
       <div><p class="eyebrow" style="color:var(--color-playbook)"><Icon name="siren" size={16} /> The Playbook</p><h2>¿Y cuando pase? Ten el plan impreso</h2><p class="muted">Paso a paso para los primeros minutos, horas y días. Descárgalo y guárdalo con tu kit.</p></div>
       <div class="pbcta__b"><a href={`/playbook/${pb.id}/`} class="btn btn--playbook btn--lg">Abrir playbook</a><a href={`/pdf/playbook-${pb.id}.pdf`} class="btn btn--ghost btn--lg" download><Icon name="file-down" size={18} /> PDF</a></div>
@@ -68,5 +81,8 @@ const crumbs = [{ name: 'Prepárate', href: '/preparate/' }, { name: `Por riesgo
   .pbcta p{margin:0}
   .pbcta__b{display:flex;gap:var(--space-3);flex-wrap:wrap}
   .pbcta .btn--ghost{color:var(--color-playbook-text)}
+  .rx{margin:var(--space-12) auto 0;max-width:760px}
+  .rx .prose :global(table){display:block;max-width:100%;overflow-x:auto;width:100%;border-collapse:collapse;font-size:var(--size-sm)}
+  .rx .prose :global(th),.rx .prose :global(td){border-bottom:1px solid var(--color-border);padding:.5em .6em;text-align:left;vertical-align:top}
   .phero .phero__inner{padding-bottom:calc(var(--space-16) + var(--space-4))}
 </style>
