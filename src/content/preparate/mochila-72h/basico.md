@@ -1,5 +1,5 @@
 ---
-title: "Mochila de emergencia 72 horas: lista básica y PDF para imprimir"
+title: "Mochila de emergencia 72 horas: lista completa de qué llevar y PDF para imprimir"
 description: "Qué meter en una mochila de emergencia de 72 horas (kit de la UE): lista por persona, peso recomendado y dónde guardarla. Descarga la lista en PDF para imprimir."
 categoria: mochila-72h
 nivel: basico
@@ -33,7 +33,7 @@ faq:
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación de la Unión", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "IGN: qué hacer antes de un terremoto (kit)", url: "https://www.ign.es/web/resources/sismologia/qhacer/qhacer.html" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Casa o mochila: no son lo mismo

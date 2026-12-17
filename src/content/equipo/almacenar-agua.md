@@ -11,6 +11,9 @@ criterios:
   - { nombre: "Tamaño", detalle: "20 L es el máximo razonable para mover a mano (pesa más de 20 kg lleno)." }
   - { nombre: "Grifo y boca ancha", detalle: "El grifo evita derrames y la boca ancha facilita limpiarlo." }
   - { nombre: "Apilable", detalle: "Ahorra muchísimo espacio en el trastero." }
+rapida:
+  - { perfil: "Para la reserva de casa", prod: helguefer-bg20, motivo: "Bidón alimentario de 20 L con grifo: llénalo con agua del grifo y renuévala cada 6 meses." }
+  - { perfil: "Para mochila y coche", prod: datrex-agua, motivo: "Bolsas de 125 ml con 5 años de vida útil según el fabricante: no hay que rotarlas." }
 faq:
   - q: "¿Cuánta agua embotellada tengo que guardar en casa?"
     a: "Unos 3 litros por persona y día: 9 litros por persona para 3 días, 36 litros en una familia de 4 y 42 litros por persona para dos semanas. Tienes la tabla completa en la guía de <a href=\"/preparate/agua/agua-de-emergencia-cuanta-guardar/\">cuánta agua de emergencia guardar</a>."
@@ -31,7 +34,7 @@ fuentes:
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
   - { nombre: "Real Decreto 3/2023: calidad del agua de consumo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628" }
   - { nombre: "Ficha Reliance Aqua-Tainer", url: "https://ferrehogar.es/p/reliance-aqua-tainer-bidon-26-5-litros-con-llave-para-agua-potable-00941003" }
-actualizado: 2026-12-11
+actualizado: 2026-12-17
 ---
 
 **Respuesta rápida:** guarda agua embotellada sellada en su envase original, en un sitio fresco, oscuro y seco, lejos de productos químicos, y repártela en dos sitios. Cuenta con 3 litros por persona y día ([tabla de litros por personas y días](/preparate/agua/agua-de-emergencia-cuanta-guardar/)) y consume siempre la más antigua antes de su fecha de consumo preferente.

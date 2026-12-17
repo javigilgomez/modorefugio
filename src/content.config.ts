@@ -63,7 +63,9 @@ const equipo = defineCollection({
     nivel: z.enum(['basico', 'avanzado', 'ambos']),
     categoria: z.string(),
     intro: z.string(),
+    seoTitle: z.string().optional(), // <title> SEO si difiere del H1 (el H1 sigue siendo el nombre del producto)
     productos: z.array(z.string()),
+    rapida: z.array(z.object({ perfil: z.string(), prod: z.string(), motivo: z.string() })).default([]), // "Nuestra recomendación rápida" (solo productos con ASIN verificado)
     criterios: z.array(z.object({ nombre: z.string(), detalle: z.string() })),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     fuentes: z.array(fuente).default([]),

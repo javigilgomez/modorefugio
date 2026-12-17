@@ -77,6 +77,13 @@ const schema = [
 
         <CalcCta level={isBasic ? 1 : isPrep ? 3 : 2} />
 
+        {equipo.length > 0 && (
+          <aside class="buyguide" aria-label="Guías de compra">
+            <p class="buyguide__k"><Icon name="star" size={18} /> ¿Vas a comprar algo de esta lista? Nuestras guías de compra</p>
+            <ul>{equipo.map((e) => <li><a href={'/imprescindibles/' + e.id + '/'}>{e.data.title}: cuál elegir →</a><span>{e.data.description}</span></li>)}</ul>
+          </aside>
+        )}
+
         <article class="prose"><Content /></article>
 
         {guias.length > 0 && (

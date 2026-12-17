@@ -18,9 +18,13 @@ playbooks: [corte-de-agua, apagon, pandemia, dana-inundacion]
 faq:
   - q: "¿Cómo uso el WC si no hay agua?"
     a: "Coloca una bolsa de basura resistente dentro de la taza (o de un cubo), usa un poco de serrín, arena de gato o papel para absorber, ciérrala bien tras cada uso o al final del día y guárdala en un cubo con tapa, fuera de la vivienda si es posible."
+  - q: "¿Qué productos de higiene guardar para una emergencia?"
+    a: "Toallitas húmedas, gel hidroalcohólico, jabón en pastilla, papel higiénico, bolsas de basura resistentes con bridas, productos menstruales o pañales si hacen falta y un cubo con tapa. Con eso cubres 3 días sin agua corriente."
+  - q: "¿Cómo me lavo si no hay agua corriente?"
+    a: "Con toallitas húmedas y gel hidroalcohólico para el día a día, y con un barreño y poca agua (lavado por partes) cuando puedas. Reserva el agua potable para beber y cocinar; para lavarte puede servir agua no potable si no tienes heridas."
 fuentes:
   - { nombre: "OMS: agua, saneamiento e higiene", url: "https://www.who.int/es/news-room/fact-sheets/detail/sanitation" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Manos limpias, salud protegida

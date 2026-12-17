@@ -30,7 +30,7 @@ const schema = [
 ];
 const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin) : amazonSearchUrl(p.amazonQuery));
 ---
-<Base title={d.title} description={d.description} type="article" modified={d.actualizado} crumbs={crumbs} schema={schema}>
+<Base title={d.seoTitle ?? d.title} description={d.description} type="article" modified={d.actualizado} crumbs={crumbs} schema={schema}>
   <section class="phero">
     <div class="phero__img"><Photo k={d.photo} eager sizes="100vw" /></div>
     <div class="container phero__inner">
@@ -41,6 +41,21 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
     </div>
   </section>
   <div class="container container--narrow section--tight">
+    {d.rapida.length > 0 && (
+      <section class="qpick" aria-labelledby="qpick-h">
+        <h2 id="qpick-h">Nuestra recomendación rápida</h2>
+        <div class="qpick__grid">
+          {d.rapida.map((r) => { const p = prodById(r.prod); return (
+            <div class="qpick__card">
+              <p class="qpick__who">{r.perfil}</p>
+              <h3>{p.nombre}</h3>
+              <p class="qpick__why">{r.motivo}</p>
+              {AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank" data-product={p.nombre}>Ver precio en Amazon</a>}
+            </div>
+          ); })}
+        </div>
+      </section>
+    )}
     <h2>De un vistazo</h2>
     <div class="cmp-wrap">
       <table class="cmp">

@@ -76,7 +76,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Funciona con pilas AA normales si todo lo demás falla', 'Pensada para el mercado europeo', 'Puede dar algo de carga al móvil'],
     contras: ['Sin onda corta', 'La manivela da poca carga por minuto (es normal en todas)'],
     idealPara: 'El kit básico de cualquier casa en España.',
-    amazonQuery: 'Midland ER300 radio emergencia', fuente: 'https://support.midlandeurope.com/media/manual/c/9/d/6/c9d6f5fbf891d741b0e6db652064edcad6ddab15_MANUAL_ER300.pdf', destacado: 'Fácil de encontrar en España',
+    amazonQuery: 'Midland ER300 radio emergencia', asin: 'B00SXA05QI', fuente: 'https://support.midlandeurope.com/media/manual/c/9/d/6/c9d6f5fbf891d741b0e6db652064edcad6ddab15_MANUAL_ER300.pdf', destacado: 'Fácil de encontrar en España',
   },
   {
     id: 'sangean-mmr-88', nombre: 'Sangean MMR-88 DAB', marca: 'Sangean', tipo: 'Radio de emergencia', nivel: 'basico',
@@ -113,7 +113,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Sistema híbrido batería/pilas', 'Luz roja para no deslumbrar', 'Muy buena autonomía en modo bajo'],
     contras: ['Cable de carga no incluido', 'Precio superior a frontales de pilas'],
     idealPara: 'La frontal de casa y de la mochila de evacuación.',
-    amazonQuery: 'Petzl Actik Core', fuente: 'https://www.petzl.com/es/es/sport/productos/linternas-frontales-multisport/actik-core/ACTIK-CORE_SPO_a2mTx000000o12YIAQ.html', destacado: 'Buena para casi todo',
+    amazonQuery: 'Petzl Actik Core', asin: 'B09X9PHB9W', fuente: 'https://www.petzl.com/es/es/sport/productos/linternas-frontales-multisport/actik-core/ACTIK-CORE_SPO_a2mTx000000o12YIAQ.html', destacado: 'Buena para casi todo',
   },
   {
     id: 'bd-spot-400', nombre: 'Black Diamond Spot 400', marca: 'Black Diamond', tipo: 'Linterna frontal', nivel: 'basico',
