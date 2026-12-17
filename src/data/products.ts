@@ -51,6 +51,42 @@ export const PRODUCTOS: Producto[] = [
     amazonQuery: 'Jackery Explorer 300 Plus', fuente: 'https://wattlong.com/models/',
   },
   {
+    id: 'bluetti-elite-30-v2', nombre: 'BLUETTI Elite 30 V2', marca: 'BLUETTI', tipo: 'Estación de energía portátil', nivel: 'avanzado',
+    resumen: 'Relevo del EB3A en la gama pequeña de BLUETTI: 288 Wh con 600 W continuos, el doble de potencia que la mayoría de estaciones de su tamaño, y modo SAI para el router.',
+    specs: [['Capacidad', '288 Wh'], ['Salida AC', '600 W (Power Lifting 1.500 W)'], ['Batería', 'LiFePO4 (más de 3.000 ciclos)'], ['Recarga', '0-80 % en 45 min en enchufe'], ['SAI', 'conmutación en 10 ms'], ['Peso', '4,3 kg']],
+    pros: ['600 W continuos en solo 4,3 kg', 'Modo SAI: el router no se apaga cuando cae la luz', 'Recarga muy rápida en cuanto vuelve la corriente'],
+    contras: ['288 Wh siguen siendo gama pequeña', 'Power Lifting solo sirve para resistencias (hervidor, tostadora), con potencia reducida'],
+    idealPara: 'Piso en ciudad que quiere algo de potencia: router en modo SAI, portátil y un hervidor pequeño a ratos.',
+    amazonQuery: 'BLUETTI Elite 30 V2 288Wh', asin: 'B0F9FN228S', fuente: 'https://www.amazon.es/dp/B0F9FN228S', destacado: 'Más potencia en tamaño pequeño',
+  },
+  {
+    id: 'jackery-explorer-240-v2', nombre: 'Jackery Explorer 240 v2', marca: 'Jackery', tipo: 'Estación de energía portátil', nivel: 'avanzado',
+    resumen: 'La más ligera de la comparativa: 256 Wh LiFePO4 en 3,6 kg, con USB-C de 100 W para cargar un portátil sin pasar por el inversor.',
+    specs: [['Capacidad', '256 Wh'], ['Salida AC', '300 W (pico 600 W)'], ['Batería', 'LiFePO4 (80 % tras 3.000 ciclos)'], ['USB-C', '100 W bidireccional'], ['Solar', 'paneles de 100 W (carga en unas 3 h)'], ['Peso', '3,6 kg']],
+    pros: ['Muy ligera: cabe en el maletero o en un armario', 'USB-C de 100 W, más eficiente que el enchufe para portátiles', 'Carga completa en 1 h con el modo de emergencia de la app'],
+    contras: ['Solo 300 W continuos en el enchufe', 'SAI de 20 ms, algo más lento que el de sus rivales'],
+    idealPara: 'Coche, caravana o mochila de 72 h: móviles, portátil, luces LED y radio con el menor peso posible.',
+    amazonQuery: 'Jackery Explorer 240 v2', asin: 'B0CYLP7M8P', fuente: 'https://www.amazon.es/dp/B0CYLP7M8P', destacado: 'La más ligera',
+  },
+  {
+    id: 'katadyn-micropur-forte', nombre: 'Katadyn Micropur Forte (100 pastillas)', marca: 'Katadyn', tipo: 'Pastillas potabilizadoras', nivel: 'basico',
+    resumen: 'El complemento químico del filtro: desinfectan también virus, que los filtros de fibra hueca no retienen. Una pastilla trata un litro de agua clara.',
+    specs: [['Dosis', '1 pastilla = 1 L'], ['Tiempo de contacto', '30 min bacterias y virus · 2 h Giardia (agua clara)'], ['Principio activo', 'Iones de plata y cloro'], ['Caducidad', '5 años'], ['Envase', '100 pastillas (100 L)']],
+    pros: ['Actúan también contra virus', 'Ligeras y sin mantenimiento: ideales para guardar en el kit', 'Cinco años de caducidad'],
+    contras: ['Hay que esperar 30 min (2 h si te preocupa la Giardia)', 'No eliminan turbidez ni químicos: filtra antes si el agua está turbia', 'Dejan algo de sabor a cloro'],
+    idealPara: 'Desinfectar agua dudosa tras una DANA o un corte de agua, y complementar el filtro portátil contra virus.',
+    amazonQuery: 'Katadyn Micropur Forte pastillas', asin: 'B006QJN2OA', fuente: 'https://www.amazon.es/dp/B006QJN2OA', destacado: 'Contra virus',
+  },
+  {
+    id: 'ledlenser-ml6-warm', nombre: 'Ledlenser ML6 Warm Light', marca: 'Ledlenser', tipo: 'Farol LED recargable', nivel: 'basico',
+    resumen: 'Un farol para iluminar una habitación entera sin deslumbrar: luz cálida, hasta 240 horas en modo mínimo y función de powerbank para el móvil.',
+    specs: [['Potencia', '750 lm (luz cálida)'], ['Autonomía', 'hasta 240 h en modo mínimo'], ['Batería', 'Li-ion 18650 recargable por USB'], ['Extras', 'Powerbank USB, luz roja, imán y gancho'], ['Peso', '280 g']],
+    pros: ['Ilumina toda la estancia sin deslumbrar', 'Imán y gancho: se cuelga de la campana o de una lámpara', 'Hace de powerbank para el móvil'],
+    contras: ['No acepta pilas comunes, solo su batería 18650', 'Más caro que un farol de camping genérico'],
+    idealPara: 'Luz de ambiente para el salón o la cocina durante un apagón: cenar, jugar con los niños o cuidar de alguien.',
+    amazonQuery: 'Ledlenser ML6 Warm Light', asin: 'B07Y3XG9LM', fuente: 'https://www.amazon.es/dp/B07Y3XG9LM', destacado: 'Luz de ambiente',
+  },
+  {
     id: 'ecoflow-river-2-pro', nombre: 'EcoFlow RIVER 2 Pro', marca: 'EcoFlow', tipo: 'Estación de energía portátil', nivel: 'avanzado',
     resumen: 'El salto de gama: casi tres veces la capacidad de la RIVER 2 sin pasar a equipos de 12 kg.',
     specs: [['Capacidad', '768 Wh'], ['Salida AC', '800 W (X-Boost 1.600 W)'], ['Batería', 'LiFePO4'], ['Entrada solar', 'hasta 220 W'], ['Peso', '8,25 kg']],
@@ -62,11 +98,11 @@ export const PRODUCTOS: Producto[] = [
   {
     id: 'anker-solix-c1000', nombre: 'Anker SOLIX C1000 Gen 2', marca: 'Anker', tipo: 'Estación de energía portátil', nivel: 'avanzado',
     resumen: 'Clase de 1 kWh: la opción para quien depende de un aparato médico o quiere mantener nevera y congelador. Es la generación actual de la C1000, con más potencia de salida.',
-    specs: [['Capacidad', '1.024 Wh'], ['Salida AC', '2.000 W (pico 3.000 W)'], ['Batería', 'LiFePO4'], ['Entrada solar', 'hasta 600 W']],
+    specs: [['Capacidad', '1.024 Wh'], ['Salida AC', '2.000 W (pico 3.000 W)'], ['Batería', 'LiFePO4 (80 % tras 4.000 ciclos)'], ['Entrada solar', 'hasta 600 W'], ['SAI', 'conmutación < 10 ms'], ['Peso', '11,3 kg']],
     pros: ['En torno a 1 kWh de capacidad', 'Potencia para casi cualquier electrodoméstico doméstico', 'Admite mucha entrada solar', 'Carga completa en enchufe en unos 49 minutos según el fabricante'],
     contras: ['Pesa y ocupa bastante más', 'Inversión alta: solo compensa si sabes qué vas a alimentar'],
     idealPara: 'Personas con CPAP u otro equipo médico, teletrabajo crítico o apagones largos con nevera.',
-    amazonQuery: 'Anker SOLIX C1000 Gen 2', fuente: 'https://wattlong.com/models/', destacado: 'Para apagones largos',
+    amazonQuery: 'Anker SOLIX C1000 Gen 2', asin: 'B0FN7MSY4L', fuente: 'https://wattlong.com/models/', destacado: 'Para apagones largos',
   },
   // ---------- Radios ----------
   {
@@ -85,7 +121,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Construcción resistente', 'Recibe DAB+ (útil en España y buena parte de Europa)', 'Linterna y sirena'],
     contras: ['Batería pequeña para cargar el móvil', 'No admite pilas AA'],
     idealPara: 'Mochila de evacuación y quien prioriza tamaño y robustez.',
-    amazonQuery: 'Sangean MMR-88 DAB', fuente: 'https://us.sangean.com/es/product/mmr-88-fcc-yellow',
+    amazonQuery: 'Sangean MMR-88 DAB', asin: 'B071R3SGZQ', fuente: 'https://us.sangean.com/es/product/mmr-88-fcc-yellow',
   },
   {
     id: 'kaito-ka500', nombre: 'Kaito KA500 Voyager', marca: 'Kaito', tipo: 'Radio de emergencia', nivel: 'avanzado',
@@ -94,7 +130,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Onda corta: información aunque caigan emisoras nacionales', 'Cinco fuentes de energía', 'Gran autonomía'],
     contras: ['Sintonía analógica', 'Grande y pesada para una mochila'],
     idealPara: 'El prepper que quiere escuchar onda corta y tener redundancia total.',
-    amazonQuery: 'Kaito KA500 radio', fuente: 'https://deal.ai/compare/kaito-ka500-vs-eton-frx3', destacado: 'Para avanzados',
+    amazonQuery: 'Kaito KA500 radio', asin: 'B007VTQOZI', fuente: 'https://deal.ai/compare/kaito-ka500-vs-eton-frx3', destacado: 'Para avanzados',
   },
   {
     id: 'eton-frx3', nombre: 'Eton FRX3', marca: 'Eton', tipo: 'Radio de emergencia', nivel: 'basico',
@@ -187,7 +223,7 @@ export const PRODUCTOS: Producto[] = [
     pros: ['Imposible de usar mal', 'Barata y ligera', 'Vida útil larga en la mochila'],
     contras: ['Solo para beber en el momento: no llena botellas', 'No elimina virus ni químicos'],
     idealPara: 'Un plan B barato en cada mochila de la familia.',
-    amazonQuery: 'LifeStraw Peak Series Personal', fuente: 'https://supervivencia.tienda/blog/lifestraw-vs-sawyer-vs-katadyn.html',
+    amazonQuery: 'LifeStraw Peak Series Personal', asin: 'B09SBPP9R9', fuente: 'https://supervivencia.tienda/blog/lifestraw-vs-sawyer-vs-katadyn.html',
   },
   // ---------- Powerbanks ----------
   {

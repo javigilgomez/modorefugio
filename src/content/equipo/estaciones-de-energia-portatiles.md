@@ -1,46 +1,69 @@
 ---
 title: "Estación de energía portátil"
 seoTitle: "Estación de energía portátil para apagones: cuál comprar (Wh, nevera y modelos)"
-description: "Qué estación de energía portátil comprar para un apagón: EcoFlow RIVER 2 y RIVER 2 Pro, BLUETTI EB3A, Jackery Explorer 300 Plus y Anker SOLIX C1000. Capacidad en Wh, potencia, si aguanta la nevera y nuestra elección rápida."
+description: "Qué estación de energía portátil comprar para un apagón: EcoFlow RIVER 2 y RIVER 2 Pro, BLUETTI Elite 30 V2, Jackery Explorer 240 v2 y Anker SOLIX C1000 Gen 2. Wh, potencia, LiFePO4, peso, si aguanta la nevera y cuál elegir para piso, casa con terraza o coche."
 photo: energia
 nivel: avanzado
 categoria: energia-y-luz
 intro: "Una estación de energía es una batería grande con enchufes. No la necesitas para empezar, pero si teletrabajas, tienes un equipo médico o quieres mantener la nevera, es la mejora que más cambia un apagón."
-productos: [ecoflow-river-2, bluetti-eb3a, jackery-explorer-300-plus, ecoflow-river-2-pro, anker-solix-c1000]
+productos: [ecoflow-river-2, bluetti-elite-30-v2, jackery-explorer-240-v2, ecoflow-river-2-pro, anker-solix-c1000]
 criterios:
   - { nombre: "Capacidad (Wh)", detalle: "Cuánta energía guarda. 250–300 Wh dan para comunicaciones y luz un día; 1.000 Wh, para nevera a ratos o un CPAP varias noches." }
   - { nombre: "Potencia de salida (W)", detalle: "Qué aparatos puede mover a la vez. Un hervidor o un microondas necesitan más de 1.000 W." }
   - { nombre: "Química de batería", detalle: "LiFePO4 (litio-ferrofosfato) soporta miles de ciclos y es más estable. Todas las de esta lista lo son." }
-  - { nombre: "Entrada solar", detalle: "Cuantos más vatios admita, más rápido recargará con paneles." }
-  - { nombre: "Peso", detalle: "Si tienes que moverla entre habitaciones o al coche, cada kilo cuenta." }
+  - { nombre: "Modo SAI (UPS)", detalle: "Si la dejas enchufada entre la pared y el router o el CPAP, conmuta sola cuando cae la luz. Cuantos menos milisegundos, mejor: 10 ms o menos no apaga casi nada." }
+  - { nombre: "Entrada solar", detalle: "Cuantos más vatios admita, más rápido recargará con paneles. Clave en casa con terraza y apagones de varios días." }
+  - { nombre: "Peso", detalle: "Si tienes que moverla entre habitaciones o al coche, cada kilo cuenta: de 3,5 kg a más de 11 kg en esta lista." }
 rapida:
-  - { perfil: "Para empezar", prod: ecoflow-river-2, motivo: "256 Wh con batería LiFePO4 y recarga rápida en el enchufe: router, móviles, luces LED y un portátil durante un apagón de un día." }
-  - { perfil: "Para la nevera a ratos", prod: ecoflow-river-2-pro, motivo: "768 Wh y 800 W de salida: nevera a intervalos, comunicaciones y luz para 1–2 días, recargable con panel solar de hasta 220 W." }
+  - { perfil: "Piso en ciudad", prod: ecoflow-river-2, motivo: "256 Wh con batería LiFePO4 y recarga rápida en el enchufe: router, móviles, luces LED y un portátil durante un apagón de un día." }
+  - { perfil: "Casa con terraza (nevera a ratos)", prod: ecoflow-river-2-pro, motivo: "768 Wh y 800 W de salida: nevera a intervalos, comunicaciones y luz para 1–2 días, recargable con panel solar de hasta 220 W." }
+  - { perfil: "Coche o mochila 72 h", prod: jackery-explorer-240-v2, motivo: "256 Wh LiFePO4 en solo 3,6 kg y USB-C de 100 W: carga móviles y portátil sin pasar por el inversor." }
+tabla:
+  - { prod: ecoflow-river-2, datos: "256 Wh · LiFePO4 · 300 W (X-Boost 600 W) · solar hasta 110 W · 3,5 kg", mejorPara: "Piso en ciudad: router unas 18 h, móviles y luces LED en un apagón de un día." }
+  - { prod: bluetti-elite-30-v2, datos: "288 Wh · LiFePO4 (+3.000 ciclos) · 600 W (Power Lifting 1.500 W) · SAI 10 ms · 4,3 kg", mejorPara: "Piso con teletrabajo: el router no se corta y tiene potencia para un hervidor pequeño a ratos." }
+  - { prod: jackery-explorer-240-v2, datos: "256 Wh · LiFePO4 (3.000 ciclos) · 300 W (pico 600 W) · USB-C 100 W · 3,6 kg", mejorPara: "Coche, caravana o mochila 72 h: la más ligera para móviles, portátil, radio y luces." }
+  - { prod: ecoflow-river-2-pro, datos: "768 Wh · LiFePO4 · 800 W (X-Boost 1.600 W) · solar hasta 220 W · 8,25 kg", mejorPara: "Casa con terraza: nevera a ratos durante 1–2 días y recarga con un panel solar." }
+  - { prod: anker-solix-c1000, datos: "1.024 Wh · LiFePO4 (80 % tras 4.000 ciclos) · 2.000 W (pico 3.000 W) · solar hasta 600 W · SAI < 10 ms · 11,3 kg", mejorPara: "Apagones largos, CPAP o equipos médicos, y casa con terraza y paneles: la que más aguanta." }
 faq:
   - q: "¿Cuánto tiempo aguanta una estación de energía?"
-    a: "Divide la capacidad (Wh) entre el consumo del aparato (W) y multiplica por 0,85 por las pérdidas. Ejemplo: 256 Wh × 0,85 ÷ 15 W (router) ≈ 14 horas."
-  - q: "¿Puedo cargar la estación con el coche?"
-    a: "La mayoría admite carga por la toma de mechero de 12 V, aunque es lenta. Úsalo con el motor en marcha y el coche en el exterior."
+    a: "Divide la capacidad (Wh) entre el consumo del aparato (W) y multiplica por 0,85 por las pérdidas. Ejemplo: 256 Wh × 0,85 ÷ 12 W (router) ≈ 18 horas. Con varios aparatos, suma sus vatios. Nuestra <a href=\"/calculadora/\">calculadora</a> te ayuda a dimensionar el kit completo de casa."
   - q: "¿Qué estación de energía portátil compro para un apagón en casa?"
-    a: "Calcula lo que quieres mantener encendido. Para móviles, router y luces, unos 250–300 Wh bastan (tipo EcoFlow RIVER 2). Si quieres la nevera a ratos o un aparato médico, ve a 700 Wh o más (RIVER 2 Pro) o a 1 kWh (Anker SOLIX C1000)."
+    a: "Calcula lo que quieres mantener encendido. Para móviles, router y luces en un piso, unos 250–300 Wh bastan (EcoFlow RIVER 2 o BLUETTI Elite 30 V2). Si quieres la nevera a ratos o un aparato médico, ve a 700 Wh o más (RIVER 2 Pro) o a 1 kWh (Anker SOLIX C1000 Gen 2). Repasa qué hacer hora a hora en el <a href=\"/playbook/apagon/\">playbook de apagón</a>."
   - q: "¿Una estación de energía portátil aguanta la nevera?"
-    a: "Sí, a intervalos. Una nevera doméstica gasta del orden de 1 kWh al día, así que con 768 Wh puedes enfriarla a ratos (por ejemplo, una hora de cada tres) durante uno o dos días. Mira siempre que la salida AC soporte el pico de arranque del compresor."
+    a: "Sí, a intervalos. Una nevera doméstica gasta del orden de 1 kWh al día, así que con 768 Wh puedes enfriarla a ratos (por ejemplo, una hora de cada tres) durante uno o dos días. Mira siempre que la salida AC soporte el pico de arranque del compresor: con 300 W suele quedarse corta."
+  - q: "¿Puedo usarla como SAI para el router o el CPAP?"
+    a: "Sí, si tiene modo SAI (UPS): la dejas enchufada a la pared y el aparato a la estación, y cuando cae la luz conmuta sola. La BLUETTI Elite 30 V2 conmuta en 10 ms y la Anker SOLIX C1000 Gen 2 en menos de 10 ms; la Jackery Explorer 240 v2, en 20 ms. Para un CPAP u otro equipo médico, confirma antes con el fabricante del aparato."
+  - q: "¿Puedo cargar la estación con el coche o usarla dentro del coche?"
+    a: "La mayoría admite carga por la toma de mechero de 12 V, aunque es lenta; hazlo con el motor en marcha y el coche al aire libre. A diferencia de un generador, la estación no emite gases, así que puedes usarla dentro del coche para cargar móviles o una manta USB. Si te pilla una nevada, sigue el <a href=\"/playbook/temporal-de-nieve-carretera/\">playbook de temporal de nieve en carretera</a>."
+  - q: "¿Merece la pena el panel solar?"
+    a: "En un piso sin balcón al sur, poco. En una casa con terraza, sí: es lo que convierte un apagón de un día en uno de varios días. Un panel de 100–200 W en un día soleado de invierno repone una parte importante de una estación de 256–768 Wh; para la de 1 kWh, cuanto más cerca de 600 W, mejor."
 fuentes:
   - { nombre: "EcoFlow: serie RIVER 2", url: "https://www.ecoflow.com/es/river-2-portable-power-station" }
   - { nombre: "WattLong: fichas técnicas de 30 modelos", url: "https://wattlong.com/models/" }
-  - { nombre: "Versus: Bluetti EB3A vs EcoFlow River 2", url: "https://versus.com/es/bluetti-eb3a-vs-ecoflow-river-2" }
+  - { nombre: "Amazon.es: ficha BLUETTI Elite 30 V2", url: "https://www.amazon.es/dp/B0F9FN228S" }
+  - { nombre: "Amazon.es: ficha Jackery Explorer 240 v2", url: "https://www.amazon.es/dp/B0CYLP7M8P" }
+  - { nombre: "Amazon.es: ficha Anker SOLIX C1000 Gen 2", url: "https://www.amazon.es/dp/B0FN7MSY4L" }
 actualizado: 2026-12-17
 ---
 
 ## Nuestra recomendación rápida
 
-- **Para empezar:** EcoFlow RIVER 2. Ligera, se recarga en una hora y mantiene router, móviles y luces durante un apagón de un día.
-- **Si quieres algo de potencia:** BLUETTI EB3A, con 600 W continuos.
-- **Para apagones largos o equipos médicos:** Anker SOLIX C1000 Gen 2, en la clase de 1 kWh.
+- **Para empezar en un piso:** EcoFlow RIVER 2. Ligera, se recarga en una hora y mantiene router, móviles y luces durante un apagón de un día.
+- **Si teletrabajas y quieres algo de potencia:** BLUETTI Elite 30 V2, con 600 W continuos y modo SAI de 10 ms para que el router no se apague.
+- **Para el coche o la mochila de 72 h:** Jackery Explorer 240 v2, la más ligera (3,6 kg) con USB-C de 100 W.
+- **Para apagones largos o equipos médicos:** Anker SOLIX C1000 Gen 2, en la clase de 1 kWh y con hasta 600 W de entrada solar.
+
+## Qué estación según tu casa
+
+- **Piso en ciudad, sin balcón:** entre 256 y 288 Wh es suficiente para lo que de verdad importa en las primeras 24 horas: router, móviles, luces LED y radio. Más capacidad pesa y cuesta más de lo que podrás recargar sin sol.
+- **Casa con terraza o jardín:** sube a 768–1.024 Wh y añade un panel. Es la única forma realista de mantener la nevera a ratos o un congelador durante un apagón de varios días.
+- **Coche y mochila 72 h:** prima el peso. Una estación de unos 3,5 kg con USB-C potente carga todo lo pequeño y se puede usar dentro del coche porque no emite gases.
+
+Antes de comprar, apunta los vatios de lo que quieres alimentar y pásalos por nuestra [calculadora](/calculadora/) o por la [calculadora de batería](/herramientas/calculadora-bateria/). Y repasa el [playbook de apagón](/playbook/apagon/) para saber qué enchufar primero.
 
 ## Cómo leer las especificaciones
 
-Las cifras que ves aquí son las que publica cada fabricante. La autonomía real depende del aparato, de la temperatura y de las pérdidas del inversor (calcula un 15 % menos). Usa nuestra [calculadora de batería](/herramientas/calculadora-bateria/) con tus aparatos.
+Las cifras que ves aquí son las que publica cada fabricante en su ficha. La autonomía real depende del aparato, de la temperatura y de las pérdidas del inversor (calcula un 15 % menos). Si cargas portátiles y móviles por USB-C en vez de por el enchufe, ahorras parte de esas pérdidas.
 
 ## ¿Y un generador de gasolina?
 

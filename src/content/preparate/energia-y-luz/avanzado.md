@@ -12,7 +12,7 @@ checklist:
   - { item: "Cables y adaptadores: XT60/MC4, USB-C PD, mechero de coche" }
   - { item: "Luces LED recargables por estancia" }
   - { item: "Plan de carga: recargar la estación al 80–100 % cada 3 meses" }
-productos: [ecoflow-river-2, bluetti-eb3a, jackery-explorer-300-plus, ecoflow-river-2-pro, anker-solix-c1000]
+productos: [ecoflow-river-2, bluetti-elite-30-v2, jackery-explorer-240-v2, ecoflow-river-2-pro, anker-solix-c1000]
 comparativas: [estaciones-de-energia-portatiles, powerbanks]
 playbooks: [apagon, ola-de-calor, ola-de-frio, caida-mundial-de-internet]
 faq:
@@ -25,7 +25,7 @@ faq:
 fuentes:
   - { nombre: "EcoFlow: especificaciones serie RIVER 2", url: "https://www.ecoflow.com/es/river-2-portable-power-station" }
   - { nombre: "WattLong: especificaciones de 30 estaciones de energía", url: "https://wattlong.com/models/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Paso 1: calcula tu consumo
@@ -47,7 +47,7 @@ Prueba nuestra [calculadora de batería](/herramientas/calculadora-bateria/) par
 
 ## Paso 2: elige la gama
 
-- **250–300 Wh** (RIVER 2, EB3A, Explorer 300 Plus): comunicaciones, luz y móviles durante un día. Pesan 3,5–4,6 kg.
+- **250–300 Wh** (RIVER 2, Elite 30 V2, Explorer 240 v2): comunicaciones, luz y móviles durante un día. Pesan 3,5–4,3 kg.
 - **700–800 Wh** (RIVER 2 Pro): suma portátil, ventilador o nevera a ratos.
 - **1 kWh o más** (SOLIX C1000 Gen 2): nevera, equipos médicos o teletrabajo durante un apagón largo.
 

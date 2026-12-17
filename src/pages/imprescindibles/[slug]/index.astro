@@ -57,6 +57,30 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
       </section>
     )}
     <h2>De un vistazo</h2>
+    {d.tabla.length > 0 ? (
+      <div class="cmp-wrap">
+        <table class="cmp cmp--specs">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Datos clave</th>
+              <th>Mejor para…</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {d.tabla.map((t) => { const p = prodById(t.prod); return (
+              <tr>
+                <th scope="row"><a href={'#p-' + p.id}>{p.nombre}</a>{p.destacado && <span class="tag">{p.destacado}</span>}</th>
+                <td>{t.datos}</td>
+                <td>{t.mejorPara}</td>
+                <td class="cmp__buy">{AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>}</td>
+              </tr>
+            ); })}
+          </tbody>
+        </table>
+      </div>
+    ) : (
     <div class="cmp-wrap">
       <table class="cmp">
         <thead>
@@ -69,7 +93,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
         <tbody>
           {prods.map((p) => (
             <tr>
-              <th scope="row"><a href={`#p-${p.id}`}>{p.nombre}</a>{p.destacado && <span class="tag">{p.destacado}</span>}</th>
+              <th scope="row"><a href={'#p-' + p.id}>{p.nombre}</a>{p.destacado && <span class="tag">{p.destacado}</span>}</th>
               <td>{p.idealPara}</td>
               <td class="cmp__buy">{AFFILIATE.enabled && <a class="btn btn--accent btn--sm" href={href(p)} rel={AFFILIATE.rel} target="_blank">Ver en Amazon</a>}</td>
             </tr>
@@ -77,6 +101,7 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
         </tbody>
       </table>
     </div>
+    )}
     <p class="xs muted">El detalle de cada modelo (especificaciones del fabricante) está más abajo, en las fichas.</p>
 
     <article class="prose"><Content /></article>
@@ -106,6 +131,9 @@ const href = (p: ReturnType<typeof prodById>) => (p.asin ? amazonAsinUrl(p.asin)
   .cmp thead th{background:var(--color-primary);color:var(--color-on-primary);font-weight:600;font-size:var(--size-xs)}
   .cmp th:nth-child(1){width:32%}
   .cmp th:nth-child(3),.cmp .cmp__buy{width:9.5rem;text-align:right}
+  .cmp--specs th:nth-child(1){width:24%}
+  .cmp--specs th:nth-child(3){width:auto;text-align:left}
+  .cmp--specs th:nth-child(4){width:9.5rem;text-align:right}
   .cmp tbody th a{color:var(--color-heading);font-weight:700;text-decoration:none}
   .tag{display:block;font-size:10px;font-weight:700;color:var(--amber-700);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
   @media (max-width:640px){
