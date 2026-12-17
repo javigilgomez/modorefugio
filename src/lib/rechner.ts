@@ -243,6 +243,32 @@ export const ITEMS: Item[] = [
   task('a-solar', 3, 'Prueba la carga solar: estación + placa', 'Antes de que haga falta: orientación, tiempo de carga y conectores.'),
 ];
 
+/**
+ * Auditoría de calidad (17/12/2026): sin enlaces de afiliado a búsquedas de súper, droguería o farmacia
+ * (agua embotellada, alimentos básicos, higiene, bebé, pienso, medicamentos): se compran en la tienda de siempre.
+ * Y donde ya hay un ASIN verificado en amazon.es en esta web, se enlaza la ficha (/dp/) en lugar de la búsqueda.
+ */
+const SIN_AFILIADO = new Set([
+  'w-fl', 'w-tier',
+  'f-nudeln', 'f-reis', 'f-haferfl', 'f-knaecke', 'f-zwieback', 'f-gemuese', 'f-huelsen', 'f-tomaten', 'f-obst', 'f-trocken', 'f-nuesse', 'f-apfelmus',
+  'f-hmilch', 'f-kaese', 'f-milchpulver', 'f-fisch', 'f-fleisch', 'f-wurst', 'f-oel', 'f-erdnuss', 'f-salz', 'f-honig', 'f-bruehe', 'f-kaffee', 'f-schoko', 'f-fertig', 'f-vitamin',
+  'b-milch', 'b-brei', 'b-wind', 'b-tuecher', 'b-creme',
+  'h-klo', 'h-tuecher', 'h-seife', 'h-desinf', 'h-zahn', 'h-damen', 'h-muell', 'h-reiniger', 'h-waschmittel',
+  'g-elektro', 'g-wunde', 'g-zecke',
+  'k-alu', 'k-geschirr',
+  't-hund', 't-katze', 't-streu', 't-kot',
+]);
+const ASIN_VERIFICADO: Record<string, string> = {
+  'l-stirn': 'B09X9PHB9W', 'l-aa': 'B093C9B1HK', 'si-co': 'B0D66LK5NP', 'si-multi': 'B000IAZDEU', 'si-loesch': 'B0CBKBSJLL', 'si-pfeife': 'B00FOJRF64', 'si-tape': 'B002ZXV57C',
+  'i-radio': 'B0BMPNPTZR', 'i-pmr': 'B06WP384DF', 'k-gas': 'B08P2WXGZL', 'k-kartusche': 'B09J7Y4PPW', 'k-dose': 'B0086UDNPU',
+  'g-kasten': 'B0BDGCLB3C', 'g-thermo': 'B003X5WLVU', 'g-ffp2': 'B09HZNPXFX', 'g-decke': 'B0CZHCXPH4', 'h-handsch': 'B07TG89CCW',
+  's-auto': 'B0CZ7BL16W', 'd-tresor': 'B0DPHT6M99',
+};
+for (const it of ITEMS) {
+  if (SIN_AFILIADO.has(it.id)) { delete it.query; delete it.asin; }
+  else if (ASIN_VERIFICADO[it.id] && !it.asin) it.asin = ASIN_VERIFICADO[it.id];
+}
+
 export function ctxOf(s: State): Ctx {
   const P = s.A + s.K + s.B;
   return { ...s, P, F: s.A + 0.7 * s.K, T: s.D };

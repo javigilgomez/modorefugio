@@ -80,13 +80,13 @@ fuentes:
   - { nombre: "INCIBE: Tu Ayuda en Ciberseguridad (017)", url: "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad" }
   - { nombre: "INCIBE: ciudadanía", url: "https://www.incibe.es/ciudadania" }
   - { nombre: "Policía Nacional: denuncias", url: "https://www.policia.es/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Dos tipos de ciberataque, dos respuestas
 
 **El ataque contra ti** (te roban la cuenta, te cifran el ordenador, te vacían la tarjeta) se resuelve con rapidez: aislar, cambiar contraseñas, avisar al banco y pedir ayuda.
 
-**El ataque masivo** (bancos, hospitales, una gran operadora) se vive como un apagón digital: no depende de ti arreglarlo, pero sí estar preparado con efectivo, información en papel y desconfianza ante cualquiera que «te ayude» por SMS.
+**El ataque masivo** (bancos, hospitales, una gran operadora) se vive como un apagón digital: no depende de ti arreglarlo, pero sí estar preparado con efectivo, información en papel y desconfianza ante cualquiera que «te ayude» por SMS. Si lo que cae son las tarjetas, los cajeros o Bizum, sigue el playbook de [caída de Redsys, tarjetas y Bizum](/playbook/caida-pagos-banca-redsys/).
 
 La Comisión Europea incluye los ciberataques entre los riesgos para los que recomienda que los hogares puedan valerse por sí mismos durante 72 horas.

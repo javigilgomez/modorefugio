@@ -11,7 +11,7 @@ clave:
   - "<strong>Dónde:</strong> repartido entre casa y la mochila de emergencia, dentro de una funda estanca y fuera de la vista."
   - "<strong>Para qué:</strong> comida, farmacia, transporte y pequeñas compras durante unos 3 días, no para «ahorrar»."
   - "<strong>Revisión:</strong> cada seis meses, junto con el resto del kit: si lo has gastado, repónlo."
-playbooks: [apagon, ciberataque, caida-mundial-de-internet, evacuacion]
+playbooks: [caida-pagos-banca-redsys, apagon, ciberataque, caida-mundial-de-internet, evacuacion]
 faq:
   - q: "¿Cuánto efectivo recomienda tener en casa el Banco de España?"
     a: "Entre 70 y 100 euros por cada miembro de la familia, según su blog del 27 de abril de 2026, publicado un año después del apagón. El BCE recoge cifras parecidas de Países Bajos, Austria y Finlandia."
@@ -31,14 +31,14 @@ fuentes:
   - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
   - { nombre: "BOE: Ley 11/2021, de medidas de prevención y lucha contra el fraude fiscal", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" }
 publicado: 2026-12-10
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 ## Por qué hace falta efectivo en una emergencia
 
 El 28 de abril de 2025, durante el apagón, los datáfonos, los cajeros y los pagos con el móvil dejaron de funcionar durante horas. Las tiendas que pudieron abrir solo cobraban en efectivo. El Banco de España lo resume así en [su blog](https://www.bde.es/wbe/es/noticias-eventos/blog/como-pagamos-cuando-todo-se-apaga-la-experiencia-del-apagon-en-espana.html): el efectivo es «el único medio de pago que podemos utilizar hoy en día sin un equipo, electricidad o internet».
 
-No hace falta un apagón general. Basta con una caída del sistema de pagos de tu banco, un [ciberataque](/playbook/ciberataque/), una [caída de internet](/playbook/caida-mundial-de-internet/) o una [evacuación](/playbook/evacuacion/) en la que sales de casa sin la cartera. Por eso la [*Guía práctica para las familias*](https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html) de Protección Civil y el Ministerio de Educación incluye el «dinero en efectivo y llaves de repuesto» entre los elementos esenciales del kit.
+No hace falta un apagón general. Basta con una [caída de Redsys, de las tarjetas o de Bizum](/playbook/caida-pagos-banca-redsys/), una caída del sistema de pagos de tu banco, un [ciberataque](/playbook/ciberataque/), una [caída de internet](/playbook/caida-mundial-de-internet/) o una [evacuación](/playbook/evacuacion/) en la que sales de casa sin la cartera. Por eso la [*Guía práctica para las familias*](https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html) de Protección Civil y el Ministerio de Educación incluye el «dinero en efectivo y llaves de repuesto» entre los elementos esenciales del kit.
 
 ## La cifra: 70-100 € por persona
 

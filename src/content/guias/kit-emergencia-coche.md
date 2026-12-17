@@ -17,7 +17,7 @@ kit:
   - { rol: "Energía", prod: anker-zolo-20000, motivo: "Powerbank de 20.000 mAh para mantener el móvil cargado si te quedas parado horas." }
 kitExtra: [traxenta-mantas-termicas, prunus-j369]
 productos: [datrex-agua, bd-spot-400, anker-zolo-20000, traxenta-mantas-termicas, prunus-j369, midland-xt60, ecoflow-river-2]
-playbooks: [ola-de-frio, dana-inundacion, evacuacion, apagon]
+playbooks: [temporal-de-nieve-carretera, ola-de-frio, dana-inundacion, evacuacion, apagon]
 faq:
   - q: "¿Qué es obligatorio llevar en el coche en 2026?"
     a: "La baliza V16 conectada, que desde el 1 de enero de 2026 es el único dispositivo legal para señalizar un vehículo inmovilizado y sustituye a los triángulos, y el chaleco reflectante de alta visibilidad, que sigue siendo obligatorio. Además, rueda de repuesto o un sistema alternativo de reparación con sus herramientas."
@@ -42,7 +42,7 @@ fuentes:
   - { nombre: "Motor16 (25/11/2026): el chaleco reflectante sigue siendo obligatorio con la V16", url: "https://www.motor16.com/las-ultimas-noticias/chaleco-reflectante-obligatorio-multa-200/" }
   - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
 publicado: 2026-12-10
-actualizado: 2026-12-16
+actualizado: 2026-12-17
 ---
 
 ## Por qué un kit en el coche
@@ -127,6 +127,8 @@ Son los consejos de la Guardia Civil:
 6. **Infórmate por la radio** de la evolución.
 7. **Llama al 112** si necesitas ayuda o si alguien se encuentra mal, y sigue las instrucciones de los agentes.
 8. **Si tienes que abandonar el coche**, déjalo bien señalizado.
+
+El plan completo, con los nuevos colores de la DGT para la nieve (amarillo, naranja, rojo y negro), cuánto tiempo tener el motor encendido y cuándo no salir, está en el playbook [atrapado en la nieve y temporal en carretera](/playbook/temporal-de-nieve-carretera/).
 
 Antes de salir con previsión de nieve: si puedes, no viajes; mira los avisos de [AEMET](https://www.aemet.es/es/eltiempo/prediccion/avisos) y el estado de las carreteras en [Infocar de la DGT](https://infocar.dgt.es/etraffic/) o llamando al 011, y sal con el depósito lleno. Más consejos en el [playbook de ola de frío](/playbook/ola-de-frio/).
 

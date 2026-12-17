@@ -14,7 +14,7 @@ checklist:
   - { item: "Lista de contactos y teléfonos del banco en papel" }
   - { item: "Funda o bolsa estanca para guardarlo todo" }
 comparativas: []
-playbooks: [evacuacion, apagon, ciberataque, dana-inundacion, ia-toma-el-control]
+playbooks: [caida-pagos-banca-redsys, evacuacion, apagon, ciberataque, dana-inundacion, ia-toma-el-control]
 faq:
   - q: "¿Cuánto efectivo debo tener en casa para emergencias?"
     a: "El Banco de España recomienda entre 70 y 100 euros por cada miembro de la familia, en billetes pequeños y monedas. Para un hogar de 4, entre 280 y 400 euros. Lo explicamos en <a href=\"/preparate/documentos-y-dinero/cuanto-efectivo-tener-en-casa/\">cuánto efectivo tener en casa</a>."
@@ -24,7 +24,7 @@ fuentes:
   - { nombre: "Banco de España (blog, 27/04/2026): ¿Cómo pagamos cuando se va la luz?", url: "https://www.bde.es/wbe/es/noticias-eventos/blog/como-pagamos-cuando-todo-se-apaga-la-experiencia-del-apagon-en-espana.html" }
   - { nombre: "Ministerio del Interior y Ministerio de Educación: Guía práctica para las familias", url: "https://recursosemergencias.educacionfpydeportes.gob.es/en/guias-didacticas/10-practica-para-familias.html" }
   - { nombre: "Euronews: nuevas directrices de la UE para los hogares (nov. 2026)", url: "https://es.euronews.com/2026/11/20/nuevas-directrices-de-la-ue-instan-a-los-hogares-europeos-a-prepararse-para-la-crisis" }
-actualizado: 2026-12-10
+actualizado: 2026-12-17
 ---
 
 ## Por qué efectivo

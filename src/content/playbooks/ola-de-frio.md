@@ -78,7 +78,7 @@ fuentes:
   - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
   - { nombre: "DGT: información de tráfico", url: "https://www.dgt.es/" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## El enemigo invisible: el monóxido de carbono
@@ -88,3 +88,7 @@ Cada invierno se repiten las intoxicaciones por monóxido de carbono (CO) en Esp
 **Un detector de CO cuesta poco y salva vidas.** Si suena o alguien tiene esos síntomas, abre ventanas, sal de la casa y llama al 112.
 
 Si además se va la luz, sigue la guía de [calefacción sin luz en un apagón de invierno](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/): habitación refugio, capas, sacos y estufas de interior con analizador de atmósfera.
+
+## Si la nevada te pilla en la carretera
+
+Los nuevos colores de la DGT para la nieve (amarillo, naranja, rojo y negro), cuándo no salir y qué hacer si te quedas atrapado dentro del coche sin riesgo de monóxido están en el playbook [atrapado en la nieve y temporal en carretera](/playbook/temporal-de-nieve-carretera/).

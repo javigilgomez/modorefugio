@@ -104,7 +104,7 @@ fuentes:
   - { nombre: "RTVE: cómo actuar ante el apagón", url: "https://www.rtve.es/noticias/20250428/como-actuar-ante-apagon-desde-limitar-desplazamientos-llamadas-a-evitar-abrir-cerrar-nevera/16557869.shtml" }
   - { nombre: "Protección Civil: autoprotección", url: "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos" }
   - { nombre: "Comisión Europea: Estrategia de Preparación de la Unión (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
-actualizado: 2026-11-22
+actualizado: 2026-12-17
 ---
 
 ## Por qué este playbook importa
@@ -128,5 +128,7 @@ La lección es sencilla: **un apagón no es peligroso en sí mismo, lo peligroso
 > **Consejo Modo Refugio:** imprime este playbook y pégalo dentro de la caja de tu kit o en la puerta de un armario. Cuando se va la luz, el PDF del móvil no sirve si no tienes batería.
 
 > **¿Y si el origen es el Sol?** Una gran tormenta solar puede provocar apagones regionales y degradar el GPS y la radio. Tienes su propio plan: [Llamarada solar](/playbook/llamarada-solar/).
+
+> **Sin luz, sin tarjetas:** en el apagón de 2025 cayeron los datáfonos, los cajeros y Bizum. Qué hacer para pagar en el súper, la gasolinera o la farmacia, en [caída de Redsys, tarjetas y Bizum](/playbook/caida-pagos-banca-redsys/).
 
 > **Antes del próximo apagón:** calcula cuánta batería necesitas con la guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/) y, si es invierno, prepara el plan de [calefacción sin luz](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/).

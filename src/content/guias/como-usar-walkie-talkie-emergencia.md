@@ -33,7 +33,7 @@ fuentes:
   - { nombre: "CEPT/ECC: Decisión sobre el uso de PMR446", url: "https://docdb.cept.org/" }
   - { nombre: "Protección Civil: ES-Alert", url: "https://www.proteccioncivil.es/coordinacion/redes/ran/public-warning-system" }
 publicado: 2026-12-10
-actualizado: 2026-12-10
+actualizado: 2026-12-17
 ---
 
 ## Para qué sirve (y para qué no) un walkie-talkie
@@ -45,7 +45,7 @@ Si un apagón, una tormenta o una saturación de la red dejan el móvil sin cobe
 - Hablar con los vecinos de la escalera en un [apagón](/playbook/apagon/).
 - Que los niños o los mayores puedan avisar con un solo botón.
 
-Lo que **no** hace: no llama al 112, no llega a otra ciudad y no es una conversación privada. Es un complemento del plan que describimos en [comunicaciones en emergencias](/preparate/comunicaciones/basico/), no un sustituto de la radio para informarte (para eso, una [radio de emergencia](/imprescindibles/radios-de-emergencia/)).
+Lo que **no** hace: no llama al 112, no llega a otra ciudad y no es una conversación privada. Es un complemento del plan que describimos en [comunicaciones en emergencias](/preparate/comunicaciones/), no un sustituto de la radio para informarte (para eso, una [radio de emergencia](/imprescindibles/radios-de-emergencia/)).
 
 ## Qué significa PMR446 y por qué no necesitas licencia
 
