@@ -21,10 +21,14 @@ function fixFile(f) {
   const out = h.replace(/<a\b([^>]*?)href="(https?:\/\/(?:www\.)?amazon\.([a-z.]+?)\/[^"]*)"([^>]*)>/g, (all, pre, url, dom, post) => {
     if (dom !== DOMAIN) { cross.push(f.replace(dist, '') + ' -> ' + url); return all; }
     let u = url, attrs = pre + post;
-    if (!/[?&](amp;)?tag=/.test(u)) { u += (u.includes('?') ? '&amp;' : '?') + 'tag=' + TAG; changed = true; fixed++; }
-    else return all;
-    if (/rel="[^"]*"/.test(attrs)) { if (!/sponsored/.test(attrs)) { pre = pre.replace(/rel="/, 'rel="sponsored '); post = post.replace(/rel="/, 'rel="sponsored '); } }
-    else post += ' rel="sponsored nofollow noopener"';
+    let touched = false;
+    if (!/[?&](amp;)?tag=/.test(u)) { u += (u.includes('?') ? '&amp;' : '?') + 'tag=' + TAG; touched = true; }
+    // Always mark affiliate links rel=sponsored, even when the tag was already present.
+    if (/rel="[^"]*"/.test(attrs)) {
+      if (!/\b(sponsored|nofollow)\b/.test(attrs)) { pre = pre.replace(/rel="/, 'rel="sponsored '); post = post.replace(/rel="/, 'rel="sponsored '); touched = true; }
+    } else { post += ' rel="sponsored nofollow noopener"'; touched = true; }
+    if (!touched) return all;
+    changed = true; fixed++;
     return '<a' + pre + 'href="' + u + '"' + post + '>';
   });
   if (changed) { fs.writeFileSync(f, out); files++; }
