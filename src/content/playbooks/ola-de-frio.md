@@ -1,8 +1,8 @@
 ---
-title: "Ola de frío y nevada: se va la calefacción"
+title: "Ola de frío y nevada: qué hacer si se va la calefacción en casa"
 nombre: Ola de frío y nevada
 subtitle: "Se va la calefacción"
-description: "Temperaturas bajo cero, nevada o temporal: cómo mantener el calor en casa sin riesgos de monóxido, cuándo no coger el coche y cómo reconocer la hipotermia."
+description: "Qué hacer en una ola de frío o nevada si falla la calefacción: habitación refugio, evitar monóxido de carbono, proteger tuberías, hipotermia y avisos de AEMET."
 icon: snowflake
 photo: frio
 grupo: naturaleza
@@ -72,13 +72,19 @@ latam: "En el sur de Chile y Argentina, el altiplano de Perú y Bolivia o el nor
 faq:
   - q: "¿Cómo reconozco la hipotermia?"
     a: "Temblores intensos, torpeza, habla lenta, confusión y somnolencia. En bebés, piel fría y roja y muy poca energía. Llama al 112, lleva a la persona a un sitio cálido, quítale la ropa mojada y abrígala poco a poco."
+  - q: "¿Qué hacer si se va la calefacción durante una ola de frío?"
+    a: "Elige una sola habitación pequeña e interior como habitación refugio, cierra puertas, tapa rendijas con toallas, viste por capas (incluido gorro y calcetines gruesos) y duerme con saco o varias mantas. No uses nunca braseros, barbacoas ni el horno para calentarte por el riesgo de monóxido de carbono."
+  - q: "¿Cómo evitar que se congelen las tuberías en una ola de frío?"
+    a: "Cubre las tuberías y llaves exteriores con coquilla aislante o trapos secos antes de la helada. En noches muy bajo cero, dejar un grifo exterior goteando ligeramente o cerrar la llave de paso de tramos expuestos y vaciarlos evita reventones."
+  - q: "¿Qué significan los avisos de AEMET por ola de frío o nevadas?"
+    a: "AEMET usa tres niveles: amarillo (riesgo para actividades concretas), naranja (riesgo importante, evita desplazamientos innecesarios y prepara la casa) y rojo (riesgo extremo, quédate a cubierto y sigue las indicaciones de Protección Civil y el 112)."
   - q: "¿Qué llevar en el coche si hay previsión de nieve?"
     a: "Depósito lleno, cadenas, manta, ropa de abrigo, linterna, agua, algo de comida, móvil cargado y la baliza V16. Tienes la lista completa y qué hacer si te quedas atrapado en el <a href=\"/preparate/mochila-72h/kit-emergencia-coche/\">kit de emergencia para el coche</a>."
 fuentes:
   - { nombre: "AEMET: avisos meteorológicos", url: "https://www.aemet.es/es/eltiempo/prediccion/avisos" }
   - { nombre: "DGT: información de tráfico", url: "https://www.dgt.es/" }
   - { nombre: "Protección Civil", url: "https://www.proteccioncivil.es/" }
-actualizado: 2026-12-17
+actualizado: 2026-12-18
 ---
 
 ## El enemigo invisible: el monóxido de carbono

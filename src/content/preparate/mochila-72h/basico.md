@@ -33,13 +33,28 @@ faq:
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación de la Unión", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "IGN: qué hacer antes de un terremoto (kit)", url: "https://www.ign.es/web/resources/sismologia/qhacer/qhacer.html" }
-actualizado: 2026-12-17
+actualizado: 2026-12-18
 ---
 
 ## Casa o mochila: no son lo mismo
 
 - El **kit de casa** es para quedarte (apagón, confinamiento): más agua, más comida, más cómodo.
 - La **mochila** es para **irte** (evacuación): ligera, una por persona, junto a la puerta.
+
+## Lista de la mochila de 72 horas por bloques
+
+Una mochila manejable para un adulto debería pesar entre **6 y 10 kg** (no más del 15 % de tu peso) para poder caminar con ella:
+
+| Bloque | Imprescindibles por persona | Peso orientativo |
+|---|---|---|
+| Agua | 1,5–2 L en botellas + pastillas o filtro ligero | 1,5–2 kg |
+| Comida | 3 días de comida lista para comer (barritas, frutos secos, latas abre-fácil) | 1–1,5 kg |
+| Luz y comunicaciones | Frontal o linterna con pilas, radio pequeña, powerbank cargado y cable | 0,6–0,8 kg |
+| Documentos y efectivo | Copias en bolsa estanca, [ficha de emergencia](/preparate/documentos-y-dinero/ficha-de-emergencia/) y efectivo en billetes pequeños | 0,2 kg |
+| Salud e higiene | Botiquín básico, 7 días de medicación personal, mascarillas, toallitas y gel | 0,5 kg |
+| Abrigo y ropa | Muda completa, chubasquero, manta térmica y gorro/guantes en invierno | 1,5–2 kg |
+
+Si quieres imprimirla y marcar lo que ya tienes, descarga directamente la [lista de la mochila de 72 horas en PDF](/pdf/checklist-mochila-72h.pdf).
 
 ## Dónde guardarla
 

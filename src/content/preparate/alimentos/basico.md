@@ -29,7 +29,7 @@ faq:
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "AESAN: seguridad alimentaria en el hogar", url: "https://www.aesan.gob.es/AECOSAN/web/para_el_consumidor/seccion/seguridad_alimentaria_en_casa.htm" }
-actualizado: 2026-12-10
+actualizado: 2026-12-18
 ---
 
 ## La regla: frío, sin cocinar y que te guste
@@ -64,6 +64,6 @@ Coloca lo nuevo **detrás** y consume lo de **delante**. Si te ayuda tener la co
 
 ## Si vas de viaje o de camping
 
-Todo lo de esta lista sirve también para un viaje largo en coche o una acampada sin nevera. Tienes menús y lo que conviene evitar en la guía de [comida sin nevera (y sin fuego)](/preparate/alimentos/comida-sin-nevera/). Para la mochila, que puede pasar meses en el armario, mira la [comida de larga duración](/imprescindibles/comida-larga-duracion/).
+Todo lo de esta lista sirve también para un viaje largo en coche o una acampada sin nevera. Tienes menús y lo que conviene evitar en la guía de [comida sin nevera (y sin fuego)](/preparate/alimentos/comida-sin-nevera/). Para tu [mochila de emergencia de 72 horas](/preparate/mochila-72h/), que puede pasar meses en el armario, elige opciones ligeras de [comida de larga duración](/imprescindibles/comida-larga-duracion/).
 
 > **Siguiente paso:** cuando tengas los 3 días, pasa al [nivel avanzado](/preparate/alimentos/avanzado/): despensa de 2 semanas a 3 meses, cocinar sin luz y almacenamiento a largo plazo.

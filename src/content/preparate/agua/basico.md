@@ -1,6 +1,6 @@
 ---
-title: "Agua de emergencia: cuánta guardar en casa y cómo almacenarla"
-description: "Agua de emergencia: guarda 3 litros por persona y día (36 L para 4 personas y 3 días). Cómo almacenar agua embotellada o del grifo, dónde y cada cuánto renovarla. Lista básica."
+title: "Cómo guardar y almacenar agua embotellada de emergencia en casa"
+description: "Cómo guardar y almacenar agua embotellada de emergencia: 3 litros por persona y día (36 L para 4 personas y 3 días), mejores envases, cuánto dura y cómo rotarla."
 categoria: agua
 nivel: basico
 resumen: "Guarda al menos 3 litros por persona y día para 3 días. Agua embotellada sellada, en un sitio fresco y oscuro, y renuévala antes de su fecha."
@@ -30,7 +30,7 @@ faq:
 fuentes:
   - { nombre: "Comisión Europea: Estrategia de Preparación (72 horas)", url: "https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/estrategia-de-preparacion-de-la-union-para-prevenir-amenazas-y-crisis-emergentes-y-reaccionar-frente-2025-03-26_es" }
   - { nombre: "OMS: agua para consumo humano", url: "https://www.who.int/es/news-room/fact-sheets/detail/drinking-water" }
-actualizado: 2026-12-11
+actualizado: 2026-12-18
 ---
 
 ## Respuesta rápida: cuánta agua de emergencia guardar
@@ -46,6 +46,12 @@ Puedes pasar días sin comer, pero no sin beber. Y el agua es lo primero que se 
 - En un lugar **fresco, oscuro y lejos de productos químicos** (lejía, gasolina, pinturas): el plástico puede absorber olores.
 - Mejor repartida en dos sitios (por ejemplo, despensa y trastero) que toda junta.
 - Las garrafas de 5–8 litros son el término medio: se transportan bien y ocupan poco.
+
+| Formato para guardar agua | Ventaja principal | Renovación recomendada |
+|---|---|---|
+| Botellas de 1–1,5 L (selladas) | Fáciles de repartir y llevar en la [mochila de emergencia de 72 horas](/preparate/mochila-72h/) | Antes de la fecha de consumo preferente (1–2 años) |
+| Garrafas de 5–8 L (selladas) | Mejor relación espacio/precio para la reserva de casa | Antes de la fecha de consumo preferente (1–2 años) |
+| Bidón alimentario con grifo (agua del grifo) | Ideal para 15–20 L fijos y ahorrar plástico | Cada 6 meses (lavado y cerrado en lugar oscuro) |
 
 Tienes los detalles (formatos, cuánto dura y cuándo pasar a bidones) en la guía de [cómo almacenar agua embotellada](/imprescindibles/almacenar-agua/). Si quieres el número exacto para tu casa, usa la [calculadora de agua y comida](/herramientas/calculadora-agua-comida/). Cuando la despensa crezca, mira cuánta agua necesita cocinar con alimentos secos en la [despensa prepper de 6 meses](/preparate/alimentos/despensa-prepper-6-meses-conservas/).
 
