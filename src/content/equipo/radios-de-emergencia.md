@@ -1,7 +1,7 @@
 ---
 title: "Radio de emergencia"
-seoTitle: "Radio de emergencia para apagones: cuál comprar en España (2026)"
-description: "Qué radio de emergencia comprar para un apagón en España: Midland ER300, Sangean MMR-88 y Kaito KA500 comparadas. Manivela, solar o pilas, bandas que sirven aquí, batería, peso y cuál elegir para piso, casa o coche."
+seoTitle: "Mejor radio de emergencia para apagones (2026)"
+description: "Qué radio de emergencia comprar para un apagón en España: Midland ER300, Sangean MMR-88 y Kaito KA500 comparadas por bandas, batería, manivela y solar."
 photo: radio
 nivel: basico
 categoria: comunicaciones

@@ -13,7 +13,7 @@ const top = pbs.slice(0, 9);
 const eq = await getCollection('equipo');
 const schema = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: 'es', description: SITE.description },
-  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/brand/logo-stacked.png' },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/brand/logo-stacked.png', sameAs: ['https://x.com/modorefugio'] },
 ];
 ---
 <Base title="Modo Refugio · Prepárate para apagones, DANAs y emergencias" description={SITE.description} schema={schema}>

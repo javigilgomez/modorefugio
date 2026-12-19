@@ -1,5 +1,5 @@
 ---
-title: "Apagón: la ciudad se queda a oscuras"
+title: "Apagón en España: qué hacer en los primeros 15 minutos"
 nombre: Apagón
 subtitle: "La ciudad se queda a oscuras"
 description: "Se ha ido la luz en toda la zona. Qué hacer en los primeros 15 minutos, en las primeras horas y si el apagón dura días. Checklist descargable en PDF."

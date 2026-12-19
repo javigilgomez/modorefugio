@@ -1,7 +1,7 @@
 ---
-title: "Cuánto efectivo tener en casa para una emergencia (70-100 € por persona)"
+title: "Cuánto efectivo tener en casa (70-100 €/persona)"
 h1: "Cuánto dinero en efectivo tener en casa para una emergencia"
-description: "El Banco de España recomienda guardar entre 70 y 100 € en efectivo por persona. Cuánto te toca según tu hogar, en qué billetes, dónde guardarlo y qué límites legales hay."
+description: "El Banco de España recomienda guardar 70-100 € en efectivo por persona. Cuánto necesita tu hogar, en qué billetes, dónde guardarlo y límites legales."
 categoria: documentos-y-dinero
 photo: dinero
 resumen: "Sin luz ni internet, el efectivo es el único medio de pago que sigue funcionando. La referencia oficial en España es de 70 a 100 € por persona, en billetes pequeños y monedas."
