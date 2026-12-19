@@ -132,3 +132,6 @@ La lección es sencilla: **un apagón no es peligroso en sí mismo, lo peligroso
 > **Sin luz, sin tarjetas:** en el apagón de 2025 cayeron los datáfonos, los cajeros y Bizum. Qué hacer para pagar en el súper, la gasolinera o la farmacia, en [caída de Redsys, tarjetas y Bizum](/playbook/caida-pagos-banca-redsys/).
 
 > **Antes del próximo apagón:** calcula cuánta batería necesitas con la guía [batería portátil para apagones en casa](/preparate/energia-y-luz/bateria-portatil-apagones-casa/) y, si es invierno, prepara el plan de [calefacción sin luz](/preparate/refugio-y-temperatura/calefaccion-sin-luz-apagon-invierno/).
+
+
+> **Prepáralo antes del próximo corte:** genera gratis tu [Manual de Emergencia Offline (PDF + HTML buscable sin internet)](/herramientas/manual-emergencia-offline/) con los datos de tu hogar.

@@ -134,3 +134,6 @@ Ayudar a otros solo tiene sentido si puedes hacerlo **sin exponerte**: no salgas
 ## Lo que no te va a salvar por sí solo
 
 Una FFP2 o una FFP3 **no equivalen** a una máscara con filtro, y un traje tipo Tyvek **no es un traje estanco a gases**. Tenerlos puede ayudar; creer que con eso puedes pasear por la nube es un error peligroso. El plan es obedecer el aviso, alejarte o confinarte, y descontaminarte si hace falta.
+
+
+> **En casa también ocurren incidentes químicos:** consulta el [Comprobador interactivo «Nunca Mezclar»](/herramientas/nunca-mezclar/) para evitar mezclas tóxicas con lejía, amoníaco o salfumán.

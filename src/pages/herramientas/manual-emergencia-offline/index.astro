@@ -1,0 +1,442 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Icon from '../../../components/Icon.astro';
+
+const crumbs = [
+  { name: 'Herramientas', href: '/herramientas/' },
+  { name: 'Manual de emergencia offline', href: '/herramientas/manual-emergencia-offline/' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Generador Gratuito de Manual de Emergencia Offline',
+  applicationCategory: 'UtilityApplication',
+  operatingSystem: 'All',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  url: 'https://modorefugio.com/herramientas/manual-emergencia-offline/',
+  description: 'Crea gratis tu manual familiar de emergencia personalizado: imprímelo en PDF con portada e índice o descárgalo en un archivo HTML único buscable sin internet.',
+};
+---
+<Base
+  title="Generador gratuito de manual de emergencia offline (PDF + HTML sin internet)"
+  description="Crea gratis y sin registro tu carpeta de emergencia personalizada para casa: imprime o guarda en PDF con portada e índice, o descarga un archivo HTML buscable que funciona sin internet."
+  crumbs={crumbs}
+  schema={[schema]}
+>
+  <section class="container section--tight no-print">
+    <Breadcrumbs items={crumbs} />
+    <p class="eyebrow"><Icon name="book-open" size={16} /> Herramienta gratuita · 100 % en tu navegador</p>
+    <h1>Generador gratuito de manual de emergencia offline</h1>
+    <p class="lead">Cuando cae la red, las webs y la nube desaparecen. Configura tu hogar, elige los módulos que necesitas y exporta tu manual en <strong>PDF listo para imprimir</strong> o en un <strong>archivo HTML único buscable sin internet</strong>. Gratis, sin registro y sin enviar tus datos a ningún servidor.</p>
+  </section>
+
+  <section class="container binder-wrap">
+    <aside class="card binder-controls no-print" aria-label="Configuración del manual">
+      <h2>1. Datos de tu hogar</h2>
+      <div class="b-field">
+        <label for="b-home">Nombre del hogar o ciudad</label>
+        <input id="b-home" type="text" value="Familia García · Valencia" placeholder="Ej. Familia López · Madrid" />
+      </div>
+      <div class="b-row">
+        <div class="b-field">
+          <label for="b-adults">Adultos</label>
+          <input id="b-adults" type="number" min="1" max="20" value="2" />
+        </div>
+        <div class="b-field">
+          <label for="b-kids">Niños</label>
+          <input id="b-kids" type="number" min="0" max="20" value="1" />
+        </div>
+        <div class="b-field">
+          <label for="b-pets">Mascotas</label>
+          <input id="b-pets" type="number" min="0" max="10" value="0" />
+        </div>
+      </div>
+      <div class="b-field">
+        <label for="b-days">Autonomía objetivo (días)</label>
+        <select id="b-days">
+          <option value="3">3 días (72 horas · mínimo UE)</option>
+          <option value="7" selected>7 días (recomendado)</option>
+          <option value="14">14 días (avanzado)</option>
+        </select>
+      </div>
+      <div class="b-field">
+        <label for="b-contact">Contacto fuera de tu provincia</label>
+        <input id="b-contact" type="text" placeholder="Nombre y teléfono (ej. Marta · 600 000 000)" />
+      </div>
+      <div class="b-field">
+        <label for="b-meeting">Punto de encuentro familiar</label>
+        <input id="b-meeting" type="text" placeholder="Ej. Parque central / Casa de los abuelos" />
+      </div>
+
+      <h2>2. Módulos incluidos</h2>
+      <div class="b-mods" id="b-mods">
+        <label class="b-chk"><input type="checkbox" value="apagon" checked /> <span><strong>Apagón 72 h</strong> (primeros pasos, nevera, energía)</span></label>
+        <label class="b-chk"><input type="checkbox" value="agua" checked /> <span><strong>Agua y potabilización</strong> (litros, almacenamiento, filtrado)</span></label>
+        <label class="b-chk"><input type="checkbox" value="despensa" checked /> <span><strong>Despensa 7–14 días</strong> (raciones sin fuego y rotación FIFO)</span></label>
+        <label class="b-chk"><input type="checkbox" value="radio" checked /> <span><strong>Radio y comunicaciones</strong> (FM, teléfonos críticos, plan familiar)</span></label>
+        <label class="b-chk"><input type="checkbox" value="botiquin" checked /> <span><strong>Botiquín y medicación</strong> (esenciales y crónicos 14 días)</span></label>
+        <label class="b-chk"><input type="checkbox" value="mochila" checked /> <span><strong>Mochila 72 h</strong> (evacuación rápida en 5 minutos)</span></label>
+        <label class="b-chk"><input type="checkbox" value="documentos" checked /> <span><strong>Documentos y efectivo</strong> (copias físicas y billetes pequeños)</span></label>
+      </div>
+
+      <div class="b-actions">
+        <button type="button" class="btn btn--primary btn--lg" id="btn-print"><Icon name="printer" size={18} /> Imprimir / Guardar PDF</button>
+        <button type="button" class="btn btn--accent btn--lg" id="btn-html"><Icon name="download" size={18} /> Descargar HTML offline</button>
+      </div>
+      <p class="muted small b-privacy"><Icon name="shield-check" size={15} /> Privacidad total: todo se genera en tu navegador. Ningún dato personal sale de tu dispositivo.</p>
+    </aside>
+
+    <div class="binder-preview" id="binder-preview" aria-live="polite"></div>
+  </section>
+
+  <section class="container section--tight no-print">
+    <div class="card gear-strip">
+      <h2>Equipo verificado para completar tu manual</h2>
+      <p class="muted small">Enlaces verificados a Amazon.es (enlaces de afiliado sin coste extra para ti). El manual y sus dos exportaciones son 100 % gratuitos.</p>
+      <div class="grid grid--4 gear-grid">
+        <a class="gear-item" href="https://www.amazon.es/dp/B0BFQC1CNQ?tag=modorefugio-21" rel="sponsored noopener noreferrer" target="_blank">
+          <span class="badge badge--advanced">Energía</span>
+          <strong>EcoFlow RIVER 2 (256 Wh)</strong>
+          <span class="muted small">LiFePO4 · carga en 60 min · router y móviles</span>
+        </a>
+        <a class="gear-item" href="https://www.amazon.es/dp/B00SXA05QI?tag=modorefugio-21" rel="sponsored noopener noreferrer" target="_blank">
+          <span class="badge badge--basic">Radio</span>
+          <strong>Midland ER300</strong>
+          <span class="muted small">Dinamo, solar, pilas AA, linterna y powerbank</span>
+        </a>
+        <a class="gear-item" href="https://www.amazon.es/dp/B01M22FS00?tag=modorefugio-21" rel="sponsored noopener noreferrer" target="_blank">
+          <span class="badge badge--basic">Agua</span>
+          <strong>Bidón alimentario 20 L con grifo</strong>
+          <span class="muted small">Reserva doméstica estable con válvula</span>
+        </a>
+        <a class="gear-item" href="https://www.amazon.es/dp/B000FAGUKO?tag=modorefugio-21" rel="sponsored noopener noreferrer" target="_blank">
+          <span class="badge badge--basic">Filtrado</span>
+          <strong>Filtro Sawyer Mini</strong>
+          <span class="muted small">0,1 micras · compacto para casa o mochila 72 h</span>
+        </a>
+      </div>
+      <p class="small" style="margin-top:var(--space-4)">¿También quieres comprobar qué productos de limpieza jamás deben mezclarse en casa o en una emergencia? Prueba el <a href="/herramientas/nunca-mezclar/"><strong>Comprobador «Nunca Mezclar»</strong></a>.</p>
+    </div>
+  </section>
+</Base>
+
+<script is:inline>
+(function () {
+  var MODULES = {
+    apagon: {
+      id: 'apagon',
+      title: 'Apagón eléctrico 72 horas',
+      summary: 'Qué hacer en los primeros 15 minutos, cómo conservar la nevera y cómo evitar accidentes por monóxido de carbono.',
+      steps: [
+        'Comprueba si es tu diferencial o toda la calle. Desenchufa electrodomésticos sensibles para evitar picos al volver la luz.',
+        'Mantén la nevera cerrada (aguanta ~4 h) y el congelador lleno cerrado (aguanta 24–48 h). Come primero lo perecedero.',
+        'Pon los móviles en modo bajo consumo y baja el brillo. Usa linternas LED o frontales; evita velas si hay niños o mascotas.',
+        'NUNCA uses hornillos de gas, barbacoas ni estufas de combustión sin ventilación en interiores (riesgo mortal de CO).',
+        'Llena botellas o garrafas de agua cuanto antes si vives en un piso alto con bomba eléctrica de presión.'
+      ],
+      checklist: [
+        'Powerbank de 20.000 mAh cargada al 80–100 %',
+        'Frontal LED + pilas AA/AAA de repuesto',
+        'Estación de energía portátil (opcional para router/CPAP)',
+        'Detector de monóxido de carbono a pilas',
+        'Mantas térmicas y ropa de abrigo por capas'
+      ],
+      gear: { name: 'Anker Zolo Power Bank 20.000 mAh', url: 'https://www.amazon.es/dp/B0CZ9LH53B?tag=modorefugio-21' }
+    },
+    agua: {
+      id: 'agua',
+      title: 'Agua y potabilización',
+      summary: 'Cálculo de litros por persona, almacenamiento seguro y métodos de potabilización si se corta el suministro.',
+      steps: [
+        'Reserva mínima: 3 litros por persona y día (bebida + cocina básica), más 0,5–1 L/día por mascota.',
+        'Guarda el agua en lugar fresco y oscuro, rotando botellas comerciales cada 12 meses y garrafas rellenadas cada 6 meses.',
+        'Potabilización por ebullición: hervir el agua filtrada previamente durante 1 minuto completo (3 min por encima de 2.000 m).',
+        'Desinfección química con lejía alimentaria SIN perfume ni detergentes (hipoclorito ~4–5 %): 2 gotas por litro, mezclar y esperar 30 min.',
+        'Usa filtro mecánico de 0,1 micras para eliminar bacterias y protozoos antes de desinfectar.'
+      ],
+      checklist: [
+        'Agua embotellada o garrafa alimentaria (ver litros calculados en portada)',
+        'Bidón alimentario de 20 L con grifo',
+        'Filtro portátil de 0,1 micras (ej. Sawyer Mini)',
+        'Pastillas potabilizadoras o lejía apta para desinfección de agua + cuentagotas',
+        'Toallitas húmedas y gel hidroalcohólico para ahorrar agua potable'
+      ],
+      gear: { name: 'Bidón alimentario 20 L con grifo', url: 'https://www.amazon.es/dp/B01M22FS00?tag=modorefugio-21' }
+    },
+    despensa: {
+      id: 'despensa',
+      title: 'Despensa de emergencia (7–14 días)',
+      summary: 'Alimentos que no necesitan nevera ni fuego, sistema de rotación FIFO y preparación sin electricidad.',
+      steps: [
+        'Prioriza comida que ya comas habitualmente (rotación FIFO: primero en entrar, primero en salir) para no tirar nada.',
+        'Incluye alimentos listos para comer sin cocinar: conservas de pescado, legumbres cocidas en bote, frutos secos, crema de cacahuete y fruta en almíbar.',
+        'Ten siempre un abrelatas manual fiable aunque las latas tengan abrefácil.',
+        'Si usas hornillo portátil de gas, cocina SIEMPRE junto a una ventana abierta o en balcón/terraza.',
+        'Evita alimentos excesivamente salados si el agua está racionada.'
+      ],
+      checklist: [
+        'Conservas de proteína (atún, sardinas, caballa, pollo en conserva)',
+        'Legumbres cocidas en frasco (garbanzos, lentejas, alubias)',
+        'Hidratos rápidos (pan tostado, picos, avena, arroz/pasta si hay hornillo)',
+        'Calorías densas (frutos secos, aceite de oliva, miel, chocolate negro)',
+        'Abrelatas manual + raciones compactas de larga duración'
+      ],
+      gear: { name: 'Ración de emergencia Datrex 3.600 kcal', url: 'https://www.amazon.es/dp/B0014EL48S?tag=modorefugio-21' }
+    },
+    radio: {
+      id: 'radio',
+      title: 'Radio y comunicaciones',
+      summary: 'Cómo informarte sin internet ni datos móviles y cómo coordinar a la familia si se saturan las líneas.',
+      steps: [
+        'En emergencias reales las llamadas de voz se saturan primero: prioriza SMS (consumen muy poca señal y entran en cola).',
+        'Designa un contacto único fuera de tu provincia al que todos envíen un SMS breve («Estamos bien, en casa»).',
+        'Escucha RNE Radio 5 / Radio Nacional en FM o AM con una radio a pilas o dinamo para avisos oficiales.',
+        'No desactives las alertas ES-Alert en tu teléfono móvil.',
+        'Acuerda horas fijas de encendido de móviles (ej. en punto durante 5 minutos) para estirar la batería varios días.'
+      ],
+      checklist: [
+        'Radio FM/AM a pilas o dinamo + solar',
+        'Pilas de repuesto compatibles guardadas fuera del aparato',
+        'Lista impresa de teléfonos familiares y emergencias (112, 091, 062, Toxicología 91 562 04 20)',
+        'Silbato de emergencia por miembro de la familia',
+        'Mapa en papel de tu ciudad y carreteras cercanas'
+      ],
+      gear: { name: 'Radio de emergencia Midland ER300', url: 'https://www.amazon.es/dp/B00SXA05QI?tag=modorefugio-21' }
+    },
+    botiquin: {
+      id: 'botiquin',
+      title: 'Botiquín y medicación',
+      summary: 'Material de curas esenciales, suero oral y reserva de medicación crónica para 14 días.',
+      steps: [
+        'Mantén al menos 14 días de margen en toda medicación con receta (tensión, insulina, asma, tiroides).',
+        'Guarda una copia en papel de las pautas de medicación, alergias y grupo sanguíneo de cada conviviente.',
+        'Revisa caducidades cada 6 meses coincidiendo con el cambio de hora.',
+        'En caso de intoxicación química, llama al Servicio de Información Toxicológica (91 562 04 20) o al 112.'
+      ],
+      checklist: [
+        'Antiséptico (clorhexidina o povidona yodada), gasas estériles, vendas y esparadrapo',
+        'Analgésicos/antipiréticos habituales (paracetamol, ibuprofeno)',
+        'Sobres de suero de rehidratación oral y antidiarreico',
+        'Tijeras, pinzas, termómetro sin pilas o con repuesto y guantes de nitrilo',
+        'Reserva de medicación crónica + gafas de repuesto'
+      ],
+      gear: { name: 'Frontal LED Petzl ACTIK CORE', url: 'https://www.amazon.es/dp/B09X9PHB9W?tag=modorefugio-21' }
+    },
+    mochila: {
+      id: 'mochila',
+      title: 'Mochila de evacuación 72 horas',
+      summary: 'Lista preparada junto a la puerta si Protección Civil o bomberos ordenan evacuar en minutos.',
+      steps: [
+        'Guárdala en un lugar accesible cerca de la salida (no en el fondo de un trastero).',
+        'Mantén el peso por debajo del 15–20 % del peso corporal de quien la vaya a cargar.',
+        'Mete ropa interior, calcetines, documentos y electrónica dentro de bolsas herméticas impermeables.',
+        'Incluye calzado cómodo cerrado junto a la mochila.'
+      ],
+      checklist: [
+        'Mochila cómoda de 30–40 L con funda impermeable',
+        '2 L de agua + barritas o raciones compactas para 72 h',
+        'Frontal LED, radio pequeña, powerbank + cables, silbato y navaja multiusos',
+        'Chubasquero, muda completa, manta térmica y gorro/guantes',
+        'Botiquín compacto, mascarillas FFP2 y copia de documentos + efectivo'
+      ],
+      gear: { name: 'Navaja multiusos Victorinox Huntsman', url: 'https://www.amazon.es/dp/B000IAZDEU?tag=modorefugio-21' }
+    },
+    documentos: {
+      id: 'documentos',
+      title: 'Documentos críticos y efectivo',
+      summary: 'Cómo pagar si caen Redsys y los datáfonos y qué copias guardar en papel y USB cifrado.',
+      steps: [
+        'Guarda efectivo en casa en billetes pequeños (5 €, 10 € y 20 €): en un apagón de datáfonos los comercios se quedan sin cambio para billetes de 50 €.',
+        'Fotocopia en papel y guarda en funda estanca: DNI/pasaporte, tarjeta sanitaria, pólizas de hogar/coche/salud, escrituras o contrato de alquiler y cartillas de mascotas.',
+        'Anota en papel números de cuenta, teléfonos de aseguradoras y contraseñas de recuperación maestras guardadas de forma segura.'
+      ],
+      checklist: [
+        'Efectivo de reserva (100–300 € en billetes de 5, 10 y 20 € + monedas)',
+        'Copias físicas de DNI, tarjeta sanitaria y libro de familia en funda impermeable',
+        'Copia de pólizas de seguro y teléfonos de asistencia en carretera/hogar',
+        'USB cifrado con escaneos de documentos y fotos familiares',
+        'Juego de llaves de repuesto de casa y coche'
+      ],
+      gear: { name: 'Detector de CO X-Sense XC0C-SR', url: 'https://www.amazon.es/dp/B0D66LK5NP?tag=modorefugio-21' }
+    }
+  };
+
+  var els = {
+    home: document.getElementById('b-home'),
+    adults: document.getElementById('b-adults'),
+    kids: document.getElementById('b-kids'),
+    pets: document.getElementById('b-pets'),
+    days: document.getElementById('b-days'),
+    contact: document.getElementById('b-contact'),
+    meeting: document.getElementById('b-meeting'),
+    mods: document.getElementById('b-mods'),
+    preview: document.getElementById('binder-preview'),
+    btnPrint: document.getElementById('btn-print'),
+    btnHtml: document.getElementById('btn-html')
+  };
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function getState() {
+    var adults = Math.max(1, parseInt(els.adults.value, 10) || 1);
+    var kids = Math.max(0, parseInt(els.kids.value, 10) || 0);
+    var pets = Math.max(0, parseInt(els.pets.value, 10) || 0);
+    var days = Math.max(1, parseInt(els.days.value, 10) || 7);
+    var selected = Array.prototype.slice.call(els.mods.querySelectorAll('input[type="checkbox"]:checked')).map(function (i) { return i.value; });
+    var people = adults + kids;
+    var waterLiters = Math.ceil((people * 3 + pets * 0.75) * days);
+    var meals = people * 3 * days;
+    return {
+      home: els.home.value.trim() || 'Mi hogar',
+      adults: adults, kids: kids, pets: pets, days: days, people: people, waterLiters: waterLiters, meals: meals,
+      contact: els.contact.value.trim() || '______________________________',
+      meeting: els.meeting.value.trim() || '______________________________',
+      selected: selected.length ? selected : ['apagon'],
+      dateStr: new Date().toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' })
+    };
+  }
+
+  function buildBodyMarkup(st, forStandalone) {
+    var mods = st.selected.map(function (k) { return MODULES[k]; }).filter(Boolean);
+    var toc = mods.map(function (m, idx) {
+      return '<li><a href="#mod-' + m.id + '">' + (idx + 1) + '. ' + esc(m.title) + '</a></li>';
+    }).join('');
+    var sections = mods.map(function (m, idx) {
+      var searchBlob = (m.title + ' ' + m.summary + ' ' + m.steps.join(' ') + ' ' + m.checklist.join(' ')).toLowerCase();
+      var stepsHtml = m.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+      var listHtml = m.checklist.map(function (c, ci) {
+        return '<li><label><input type="checkbox" data-k="' + m.id + '-' + ci + '" /> <span>' + esc(c) + '</span></label></li>';
+      }).join('');
+      var gearHtml = forStandalone ? '' : '<p class="m-gear no-print">Equipo recomendado: <a href="' + m.gear.url + '" rel="sponsored noopener noreferrer" target="_blank">' + esc(m.gear.name) + ' en Amazon.es →</a></p>';
+      return '<article class="m-sec" id="mod-' + m.id + '" data-search="' + esc(searchBlob) + '">' +
+        '<div class="m-sec__head"><span class="m-num">Módulo ' + (idx + 1) + '</span><h2>' + esc(m.title) + '</h2><p class="m-sum">' + esc(m.summary) + '</p></div>' +
+        '<h3>Protocolo de acción</h3><ol class="m-steps">' + stepsHtml + '</ol>' +
+        '<h3>Lista de verificación</h3><ul class="m-list">' + listHtml + '</ul>' +
+        gearHtml + '</article>';
+    }).join('');
+
+    var peopleStr = st.adults + ' adultos' + (st.kids ? ', ' + st.kids + ' niños' : '') + (st.pets ? ', ' + st.pets + ' mascotas' : '');
+    return '<div class="m-cover">' +
+      '<div class="m-brand">MODO REFUGIO · MANUAL DE EMERGENCIA OFFLINE</div>' +
+      '<h1>Plan familiar de emergencia</h1>' +
+      '<p class="m-home">' + esc(st.home) + '</p>' +
+      '<div class="m-meta-grid">' +
+        '<div><span>Personas</span><strong>' + peopleStr + '</strong></div>' +
+        '<div><span>Autonomía</span><strong>' + st.days + ' días (' + (st.days * 24) + ' h)</strong></div>' +
+        '<div><span>Agua mínima</span><strong>' + st.waterLiters + ' litros</strong></div>' +
+        '<div><span>Comidas estimadas</span><strong>' + st.meals + ' raciones</strong></div>' +
+      '</div>' +
+      '<div class="m-emg-box">' +
+        '<div><strong>Emergencias España / UE:</strong> 112 · <strong>Toxicología:</strong> 91 562 04 20 · <strong>Guardia Civil:</strong> 062 · <strong>Policía:</strong> 091</div>' +
+        '<div><strong>Contacto fuera de provincia:</strong> ' + esc(st.contact) + '</div>' +
+        '<div><strong>Punto de encuentro familiar:</strong> ' + esc(st.meeting) + '</div>' +
+        '<div><strong>Actualizado:</strong> ' + esc(st.dateStr) + ' · <strong>Web:</strong> modorefugio.com</div>' +
+      '</div>' +
+    '</div>' +
+    '<nav class="m-toc" aria-label="Índice del manual"><h2>Índice del manual</h2><ol>' + toc + '</ol></nav>' +
+    '<div class="m-sections">' + sections + '</div>';
+  }
+
+  function render() {
+    els.preview.innerHTML = buildBodyMarkup(getState(), false);
+  }
+
+  function downloadOfflineHtml() {
+    var st = getState();
+    var content = buildBodyMarkup(st, true);
+    var css = ':root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--accent:#b45309;--border:#cbd5e1}' +
+      '*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}' +
+      '.topbar{position:sticky;top:0;z-index:10;background:#0f172a;color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}' +
+      '.topbar input{flex:1;min-width:220px;padding:9px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#fff;font-size:15px}' +
+      '.topbar button{padding:9px 14px;border-radius:8px;border:0;background:#f59e0b;color:#0f172a;font-weight:700;cursor:pointer}' +
+      '.wrap{max-width:860px;margin:20px auto;padding:0 16px 48px}' +
+      '.m-cover,.m-toc,.m-sec{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;margin-bottom:18px}' +
+      '.m-brand{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}' +
+      'h1{margin:8px 0 4px;font-size:28px}.m-home{font-size:20px;font-weight:700;color:#1e293b;margin:0 0 16px}' +
+      '.m-meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:16px}' +
+      '.m-meta-grid div{background:#f1f5f9;padding:10px 12px;border-radius:8px}.m-meta-grid span{display:block;font-size:12px;color:var(--muted)}' +
+      '.m-emg-box{background:#fef3c7;border-left:4px solid var(--accent);padding:12px 14px;border-radius:8px;font-size:14px;display:grid;gap:6px}' +
+      '.m-toc ol{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}.m-toc a{color:#0f172a;text-decoration:none;font-weight:600}' +
+      '.m-num{font-size:12px;font-weight:800;text-transform:uppercase;color:var(--accent)}.m-sec h2{margin:4px 0 6px;font-size:22px}.m-sum{margin:0 0 12px;color:var(--muted)}' +
+      '.m-steps{padding-left:20px;display:grid;gap:6px}.m-list{list-style:none;padding:0;display:grid;gap:8px}' +
+      '.m-list label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.m-list input:checked + span{text-decoration:line-through;color:var(--muted)}' +
+      '.hidden{display:none!important}#search-count{font-size:13px;color:#cbd5e1}' +
+      '@media print{body{background:#fff}.topbar{display:none!important}.wrap{max-width:100%;margin:0;padding:0}.m-cover{page-break-after:always;border:2px solid #0f172a}.m-sec{break-inside:avoid;border:1px solid #94a3b8}}';
+    var js = '(function(){var q=document.getElementById("q"),cnt=document.getElementById("search-count"),secs=[].slice.call(document.querySelectorAll(".m-sec"));' +
+      'q.addEventListener("input",function(){var v=q.value.trim().toLowerCase(),shown=0;secs.forEach(function(s){var hit=!v||(s.getAttribute("data-search")||"").indexOf(v)!==-1;s.classList.toggle("hidden",!hit);if(hit)shown++;});cnt.textContent=v?(shown+" de "+secs.length+" módulos"):"100 % offline";});' +
+      'var key="mr-offline-checks-v1",saved={};try{saved=JSON.parse(localStorage.getItem(key)||"{}");}catch(e){}' +
+      '[].slice.call(document.querySelectorAll("input[data-k]")).forEach(function(cb){var k=cb.getAttribute("data-k");if(saved[k])cb.checked=true;cb.addEventListener("change",function(){saved[k]=cb.checked;try{localStorage.setItem(key,JSON.stringify(saved));}catch(e){}});});})();';
+    var html = '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual de Emergencia Offline — ' + esc(st.home) + '</title><style>' + css + '</style></head><body>' +
+      '<div class="topbar"><input id="q" type="search" placeholder="Buscar en tu manual offline (ej. lejía, 112, nevera, radio, efectivo)..." aria-label="Buscar en el manual"><span id="search-count">100 % offline</span><button type="button" onclick="window.print()">Imprimir / PDF</button></div>' +
+      '<main class="wrap">' + content + '</main><scr' + 'ipt>' + js + '</scr' + 'ipt></body></html>';
+    var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'modorefugio-manual-offline.html';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+
+  ['input', 'change'].forEach(function (ev) {
+    [els.home, els.adults, els.kids, els.pets, els.days, els.contact, els.meeting, els.mods].forEach(function (el) {
+      el.addEventListener(ev, render);
+    });
+  });
+  els.btnPrint.addEventListener('click', function () { window.print(); });
+  els.btnHtml.addEventListener('click', downloadOfflineHtml);
+  render();
+})();
+</script>
+
+<style>
+  .binder-wrap{display:grid;grid-template-columns:360px 1fr;gap:var(--space-6);align-items:start;margin-bottom:var(--space-8)}
+  @media (max-width:960px){.binder-wrap{grid-template-columns:1fr}}
+  .binder-controls{padding:var(--space-5);position:sticky;top:calc(var(--header-height) + 16px)}
+  @media (max-width:960px){.binder-controls{position:static}}
+  .binder-controls h2{font-size:var(--size-lg);margin:0 0 var(--space-3)}
+  .binder-controls h2:not(:first-child){margin-top:var(--space-5)}
+  .b-field{display:grid;gap:4px;margin-bottom:var(--space-3)}
+  .b-field label{font-size:var(--size-sm);font-weight:600}
+  .b-field input,.b-field select{width:100%;padding:9px 11px;border:1px solid var(--color-border);border-radius:10px;background:var(--color-bg);color:var(--color-text);font:inherit}
+  .b-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .b-mods{display:grid;gap:8px}
+  .b-chk{display:flex;gap:10px;align-items:flex-start;font-size:var(--size-sm);cursor:pointer;padding:8px 10px;border:1px solid var(--color-border);border-radius:10px}
+  .b-chk input{margin-top:3px}
+  .b-actions{display:grid;gap:10px;margin-top:var(--space-5)}
+  .b-privacy{display:flex;gap:6px;align-items:flex-start;margin-top:var(--space-3)}
+  .binder-preview :global(.m-cover),.binder-preview :global(.m-toc),.binder-preview :global(.m-sec){background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:var(--space-6);margin-bottom:var(--space-5)}
+  .binder-preview :global(.m-brand){font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--color-accent);text-transform:uppercase}
+  .binder-preview :global(.m-cover h1){font-size:clamp(1.6rem,2.6vw,2.2rem);margin:.3em 0 .1em}
+  .binder-preview :global(.m-home){font-size:var(--size-xl);font-weight:700;margin:0 0 var(--space-4)}
+  .binder-preview :global(.m-meta-grid){display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:var(--space-4)}
+  .binder-preview :global(.m-meta-grid div){background:var(--color-bg-subtle);padding:10px 12px;border-radius:10px}
+  .binder-preview :global(.m-meta-grid span){display:block;font-size:12px;color:var(--color-text-muted)}
+  .binder-preview :global(.m-emg-box){background:var(--color-secondary-soft);border-left:4px solid var(--color-accent);padding:12px 14px;border-radius:10px;display:grid;gap:6px;font-size:var(--size-sm)}
+  .binder-preview :global(.m-toc ol){margin:var(--space-3) 0 0;padding-left:20px;display:grid;gap:6px}
+  .binder-preview :global(.m-num){font-size:12px;font-weight:800;text-transform:uppercase;color:var(--color-accent)}
+  .binder-preview :global(.m-sec h2){margin:.2em 0 .3em;font-size:var(--size-xl)}
+  .binder-preview :global(.m-sum){color:var(--color-text-muted);margin:0 0 var(--space-3)}
+  .binder-preview :global(.m-sec h3){font-size:var(--size-base);margin:var(--space-4) 0 var(--space-2)}
+  .binder-preview :global(.m-steps){padding-left:20px;display:grid;gap:6px}
+  .binder-preview :global(.m-list){list-style:none;padding:0;display:grid;gap:8px}
+  .binder-preview :global(.m-list label){display:flex;gap:10px;align-items:flex-start}
+  .binder-preview :global(.m-gear){margin-top:var(--space-4);padding-top:var(--space-3);border-top:1px dashed var(--color-border);font-size:var(--size-sm)}
+  .gear-strip{padding:var(--space-6)}
+  .gear-grid{margin-top:var(--space-4)}
+  .gear-item{display:grid;gap:6px;padding:var(--space-4);border:1px solid var(--color-border);border-radius:12px;text-decoration:none;color:var(--color-text)}
+  .gear-item:hover{border-color:var(--color-primary)}
+  @media print{
+    :global(header.site),:global(footer.site-footer),:global(.no-print),.no-print{display:none!important}
+    .binder-wrap{display:block;margin:0}
+    .binder-preview :global(.m-cover){page-break-after:always;border:2px solid #000}
+    .binder-preview :global(.m-sec){break-inside:avoid;border:1px solid #999}
+  }
+</style>
