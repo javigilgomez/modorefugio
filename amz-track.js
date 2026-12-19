@@ -1,0 +1,36 @@
+
+(function(){
+  function isAmazon(href){
+    try{var h=new URL(href,location.href).hostname.toLowerCase();return /(^|\.)amazon\.[a-z.]+$/.test(h)||/(^|\.)amzn\.(eu|to|com|asia)$/.test(h);}catch(e){return false}
+  }
+  function asinFrom(href){var m=href.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?![A-Z0-9])/i);return m?m[1].toUpperCase():'';}
+  function productName(a){
+    var n=a.getAttribute('data-product')||'';
+    if(!n){var box=a.closest('.pbox, .qpick, .gear-card, [data-product-box]');if(box){var h=box.querySelector('h3, h4, strong');if(h)n=h.textContent;}}
+    if(!n)n=a.getAttribute('data-aff')||'';
+    return (n||'').replace(/\s+/g,' ').trim().slice(0,100);
+  }
+  function placement(a){
+    if(a.closest('.promo-bar'))return 'promo-bar';
+    if(a.closest('.promo-home'))return 'home-block';
+    if(a.closest('.qpick'))return 'quick-pick';
+    if(a.closest('.pbox'))return 'product-box';
+    if(a.closest('article, .prose, .prep, [data-page="article"]'))return 'article';
+    if(a.closest('header'))return 'header';
+    if(a.closest('footer'))return 'footer';
+    return 'other';
+  }
+  var last=0;
+  function handle(e){
+    var a=e.target&&e.target.closest&&e.target.closest('a[href]');
+    if(!a||!isAmazon(a.href))return;
+    if(e.type==='auxclick'&&e.button!==1)return;
+    var now=Date.now();if(300>now-last)return;last=now;
+    if(typeof window.gtag!=='function')return;
+    var p={link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
+    window.gtag('event','clic_amazon',p);
+    window.gtag('event','affiliate_click',p);
+  }
+  document.addEventListener('click',handle,true);
+  document.addEventListener('auxclick',handle,true);
+})();
