@@ -35,7 +35,7 @@ Guárdalo en billetes de 5, 10 y 20 € (o la moneda local) y algo de monedas: e
 
 ## Qué documentos copiar
 
-La guía oficial de Protección Civil para familias pide tener a mano una carpeta o sobre impermeable con copias del DNI, la tarjeta sanitaria, las pólizas, la medicación y los contactos. En la práctica:
+La guía oficial de Protección Civil para familias pide tener a mano una carpeta o sobre impermeable con copias del DNI, la tarjeta sanitaria, las pólizas, la medicación y los contactos. En la práctica: Junto a esa carpeta, guarda en papel tu [cadena de llamadas del plan de emergencias](/preparate/comunicaciones/).
 
 - **DNI, NIE o pasaporte** de todos, por las dos caras.
 - **Tarjeta sanitaria**, informes médicos recientes y recetas de la medicación crónica.

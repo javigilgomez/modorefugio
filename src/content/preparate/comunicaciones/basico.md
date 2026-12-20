@@ -1,9 +1,9 @@
 ---
-title: "Comunicaciones en emergencias: radio, walkies y cadena de llamadas"
-description: "Cómo informarte y hablar por radio o contactar con tu familia si falla la luz, internet o el móvil: radio de emergencia, walkies, plan en papel, ES-Alert y buenas prácticas."
+title: "Cadena de llamadas y plan de comunicaciones de emergencia familiar"
+description: "Cómo montar la cadena de llamadas de tu plan de emergencias familiar y comunicarte sin red: contacto fuera de la provincia, SMS, radio, walkies y ES-Alert."
 categoria: comunicaciones
 nivel: basico
-resumen: "Una radio que no dependa del enchufe, un plan familiar en papel con teléfonos y punto de encuentro, y saber usar SMS y el 112 correctamente."
+resumen: "Una cadena de llamadas familiar con un contacto fuera de la provincia, una radio que no dependa del enchufe, un plan familiar en papel con teléfonos y punto de encuentro, y saber usar SMS y el 112 correctamente."
 checklist:
   - { item: "Radio AM/FM a pilas, de manivela o solar" }
   - { item: "Plan familiar en papel: teléfonos, punto de encuentro y quién recoge a quién", nota: "Una copia en cada mochila y en la cartera." }
@@ -23,6 +23,10 @@ faq:
     a: "Los walkie-talkies PMR446 (446 MHz, potencia máxima de 0,5 W) se pueden usar en la UE sin licencia y sirven para hablar con la familia o el vecindario a corta distancia: unos pocos kilómetros en campo abierto y bastante menos en ciudad. Para ir más lejos hace falta ser radioaficionado, con su habilitación correspondiente."
   - q: "¿Qué es una cadena de llamadas en un plan de emergencias?"
     a: "Un orden acordado de quién avisa a quién. Lo más eficaz en familia es que todos informen a un contacto que vive fuera de la zona afectada y que esa persona reparta la información, en lugar de llamarse todos entre sí."
+  - q: "¿Quién debe ser el contacto de la cadena de llamadas?"
+    a: "Alguien de confianza que viva fuera de tu provincia, para que no le afecte la misma emergencia, que tenga el móvil siempre a mano y que conozca el plan. Apunta también un segundo contacto por si el primero no responde."
+  - q: "¿Qué hago si en un apagón no hay cobertura para la cadena de llamadas?"
+    a: "Prueba con SMS cortos, que entran mejor que las llamadas cuando la red está saturada. Si no hay forma de comunicarse, aplica la regla acordada en el plan: pasado el plazo, cada uno va al punto de encuentro sin esperar más avisos."
   - q: "¿Cómo hablo por radio con un walkie?"
     a: "Acuerda antes canal y frecuencia, pulsa el botón de hablar, espera un segundo y habla claro y breve; al terminar, suelta y di «cambio». Una persona habla cada vez. Si necesitas una radio para escuchar información oficial sin electricidad, mira la <a href=\"/imprescindibles/radios-de-emergencia/\">comparativa de radios de emergencia</a>."
 fuentes:
@@ -52,6 +56,19 @@ Una cadena de llamadas es un orden acordado de **quién avisa a quién**, para q
 2. Ese contacto **centraliza** la información y responde a quien pregunte.
 3. Si alguien no da señales en el plazo acordado, el contacto avisa a la siguiente persona de la lista (un vecino, el colegio) y, si hay riesgo, al 112.
 4. Escribe la cadena en el plan, con nombres y teléfonos, y repasadla una vez al año.
+
+### Cadena de llamadas familiar (paso a paso)
+
+| Nivel | Quién | Qué hace |
+|---|---|---|
+| 1 | Cada miembro de la familia | Manda un SMS al contacto de fuera: dónde está y si está bien. |
+| 2 | Contacto fuera de la provincia | Reúne los mensajes y responde a quien pregunte. |
+| 3 | Vecino, colegio o trabajo | Los llama el contacto si alguien no da señales en el plazo acordado. |
+
+- [ ] Elegid un contacto principal y uno de reserva **fuera de la provincia**.
+- [ ] Apuntad en papel el orden de la cadena, con nombres y teléfonos.
+- [ ] Fijad el plazo: «si en 2 horas no sabemos nada, vamos al punto de encuentro».
+- [ ] Haced una prueba al año con un SMS a toda la cadena.
 
 En empresas y comunidades de vecinos funciona igual: cada responsable avisa a un número pequeño de personas, y estas a las siguientes.
 

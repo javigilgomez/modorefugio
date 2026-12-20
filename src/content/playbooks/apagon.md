@@ -117,7 +117,7 @@ La lección es sencilla: **un apagón no es peligroso en sí mismo, lo peligroso
 
 1. **¿Es solo mi casa?** Si en tu cuadro ha saltado el diferencial o el interruptor general, súbelo. Si vuelve a saltar, desenchufa aparatos hasta encontrar el culpable. Si el corte es de todo el edificio o la calle, sigue este playbook.
 2. **¿Hay alguien en riesgo?** Personas en ascensores, mayores solos, bebés o cualquiera que dependa de un aparato médico son la prioridad.
-3. **¿Cómo me voy a informar?** La radio a pilas es el canal más fiable cuando caen internet y la red móvil.
+3. **¿Cómo me voy a informar?** La radio a pilas es el canal más fiable cuando caen internet y la red móvil. Y para saber de los tuyos sin saturar la red, acordad antes una [cadena de llamadas familiar](/preparate/comunicaciones/).
 
 ## Agua, frío y fuego: los tres riesgos ocultos
 
