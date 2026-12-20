@@ -20,6 +20,9 @@ fuentes:
 actualizado: 2026-12-17
 ---
 
+> **Descargable gratuito de 1 página para la guantera (PDF A4):** Descarga nuestra infografía imprimible [**Kit de Emergencia en Coche en Invierno (PDF, 1 página)**](/pdf/kit-emergencia-coche-invierno.pdf) con el mapa de carga del coche en 3 zonas (guantera, habitáculo y maletero), la regla de los 10 minutos si quedas atrapado en la nieve y el check de medio depósito y 5 puntos antes de salir.
+
+
 ## Por qué prepararse para un temporal de nieve en carretera
 
 En enero de 2021, la borrasca **Filomena** dejó miles de vehículos atrapados en carreteras de Madrid y del centro de la península, con personas pasando muchas horas dentro del coche en plena nevada. Cada invierno, la nieve corta puertos, autovías y accesos a estaciones de esquí.
