@@ -27,7 +27,7 @@ const { Content } = await render(pb);
 const equipo = await getCollection('equipo');
 const comps = d.comparativas.map((id) => equipo.find((e) => e.id === id)).filter(Boolean);
 const related = all.filter((p) => p.id !== pb.id && p.data.grupo === d.grupo).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
-const pdf = `/pdf/playbook-${pb.id}.pdf`;
+const pdf = pb.id === 'ciberataque' ? '/pdf/guia-ciberataque-hogar.pdf' : `/pdf/playbook-${pb.id}.pdf`;
 const url = `${SITE.url}/playbook/${pb.id}/`;
 const crumbs = [{ name: 'The Playbook', href: '/playbook/' }, { name: d.nombre, href: `/playbook/${pb.id}/` }];
 const schema: Record<string, unknown>[] = [

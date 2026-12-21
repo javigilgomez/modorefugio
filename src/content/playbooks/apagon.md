@@ -137,3 +137,5 @@ La lección es sencilla: **un apagón no es peligroso en sí mismo, lo peligroso
 > **Prepáralo antes del próximo corte:** genera gratis tu [Manual de Emergencia Offline (PDF + HTML buscable sin internet)](/herramientas/manual-emergencia-offline/) con los datos de tu hogar.
 
 Si quieres mantener el router, un equipo médico o la nevera a intervalos durante un corte largo, compara modelos LiFePO4 en nuestra guía de [estaciones de energía portátiles para apagones y nevera](/imprescindibles/estaciones-de-energia-portatiles/).
+
+> **¿Y si el corte viene de un ciberataque o caída de servicios?** Descarga nuestra [Guía de supervivencia ante ciberataques en casa (0–72 h + dossier PDF imprimible)](/playbook/ciberataque/).
