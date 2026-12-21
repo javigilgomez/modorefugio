@@ -98,3 +98,5 @@ Si además se va la luz, sigue la guía de [calefacción sin luz en un apagón d
 ## Si la nevada te pilla en la carretera
 
 Los nuevos colores de la DGT para la nieve (amarillo, naranja, rojo y negro), cuándo no salir y qué hacer si te quedas atrapado dentro del coche sin riesgo de monóxido están en el playbook [atrapado en la nieve y temporal en carretera](/playbook/temporal-de-nieve-carretera/).
+
+Para mantener comunicaciones, luces y batería de respaldo durante una ola de frío con corte eléctrico, revisa las [estaciones de energía portátiles para apagones](/imprescindibles/estaciones-de-energia-portatiles/).
