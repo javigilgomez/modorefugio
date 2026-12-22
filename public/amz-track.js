@@ -1,7 +1,11 @@
-
 (function(){
+  var TAG='modorefugio-21';
   function isAmazon(href){
-    try{var h=new URL(href,location.href).hostname.toLowerCase();return /(^|\.)amazon\.[a-z.]+$/.test(h)||/(^|\.)amzn\.(eu|to|com|asia)$/.test(h);}catch(e){return false}
+    try{
+      var u=new URL(href,location.href),h=u.hostname.toLowerCase();
+      if(/(^|\.)amazon\.[a-z.]+$/.test(h)||/(^|\.)amzn\.(eu|to|com|asia)$/.test(h))return true;
+      return u.searchParams.get('tag')===TAG;
+    }catch(e){return false}
   }
   function asinFrom(href){var m=href.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?![A-Z0-9])/i);return m?m[1].toUpperCase():'';}
   function productName(a){
@@ -22,14 +26,18 @@
   }
   var last=0;
   function handle(e){
-    var a=e.target&&e.target.closest&&e.target.closest('a[href]');
-    if(!a||!isAmazon(a.href))return;
-    if(e.type==='auxclick'&&e.button!==1)return;
-    var now=Date.now();if(300>now-last)return;last=now;
-    if(typeof window.gtag!=='function')return;
-    var p={link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
-    window.gtag('event','clic_amazon',p);
-    window.gtag('event','affiliate_click',p);
+    try{
+      var t=e.target;
+      if(t&&t.nodeType===3)t=t.parentElement;
+      var a=t&&t.closest&&t.closest('a[href]');
+      if(!a||!isAmazon(a.href))return;
+      if(e.type==='auxclick'&&e.button!==1)return;
+      var now=Date.now();if(300>now-last)return;last=now;
+      if(typeof window.gtag!=='function')return;
+      var p={affiliate_network:'amazon',affiliate_tag:TAG,link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
+      window.gtag('event','clic_amazon',p);
+      window.gtag('event','affiliate_click',p);
+    }catch(err){}
   }
   document.addEventListener('click',handle,true);
   document.addEventListener('auxclick',handle,true);

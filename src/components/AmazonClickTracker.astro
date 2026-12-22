@@ -1,7 +1,8 @@
 ---
 /**
  * clic_amazon + affiliate_click a GA4: todos los clics en enlaces Amazon (transport beacon).
- * El código vive en public/amz-track.js.
+ * Script inline (misma lógica que public/amz-track.js, que se mantiene por compatibilidad con HTML cacheado).
  */
+import code from '../../public/amz-track.js?raw';
 ---
-<script is:inline src="/amz-track.js" defer></script>
+<script is:inline set:html={code}></script>

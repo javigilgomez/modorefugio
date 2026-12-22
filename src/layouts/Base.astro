@@ -44,6 +44,7 @@ if (crumbs?.length) {
   <script is:inline define:vars={{ gaId: ANALYTICS.measurementId, gaOn: ANALYTICS.enabled, consentKey: 'mr-consent-v1' }}>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag; // Astro envuelve este script en una IIFE: exponer gtag para amz-track y el banner de cookies
     gtag('consent', 'default', {
       ad_storage: 'denied',
       ad_user_data: 'denied',
