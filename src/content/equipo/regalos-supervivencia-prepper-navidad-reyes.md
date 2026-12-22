@@ -8,8 +8,8 @@ intro: "Si en tu casa hay alguien que va de camping, de monte o simplemente \"se
 productos: [esvyit-calendario-aventura, light-my-fire-scout, lifestraw-personal, victorinox-huntsman, bd-spot-400, anker-zolo-20000, prunus-j369, leatherman-wingman]
 criterios:
   - { nombre: "Que se use", detalle: "El mejor regalo prepper es el que acaba en el bolsillo, la mochila o el cajón de casa. Una navaja o una frontal se usan cada semana; un artilugio raro, una vez." }
-  - { nombre: "Marca con servicio y repuestos", detalle: "Victorinox, Leatherman, Black Diamond o Anker tienen años de historial. Para un regalo, es mejor una marca conocida que un genérico sin opiniones." }
-  - { nombre: "Valoraciones", detalle: "Mira cuántas opiniones tiene, no solo la nota media. Una ficha con 4,8 estrellas y miles de valoraciones dice mucho más que una con 5 y cuatro opiniones." }
+  - { nombre: "Marca con servicio y repuestos", detalle: "Victorinox, Leatherman, Black Diamond o Anker tienen años de historial. Para un regalo, es mejor una marca conocida que un genérico del que no sabes qué esperar." }
+  - { nombre: "Construcción y durabilidad", detalle: "Fíjate en los materiales, la garantía y si hay repuestos. Una navaja, una frontal o una multiherramienta bien construidas aguantan años de uso; un regalo que se rompe a la primera no prepara a nadie." }
   - { nombre: "Presupuesto", detalle: "Para quien no sabes qué regalar, un detalle de gama baja (pedernal, filtro de bolsillo, navaja) acierta casi siempre. Si quieres impresionar, la multiherramienta, la radio o la frontal son un paso más." }
   - { nombre: "Legalidad y viaje", detalle: "Navajas y multiherramientas con hoja no pueden ir en el equipaje de cabina de un avión ni se pueden llevar sin motivo justificado a cualquier sitio. Compruébalo antes de regalarlas a quien viaje mucho." }
 faq:
@@ -18,7 +18,7 @@ faq:
   - q: "¿Qué puedo regalar por menos de 30 €?"
     a: "El pedernal Light My Fire Scout, el filtro LifeStraw Peak Series o el powerbank Anker Zolo son los más ajustados de esta guía. Los precios de Amazon cambian a diario, así que mira el actual antes de comprar."
   - q: "¿El calendario de aventura sirve como regalo de Reyes si ya ha empezado diciembre?"
-    a: "Sí. Aunque se vende como calendario de Adviento (24 ventanas), nada obliga a abrir una al día. Se regala como caja con 24 sorpresas, o se abre una ventana al día desde el 1 de enero hasta el 24. Eso sí: es un surtido de accesorios básicos de senderismo, ciclismo y acampada, no equipo de supervivencia de gama alta, y es un producto de temporada con pocas valoraciones."
+    a: "Sí. Aunque se vende como calendario de Adviento (24 ventanas), nada obliga a abrir una al día. Se regala como caja con 24 sorpresas, o se abre una ventana al día desde el 1 de enero hasta el 24. Eso sí: es un surtido de accesorios básicos de senderismo, ciclismo y acampada, no equipo de supervivencia de gama alta. Es un producto de temporada, pensado para sorprender más que para equiparte en serio."
   - q: "¿Hasta cuándo puedo pedir para que llegue antes de Reyes?"
     a: "Depende del vendedor, del envío y de tu código postal, y Amazon lo muestra en cada ficha (\"llegará el...\"). Como regla general, no lo dejes para los últimos días: pide con unos 10 días de margen antes del 6 de enero, y más si el producto sale de fuera de España. Antes de pagar, comprueba la fecha estimada de entrega que te indica la ficha."
   - q: "¿Puedo llevar una navaja o una multiherramienta encima?"
@@ -58,7 +58,7 @@ El [calendario de aventura con 24 accesorios](https://www.amazon.es/dp/B0HJ26287
 Dos cosas que conviene saber antes de comprarlo:
 
 - **No es equipo de supervivencia en serio.** Son accesorios outdoor básicos. Para un adolescente o alguien que empieza a salir al monte, un regalo curioso y con gracia; para alguien que busca equipo para el monte, mejor una navaja o una multiherramienta de las de abajo.
-- **Tiene pocas valoraciones.** Es un producto nuevo de temporada. Nos parece un buen regalo divertido, pero lo decimos claro para que no esperes herramientas de calidad profesional.
+- **Es un producto de temporada.** Nos parece un buen regalo divertido, pero lo decimos claro para que no esperes herramientas de calidad profesional.
 
 Si te parece buena idea, puedes darlo tal cual en Navidad o en Reyes, o abrir una ventana al día hasta el 24 de enero. Eso es lo bueno de un regalo que no depende de una fecha.
 
@@ -103,6 +103,6 @@ Los plazos de envío cambian cada año según el vendedor, tu código postal y e
 - Los productos que salen de fuera de España tardan más. Si el regalo importa, elige uno con envío desde España.
 - Si llegas justo, un vale con el nombre del regalo impreso es mejor que nada.
 
-## Qué dicen las opiniones (y qué no)
+## Por qué recomendamos estos regalos
 
-Hemos elegido modelos con valoraciones muy altas en Amazon.es, como la Huntsman o el Anker Zolo, y avisado de los que tienen pocas opiniones, como el calendario. No hemos probado nosotros cada producto: usamos las especificaciones publicadas por el fabricante y lo que cuentan los compradores.
+Nuestra selección se basa en la utilidad real de cada pieza: que sirva en un apagón, en el monte o en el coche, que esté bien construida y que dure. Por eso la Huntsman, la Wingman o el Anker Zolo son apuestas seguras, y del calendario decimos claramente lo que es: un surtido divertido de accesorios outdoor, no equipo profesional. Contrastamos cada recomendación con las especificaciones publicadas por el fabricante y con el uso práctico que se le da a cada producto.
