@@ -17,7 +17,7 @@ const consentKey = "mr-consent-v1";
     try {
       var c = JSON.parse(localStorage.getItem(consentKey) || 'null');
       if (c) {
-        var anOn = !!(c.analytics), adsOn = !!(c.ads);
+        var anOn = !!(c.analytics), adsOn = false;
         gtag('consent', 'update', {
           analytics_storage: anOn ? 'granted' : 'denied',
           ad_storage: adsOn ? 'granted' : 'denied',
@@ -26,7 +26,7 @@ const consentKey = "mr-consent-v1";
         });
       }
     } catch (e) {}
-    if (gaOn && gaId) {
+    if (gaOn && gaId && c && c.analytics) {
       var s = document.createElement('script');
       s.async = true;
       s.id = 'gtag-js';
@@ -35,7 +35,20 @@ const consentKey = "mr-consent-v1";
       gtag('js', new Date());
       gtag('config',gaId);
     }
-  })();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía? · Modo Refugio</title><meta name="description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><link rel="canonical" href="https://modorefugio.com/herramientas/calculadora-bateria/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="website"><meta property="og:title" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta property="og:description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><meta property="og:url" content="https://modorefugio.com/herramientas/calculadora-bateria/"><meta property="article:modified_time" content="2026-12-16T00:00:00.000Z"><meta property="og:image" content="https://modorefugio.com/og/herramientas-calculadora-bateria.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta name="twitter:description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><meta name="twitter:image" content="https://modorefugio.com/og/herramientas-calculadora-bateria.png"><meta name="twitter:image:alt" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de autonomía de batería","url":"https://modorefugio.com/herramientas/calculadora-bateria/","applicationCategory":"LifestyleApplication","operatingSystem":"All","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Modo Refugio","url":"https://modorefugio.com/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://modorefugio.com/herramientas/"},{"@type":"ListItem","position":3,"name":"Calculadora de batería","item":"https://modorefugio.com/herramientas/calculadora-bateria/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.bat[data-astro-cid-tahj354c]{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-6);margin-top:var(--space-6);gap:var(--space-5);display:grid}.cap[data-astro-cid-tahj354c]{flex-direction:column;gap:.35em;font-weight:600;display:flex}.cap[data-astro-cid-tahj354c] small[data-astro-cid-tahj354c]{color:var(--color-text-muted);font-weight:400}input[data-astro-cid-tahj354c][type=number]{font:inherit;border-radius:var(--radius-sm);border:1.5px solid var(--color-border-strong);background:var(--color-bg);color:var(--color-text);width:100%;max-width:9em;padding:.5em .7em}fieldset[data-astro-cid-tahj354c]{gap:var(--space-2);border:0;margin:0;padding:0;display:grid}legend[data-astro-cid-tahj354c]{margin-bottom:var(--space-2);font-weight:700}.dev[data-astro-cid-tahj354c]{gap:var(--space-3);font-size:var(--size-sm);border-bottom:1px solid var(--color-border);grid-template-columns:1fr auto auto;align-items:center;padding:.4em 0;display:grid}.dev[data-astro-cid-tahj354c] input[data-astro-cid-tahj354c]{width:5em}.w[data-astro-cid-tahj354c],.qty[data-astro-cid-tahj354c]{color:var(--color-text-muted);align-items:center;gap:.3em;display:flex}.res[data-astro-cid-tahj354c]{gap:var(--space-3);margin:var(--space-6) 0;grid-template-columns:repeat(3,1fr);display:grid}.res[data-astro-cid-tahj354c] div[data-astro-cid-tahj354c]{text-align:center;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--color-primary);color:var(--color-on-primary);flex-direction:column;align-items:center;display:flex}.res[data-astro-cid-tahj354c] strong[data-astro-cid-tahj354c]{font:700 var(--size-3xl)/1.1 var(--font-heading)}.res[data-astro-cid-tahj354c] span[data-astro-cid-tahj354c]{font-size:var(--size-xs);opacity:.85}@media (width<=640px){.res[data-astro-cid-tahj354c]{grid-template-columns:1fr}.dev[data-astro-cid-tahj354c]{grid-template-columns:1fr auto}.dev[data-astro-cid-tahj354c] .w[data-astro-cid-tahj354c]{display:none}}
+  /* ga-consent-v2-patch */
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
+})();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía? · Modo Refugio</title><meta name="description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><link rel="canonical" href="https://modorefugio.com/herramientas/calculadora-bateria/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="website"><meta property="og:title" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta property="og:description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><meta property="og:url" content="https://modorefugio.com/herramientas/calculadora-bateria/"><meta property="article:modified_time" content="2026-12-16T00:00:00.000Z"><meta property="og:image" content="https://modorefugio.com/og/herramientas-calculadora-bateria.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><meta name="twitter:description" content="Calcula cuántas horas aguanta una estación de energía portátil o un powerbank con tu router, nevera, luces, portátil o CPAP durante un apagón."><meta name="twitter:image" content="https://modorefugio.com/og/herramientas-calculadora-bateria.png"><meta name="twitter:image:alt" content="Calculadora de autonomía de batería: ¿cuánto dura mi estación de energía?"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de autonomía de batería","url":"https://modorefugio.com/herramientas/calculadora-bateria/","applicationCategory":"LifestyleApplication","operatingSystem":"All","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Modo Refugio","url":"https://modorefugio.com/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://modorefugio.com/herramientas/"},{"@type":"ListItem","position":3,"name":"Calculadora de batería","item":"https://modorefugio.com/herramientas/calculadora-bateria/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.bat[data-astro-cid-tahj354c]{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-6);margin-top:var(--space-6);gap:var(--space-5);display:grid}.cap[data-astro-cid-tahj354c]{flex-direction:column;gap:.35em;font-weight:600;display:flex}.cap[data-astro-cid-tahj354c] small[data-astro-cid-tahj354c]{color:var(--color-text-muted);font-weight:400}input[data-astro-cid-tahj354c][type=number]{font:inherit;border-radius:var(--radius-sm);border:1.5px solid var(--color-border-strong);background:var(--color-bg);color:var(--color-text);width:100%;max-width:9em;padding:.5em .7em}fieldset[data-astro-cid-tahj354c]{gap:var(--space-2);border:0;margin:0;padding:0;display:grid}legend[data-astro-cid-tahj354c]{margin-bottom:var(--space-2);font-weight:700}.dev[data-astro-cid-tahj354c]{gap:var(--space-3);font-size:var(--size-sm);border-bottom:1px solid var(--color-border);grid-template-columns:1fr auto auto;align-items:center;padding:.4em 0;display:grid}.dev[data-astro-cid-tahj354c] input[data-astro-cid-tahj354c]{width:5em}.w[data-astro-cid-tahj354c],.qty[data-astro-cid-tahj354c]{color:var(--color-text-muted);align-items:center;gap:.3em;display:flex}.res[data-astro-cid-tahj354c]{gap:var(--space-3);margin:var(--space-6) 0;grid-template-columns:repeat(3,1fr);display:grid}.res[data-astro-cid-tahj354c] div[data-astro-cid-tahj354c]{text-align:center;padding:var(--space-5);border-radius:var(--radius-lg);background:var(--color-primary);color:var(--color-on-primary);flex-direction:column;align-items:center;display:flex}.res[data-astro-cid-tahj354c] strong[data-astro-cid-tahj354c]{font:700 var(--size-3xl)/1.1 var(--font-heading)}.res[data-astro-cid-tahj354c] span[data-astro-cid-tahj354c]{font-size:var(--size-xs);opacity:.85}@media (width<=640px){.res[data-astro-cid-tahj354c]{grid-template-columns:1fr}.dev[data-astro-cid-tahj354c]{grid-template-columns:1fr auto}.dev[data-astro-cid-tahj354c] .w[data-astro-cid-tahj354c]{display:none}}
 </style></head><body><a class="skip" href="#main">Saltar al contenido</a><header class="site" data-astro-cid-nen7h5rs><div class="container container--wide bar" data-astro-cid-nen7h5rs><a href="/" class="logo" aria-label="Modo Refugio, inicio" data-astro-cid-nen7h5rs><img src="/brand/logo-horizontal-simple.svg" alt="Modo Refugio" width="193" height="40" class="logo-light" data-astro-cid-nen7h5rs><img src="/brand/logo-horizontal-simple-dark.svg" alt="" width="193" height="40" class="logo-dark" aria-hidden="true" data-astro-cid-nen7h5rs></a><nav class="nav nav--desktop" aria-label="Principal" data-astro-cid-nen7h5rs><div class="nav__drop" data-astro-cid-nen7h5rs><a href="/preparate/" data-astro-cid-nen7h5rs>Prepárate 
 <svg aria-hidden="true" focusable="false"
   class="icon "
@@ -1011,13 +1024,25 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function read(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
   function consentUpdate(c){
     if(typeof gtag!=='function')return;
-    var adsOn=!!(c&&c.ads), anOn=!!(c&&c.analytics);
+    var adsOn=false, anOn=!!(c&&c.analytics);
     gtag('consent','update',{
       analytics_storage:anOn?'granted':'denied',
       ad_storage:adsOn?'granted':'denied',
       ad_user_data:adsOn?'granted':'denied',
       ad_personalization:adsOn?'granted':'denied'
     });
+  }
+  function clearGaCookies(){
+ var h=location.hostname,parts=h.split('.'),doms=['',h,'.'+h];
+ for(var i=1;i<parts.length-1;i++){var d=parts.slice(i).join('.');doms.push(d,'.'+d);}
+ document.cookie.split(';').forEach(function(ck){
+  var n=ck.split('=')[0].trim();
+  if(n.indexOf('_ga')!==0)return;
+  doms.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+(d?'; domain='+d:'');});
+ });
+}
+  function setGaDisabled(on){
+   if(analytics&&analytics.measurementId)window['ga-disable-'+analytics.measurementId]=!on;
   }
   function loadGtag(){
     if(!analytics.enabled||!analytics.measurementId||document.getElementById('gtag-js'))return;
@@ -1030,8 +1055,10 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function apply(c){
     window.mrConsent=c;
     document.dispatchEvent(new CustomEvent('mr:consent',{detail:c}));
+    setGaDisabled(!!(c&&c.analytics));
     consentUpdate(c);
     if(c&&c.analytics)loadGtag();
+    else clearGaCookies();
     if(ads.enabled && c && c.ads && !document.getElementById('adsbygoogle-js')){
       var s=document.createElement('script');s.async=true;s.id='adsbygoogle-js';s.crossOrigin='anonymous';
       s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ads.client;document.head.appendChild(s);
@@ -1040,9 +1067,9 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function save(c){c.ts=Date.now();try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){};box.hidden=true;apply(c)}
   var cur=read(); if(cur){apply(cur)}else{box.hidden=false}
   box.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var a=b.dataset.c;
-    if(a==='accept')save({analytics:true,ads:true});
+    if(a==='accept')save({analytics:true,ads:false});
     else if(a==='reject')save({analytics:false,ads:false});
-    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:opts.ads.checked}) }
+    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:false}) }
   });
   document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-open]')){var c=read()||{};opts.analytics.checked=!!c.analytics;opts.ads.checked=!!c.ads;opts.hidden=false;box.hidden=false}});
 })();
@@ -1072,6 +1099,18 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
     if(a.closest('footer'))return 'footer';
     return 'other';
   }
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
   var last=0;
   function handle(e){
     try{
@@ -1083,7 +1122,7 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
       var now=Date.now();if(300>now-last)return;last=now;
       if(typeof window.gtag!=='function')return;
       var p={affiliate_network:'amazon',affiliate_tag:TAG,link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
-      window.gtag('event','clic_amazon',p);
+      window.gtag('event','clic_amazon',Object.assign({},p,{page_location:location.href},window.sessionUtm?window.sessionUtm():{}));
       window.gtag('event','affiliate_click',p);
     }catch(err){}
   }

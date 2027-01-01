@@ -17,7 +17,7 @@ const consentKey = "mr-consent-v1";
     try {
       var c = JSON.parse(localStorage.getItem(consentKey) || 'null');
       if (c) {
-        var anOn = !!(c.analytics), adsOn = !!(c.ads);
+        var anOn = !!(c.analytics), adsOn = false;
         gtag('consent', 'update', {
           analytics_storage: anOn ? 'granted' : 'denied',
           ad_storage: adsOn ? 'granted' : 'denied',
@@ -26,7 +26,7 @@ const consentKey = "mr-consent-v1";
         });
       }
     } catch (e) {}
-    if (gaOn && gaId) {
+    if (gaOn && gaId && c && c.analytics) {
       var s = document.createElement('script');
       s.async = true;
       s.id = 'gtag-js';
@@ -35,7 +35,20 @@ const consentKey = "mr-consent-v1";
       gtag('js', new Date());
       gtag('config',gaId);
     }
-  })();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI · Modo Refugio</title><meta name="description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><link rel="canonical" href="https://modorefugio.com/preparate/energia-y-luz/avanzado/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="article"><meta property="og:title" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta property="og:description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><meta property="og:url" content="https://modorefugio.com/preparate/energia-y-luz/avanzado/"><meta property="article:modified_time" content="2026-12-17T00:00:00.000Z"><meta property="og:image" content="https://modorefugio.com/og/preparate-energia-y-luz-avanzado.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta name="twitter:description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><meta name="twitter:image" content="https://modorefugio.com/og/preparate-energia-y-luz-avanzado.png"><meta name="twitter:image:alt" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI","description":"Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador.","inLanguage":"es","dateModified":"2026-12-17T00:00:00.000Z","mainEntityOfPage":"https://modorefugio.com/preparate/energia-y-luz/avanzado/","image":"https://modorefugio.com/og/preparate-energia-y-luz.png","author":{"@type":"Organization","name":"Modo Refugio","url":"https://modorefugio.com"},"publisher":{"@type":"Organization","name":"Modo Refugio","logo":{"@type":"ImageObject","url":"https://modorefugio.com/icon-512.png"}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Puede una estación portátil mantener la nevera?","acceptedAnswer":{"@type":"Answer","text":"Sí, si tiene capacidad y potencia suficientes. Mira la etiqueta energética de tu nevera (kWh/año): divídelo entre 365 para saber su consumo diario aproximado. Muchas neveras modernas consumen del orden de 0,5–1,5 kWh al día. Necesitarás una estación de al menos 1 kWh para un día completo, o conectarla a ratos."}},{"@type":"Question","name":"¿Estación de energía o generador de gasolina?","acceptedAnswer":{"@type":"Answer","text":"La estación se usa dentro de casa, no hace ruido ni humos y se recarga con sol. El generador da más energía, pero solo puede usarse en el exterior, lejos de ventanas, por el riesgo de monóxido de carbono, y nunca debe conectarse a la instalación de la vivienda sin un conmutador instalado por un electricista."}},{"@type":"Question","name":"¿Por qué LiFePO4?","acceptedAnswer":{"@type":"Answer","text":"Las baterías de litio-ferrofosfato soportan muchos más ciclos de carga y son más estables térmicamente que otras químicas de litio. Por eso se han convertido en el estándar de las estaciones de energía."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Prepárate","item":"https://modorefugio.com/preparate/"},{"@type":"ListItem","position":3,"name":"Energía y luz","item":"https://modorefugio.com/preparate/energia-y-luz/"},{"@type":"ListItem","position":4,"name":"Avanzado","item":"https://modorefugio.com/preparate/energia-y-luz/avanzado/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.nivel-badge[data-astro-cid-zo4f3rh6]{letter-spacing:.03em;font-weight:700}.nivel-badge--c[data-astro-cid-zo4f3rh6]{width:fit-content;margin:0 0 .45em;display:flex}
+  /* ga-consent-v2-patch */
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
+})();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI · Modo Refugio</title><meta name="description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><link rel="canonical" href="https://modorefugio.com/preparate/energia-y-luz/avanzado/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="article"><meta property="og:title" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta property="og:description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><meta property="og:url" content="https://modorefugio.com/preparate/energia-y-luz/avanzado/"><meta property="article:modified_time" content="2026-12-17T00:00:00.000Z"><meta property="og:image" content="https://modorefugio.com/og/preparate-energia-y-luz-avanzado.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><meta name="twitter:description" content="Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador."><meta name="twitter:image" content="https://modorefugio.com/og/preparate-energia-y-luz-avanzado.png"><meta name="twitter:image:alt" content="Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Energía de emergencia avanzada: estaciones portátiles, paneles solares y SAI","description":"Cómo elegir y dimensionar una estación de energía portátil y paneles solares para un apagón: cálculo de Wh, qué aparatos puedes mantener y cuánto tiempo, y alternativas como el SAI o el generador.","inLanguage":"es","dateModified":"2026-12-17T00:00:00.000Z","mainEntityOfPage":"https://modorefugio.com/preparate/energia-y-luz/avanzado/","image":"https://modorefugio.com/og/preparate-energia-y-luz.png","author":{"@type":"Organization","name":"Modo Refugio","url":"https://modorefugio.com"},"publisher":{"@type":"Organization","name":"Modo Refugio","logo":{"@type":"ImageObject","url":"https://modorefugio.com/icon-512.png"}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Puede una estación portátil mantener la nevera?","acceptedAnswer":{"@type":"Answer","text":"Sí, si tiene capacidad y potencia suficientes. Mira la etiqueta energética de tu nevera (kWh/año): divídelo entre 365 para saber su consumo diario aproximado. Muchas neveras modernas consumen del orden de 0,5–1,5 kWh al día. Necesitarás una estación de al menos 1 kWh para un día completo, o conectarla a ratos."}},{"@type":"Question","name":"¿Estación de energía o generador de gasolina?","acceptedAnswer":{"@type":"Answer","text":"La estación se usa dentro de casa, no hace ruido ni humos y se recarga con sol. El generador da más energía, pero solo puede usarse en el exterior, lejos de ventanas, por el riesgo de monóxido de carbono, y nunca debe conectarse a la instalación de la vivienda sin un conmutador instalado por un electricista."}},{"@type":"Question","name":"¿Por qué LiFePO4?","acceptedAnswer":{"@type":"Answer","text":"Las baterías de litio-ferrofosfato soportan muchos más ciclos de carga y son más estables térmicamente que otras químicas de litio. Por eso se han convertido en el estándar de las estaciones de energía."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Prepárate","item":"https://modorefugio.com/preparate/"},{"@type":"ListItem","position":3,"name":"Energía y luz","item":"https://modorefugio.com/preparate/energia-y-luz/"},{"@type":"ListItem","position":4,"name":"Avanzado","item":"https://modorefugio.com/preparate/energia-y-luz/avanzado/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.nivel-badge[data-astro-cid-zo4f3rh6]{letter-spacing:.03em;font-weight:700}.nivel-badge--c[data-astro-cid-zo4f3rh6]{width:fit-content;margin:0 0 .45em;display:flex}
 .rec[data-astro-cid-afi5teo6]{font-size:var(--size-xs);flex-wrap:wrap;align-items:center;gap:.3em .45em;margin:.25em 0 0;display:inline-flex}.rec__pill[data-astro-cid-afi5teo6]{border-radius:var(--radius-pill);background:var(--color-playbook-bg);color:var(--color-playbook-text);letter-spacing:.04em;text-transform:uppercase;padding:.12em .55em;font-size:10px;font-weight:700;line-height:1.4;display:inline-block}.rec__amz[data-astro-cid-afi5teo6]{border-radius:var(--radius-pill);background:var(--color-accent);color:var(--color-on-accent);white-space:nowrap;align-items:center;padding:.2em .65em;font-size:11px;font-weight:700;line-height:1.3;text-decoration:none;display:inline-flex}.rec__amz[data-astro-cid-afi5teo6]:hover{background:var(--color-accent-hover);color:var(--color-on-accent)}.rec__a[data-astro-cid-afi5teo6]{color:var(--color-text-muted);text-underline-offset:2px;font-size:11px;font-weight:600;text-decoration:underline}.rec__a[data-astro-cid-afi5teo6]:hover{color:var(--color-link)}.rec__print[data-astro-cid-afi5teo6]{display:none}@media print{.rec__amz[data-astro-cid-afi5teo6],.rec__a[data-astro-cid-afi5teo6]{display:none!important}.rec__print[data-astro-cid-afi5teo6]{font-style:italic;font-weight:600;display:inline}}label[data-astro-cid-4tn6w3f6]{cursor:pointer;flex:1}.checklist__body[data-astro-cid-4tn6w3f6]{flex-direction:column;flex:1;align-items:flex-start;gap:.2rem;min-width:0;display:flex}.checklist__recs[data-astro-cid-4tn6w3f6]{flex-wrap:wrap;gap:.35rem .7rem;max-width:100%;display:flex}.checklist__recs[data-astro-cid-4tn6w3f6] .rec{margin:0}
 .affline[data-astro-cid-rnvdqtmw]{font-size:var(--size-xs);color:var(--color-text-muted);margin:var(--space-8) 0 0;max-width:70ch;line-height:1.55}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]{color:inherit;text-underline-offset:2px;text-decoration:underline}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]:hover{color:var(--color-link)}
 .pbox[data-astro-cid-owcxtb63]{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);margin:var(--space-6) 0;grid-template-columns:minmax(0,220px) 1fr;align-items:stretch;padding:0;display:grid;overflow:hidden}.pbox--compact[data-astro-cid-owcxtb63]{flex-direction:column;grid-template-columns:1fr;height:100%;margin:0;display:flex}.pbox--compact[data-astro-cid-owcxtb63] .pbox__cta[data-astro-cid-owcxtb63]{margin-top:auto}.pbox__media[data-astro-cid-owcxtb63]{background:var(--color-bg-subtle);min-height:0}.pbox__media[data-astro-cid-owcxtb63] img{object-fit:cover;width:100%;height:100%;display:block}.pbox__body[data-astro-cid-owcxtb63]{padding:var(--space-6);flex-direction:column;display:flex}.pbox__head[data-astro-cid-owcxtb63]{gap:var(--space-4);align-items:flex-start;display:flex}.pbox__rank[data-astro-cid-owcxtb63]{background:var(--color-primary);width:44px;height:44px;color:var(--color-on-primary);font:700 var(--size-lg)/1 var(--font-heading);border-radius:50%;flex:none;place-items:center;display:grid}.pbox[data-astro-cid-owcxtb63] h3[data-astro-cid-owcxtb63]{font-size:var(--size-xl);margin:.15em 0 .2em}.pbox__tag[data-astro-cid-owcxtb63]{font-size:var(--size-xs);color:var(--color-accent);background:var(--color-accent-soft);border-radius:var(--radius-pill);align-items:center;gap:.35em;padding:.2em .6em;font-weight:700;display:inline-flex}.pbox__type[data-astro-cid-owcxtb63]{font-size:var(--size-sm);color:var(--color-text-muted);margin:0 0 .75em}.pbox__specs[data-astro-cid-owcxtb63]{gap:var(--space-2);margin:var(--space-4) 0;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));display:grid}.pbox__specs[data-astro-cid-owcxtb63] div[data-astro-cid-owcxtb63]{background:var(--color-bg-subtle);border-radius:var(--radius-sm);padding:.55em .75em}.pbox__specs[data-astro-cid-owcxtb63] dt[data-astro-cid-owcxtb63]{font-size:var(--size-xs);color:var(--color-text-muted)}.pbox__specs[data-astro-cid-owcxtb63] dd[data-astro-cid-owcxtb63]{color:var(--color-heading);font-weight:600;font-size:var(--size-sm);margin:0}.pbox__pc[data-astro-cid-owcxtb63]{gap:var(--space-4);margin:var(--space-4) 0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));display:grid}.pbox__pc[data-astro-cid-owcxtb63] ul[data-astro-cid-owcxtb63]{font-size:var(--size-sm);gap:.4em;margin:0;padding:0;list-style:none;display:grid}.pbox__pc[data-astro-cid-owcxtb63] li[data-astro-cid-owcxtb63]{align-items:flex-start;gap:.5em;display:flex}.pros[data-astro-cid-owcxtb63] .icon{color:var(--color-success);margin-top:3px}.cons[data-astro-cid-owcxtb63] .icon{color:var(--color-danger);margin-top:3px}.pbox__ideal[data-astro-cid-owcxtb63]{font-size:var(--size-sm);background:var(--color-secondary-soft);border-radius:var(--radius-sm);padding:.6em .9em}.pbox__cta[data-astro-cid-owcxtb63]{gap:var(--space-4);margin-top:var(--space-4);flex-wrap:wrap;align-items:center;display:flex}.pbox__src[data-astro-cid-owcxtb63]{color:var(--color-text-muted)}@media (width<=700px){.pbox[data-astro-cid-owcxtb63]{grid-template-columns:1fr}}
@@ -1833,13 +1846,25 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function read(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
   function consentUpdate(c){
     if(typeof gtag!=='function')return;
-    var adsOn=!!(c&&c.ads), anOn=!!(c&&c.analytics);
+    var adsOn=false, anOn=!!(c&&c.analytics);
     gtag('consent','update',{
       analytics_storage:anOn?'granted':'denied',
       ad_storage:adsOn?'granted':'denied',
       ad_user_data:adsOn?'granted':'denied',
       ad_personalization:adsOn?'granted':'denied'
     });
+  }
+  function clearGaCookies(){
+ var h=location.hostname,parts=h.split('.'),doms=['',h,'.'+h];
+ for(var i=1;i<parts.length-1;i++){var d=parts.slice(i).join('.');doms.push(d,'.'+d);}
+ document.cookie.split(';').forEach(function(ck){
+  var n=ck.split('=')[0].trim();
+  if(n.indexOf('_ga')!==0)return;
+  doms.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+(d?'; domain='+d:'');});
+ });
+}
+  function setGaDisabled(on){
+   if(analytics&&analytics.measurementId)window['ga-disable-'+analytics.measurementId]=!on;
   }
   function loadGtag(){
     if(!analytics.enabled||!analytics.measurementId||document.getElementById('gtag-js'))return;
@@ -1852,8 +1877,10 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function apply(c){
     window.mrConsent=c;
     document.dispatchEvent(new CustomEvent('mr:consent',{detail:c}));
+    setGaDisabled(!!(c&&c.analytics));
     consentUpdate(c);
     if(c&&c.analytics)loadGtag();
+    else clearGaCookies();
     if(ads.enabled && c && c.ads && !document.getElementById('adsbygoogle-js')){
       var s=document.createElement('script');s.async=true;s.id='adsbygoogle-js';s.crossOrigin='anonymous';
       s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ads.client;document.head.appendChild(s);
@@ -1862,9 +1889,9 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function save(c){c.ts=Date.now();try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){};box.hidden=true;apply(c)}
   var cur=read(); if(cur){apply(cur)}else{box.hidden=false}
   box.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var a=b.dataset.c;
-    if(a==='accept')save({analytics:true,ads:true});
+    if(a==='accept')save({analytics:true,ads:false});
     else if(a==='reject')save({analytics:false,ads:false});
-    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:opts.ads.checked}) }
+    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:false}) }
   });
   document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-open]')){var c=read()||{};opts.analytics.checked=!!c.analytics;opts.ads.checked=!!c.ads;opts.hidden=false;box.hidden=false}});
 })();
@@ -1894,6 +1921,18 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
     if(a.closest('footer'))return 'footer';
     return 'other';
   }
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
   var last=0;
   function handle(e){
     try{
@@ -1905,7 +1944,7 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
       var now=Date.now();if(300>now-last)return;last=now;
       if(typeof window.gtag!=='function')return;
       var p={affiliate_network:'amazon',affiliate_tag:TAG,link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
-      window.gtag('event','clic_amazon',p);
+      window.gtag('event','clic_amazon',Object.assign({},p,{page_location:location.href},window.sessionUtm?window.sessionUtm():{}));
       window.gtag('event','affiliate_click',p);
     }catch(err){}
   }

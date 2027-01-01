@@ -17,7 +17,7 @@ const consentKey = "mr-consent-v1";
     try {
       var c = JSON.parse(localStorage.getItem(consentKey) || 'null');
       if (c) {
-        var anOn = !!(c.analytics), adsOn = !!(c.ads);
+        var anOn = !!(c.analytics), adsOn = false;
         gtag('consent', 'update', {
           analytics_storage: anOn ? 'granted' : 'denied',
           ad_storage: adsOn ? 'granted' : 'denied',
@@ -26,7 +26,7 @@ const consentKey = "mr-consent-v1";
         });
       }
     } catch (e) {}
-    if (gaOn && gaId) {
+    if (gaOn && gaId && c && c.analytics) {
       var s = document.createElement('script');
       s.async = true;
       s.id = 'gtag-js';
@@ -35,7 +35,20 @@ const consentKey = "mr-consent-v1";
       gtag('js', new Date());
       gtag('config',gaId);
     }
-  })();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qué es un prepper y cómo empezar · Nivel Prepper · Modo Refugio</title><meta name="description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><link rel="canonical" href="https://modorefugio.com/preparate/prepper/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="website"><meta property="og:title" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta property="og:description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><meta property="og:url" content="https://modorefugio.com/preparate/prepper/"><meta property="og:image" content="https://modorefugio.com/og/preparate-prepper.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta name="twitter:description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><meta name="twitter:image" content="https://modorefugio.com/og/preparate-prepper.png"><meta name="twitter:image:alt" content="Qué es un prepper y cómo empezar · Nivel Prepper"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Prepárate","item":"https://modorefugio.com/preparate/"},{"@type":"ListItem","position":3,"name":"Prepper","item":"https://modorefugio.com/preparate/prepper/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.affline[data-astro-cid-rnvdqtmw]{font-size:var(--size-xs);color:var(--color-text-muted);margin:var(--space-8) 0 0;max-width:70ch;line-height:1.55}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]{color:inherit;text-underline-offset:2px;text-decoration:underline}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]:hover{color:var(--color-link)}
+  /* ga-consent-v2-patch */
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
+})();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qué es un prepper y cómo empezar · Nivel Prepper · Modo Refugio</title><meta name="description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><link rel="canonical" href="https://modorefugio.com/preparate/prepper/"><meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2420" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="Modo Refugio"><meta property="og:locale" content="es_ES"><meta property="og:type" content="website"><meta property="og:title" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta property="og:description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><meta property="og:url" content="https://modorefugio.com/preparate/prepper/"><meta property="og:image" content="https://modorefugio.com/og/preparate-prepper.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Qué es un prepper y cómo empezar · Nivel Prepper"><meta name="twitter:description" content="Qué es un prepper y cómo empezar en España: el tercer nivel de Modo Refugio: un artículo y una checklist Prepper por cada área. Agua a escala, 1 año de comida, solar con LiFePO4, radio HF, mochila de evacuación y seguridad, siempre con la legalidad en España."><meta name="twitter:image" content="https://modorefugio.com/og/preparate-prepper.png"><meta name="twitter:image:alt" content="Qué es un prepper y cómo empezar · Nivel Prepper"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://modorefugio.com/"},{"@type":"ListItem","position":2,"name":"Prepárate","item":"https://modorefugio.com/preparate/"},{"@type":"ListItem","position":3,"name":"Prepper","item":"https://modorefugio.com/preparate/prepper/"}]}</script><link rel="stylesheet" href="/_astro/Base.B7MU2tQC.css"><style>.affline[data-astro-cid-rnvdqtmw]{font-size:var(--size-xs);color:var(--color-text-muted);margin:var(--space-8) 0 0;max-width:70ch;line-height:1.55}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]{color:inherit;text-underline-offset:2px;text-decoration:underline}.affline[data-astro-cid-rnvdqtmw] a[data-astro-cid-rnvdqtmw]:hover{color:var(--color-link)}
 @layer astro.images{:where([data-astro-image]){height:auto}:where([data-astro-image=full-width]){width:100%}:where([data-astro-image=constrained]){max-width:100%}[data-astro-image-fit=fill]{object-fit:fill}[data-astro-image-fit=contain]{object-fit:contain}[data-astro-image-fit=cover]{object-fit:cover}[data-astro-image-fit=scale-down]{object-fit:scale-down}[data-astro-image-pos=top]{object-position:top}[data-astro-image-pos=bottom]{object-position:bottom}[data-astro-image-pos=left]{object-position:left}[data-astro-image-pos=right]{object-position:right}[data-astro-image-pos=center]{object-position:center}[data-astro-image-pos=top-left]{object-position:top left}[data-astro-image-pos=top-right]{object-position:top right}[data-astro-image-pos=top-center]{object-position:top center}[data-astro-image-pos=bottom-left]{object-position:bottom left}[data-astro-image-pos=bottom-right]{object-position:bottom right}[data-astro-image-pos=bottom-center]{object-position:bottom center}[data-astro-image-pos=left-top]{object-position:left top}[data-astro-image-pos=left-bottom]{object-position:left bottom}[data-astro-image-pos=left-center]{object-position:left center}[data-astro-image-pos=right-top]{object-position:right top}[data-astro-image-pos=right-bottom]{object-position:right bottom}[data-astro-image-pos=right-center]{object-position:right center}[data-astro-image-pos=center-top]{object-position:center top}[data-astro-image-pos=center-bottom]{object-position:center bottom}[data-astro-image-pos=center-left]{object-position:center left}[data-astro-image-pos=center-right]{object-position:center right}}
 .prepnote[data-astro-cid-ld4gn2vd]{background:var(--color-prepper-bg);color:var(--color-prepper-text);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4);margin:var(--space-2) 0 var(--space-8)}.pp-grid[data-astro-cid-ld4gn2vd]{gap:var(--space-4);margin-bottom:var(--space-10);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));display:grid}.pp-card[data-astro-cid-ld4gn2vd]{gap:var(--space-3);background:var(--color-surface);border:1px solid var(--color-border);border-left:5px solid var(--color-prepper);border-radius:var(--radius-md);padding:var(--space-4);align-items:center;display:flex}.pp-card[data-astro-cid-ld4gn2vd]>.icon{color:var(--color-prepper);flex:none}.pp-card[data-astro-cid-ld4gn2vd] strong[data-astro-cid-ld4gn2vd]{display:block}.pp-card[data-astro-cid-ld4gn2vd] span[data-astro-cid-ld4gn2vd]{color:var(--color-text-muted);font-size:var(--size-sm);display:block}.phero[data-astro-cid-ld4gn2vd] .lead[data-astro-cid-ld4gn2vd] a{color:#fff;text-underline-offset:3px;text-decoration:underline}.t[data-astro-cid-ld4gn2vd]{margin-bottom:var(--space-6)}.pp-list[data-astro-cid-ld4gn2vd]{gap:var(--space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));display:grid}.pp-item[data-astro-cid-ld4gn2vd]{gap:var(--space-3);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:var(--space-4);color:var(--color-text);transition:border-color var(--motion-fast),transform var(--motion-fast);align-items:center;text-decoration:none;display:flex}.pp-item[data-astro-cid-ld4gn2vd]:hover{border-color:var(--color-prepper);transform:translateY(-2px)}.pp-item__i[data-astro-cid-ld4gn2vd]{background:var(--color-prepper-bg);width:46px;height:46px;color:var(--color-prepper-text);border-radius:12px;flex:none;place-items:center;display:grid}.pp-item[data-astro-cid-ld4gn2vd] strong[data-astro-cid-ld4gn2vd]{color:var(--color-heading);line-height:1.25;display:block}.pp-item[data-astro-cid-ld4gn2vd] small[data-astro-cid-ld4gn2vd]{color:var(--color-text-muted);font-size:var(--size-sm);margin-top:.25em;display:block}.pp-item[data-astro-cid-ld4gn2vd] .pp-go{color:var(--color-text-muted);flex:none;margin-left:auto}.pp-aff[data-astro-cid-ld4gn2vd]{margin-top:var(--space-8)}.pp-row[data-astro-cid-ld4gn2vd]{gap:var(--space-3);margin-top:var(--space-6);flex-wrap:wrap;display:flex}
 .newsletter--band[data-astro-cid-drywyjjs]{background:radial-gradient(1200px 400px at 90% -20%,#f2a33a40,transparent),var(--pine-800);color:var(--pine-50);padding:clamp(3rem,6vw,5rem) var(--gutter)}.newsletter--box[data-astro-cid-drywyjjs]{background:var(--pine-800);color:var(--pine-50);border-radius:var(--radius-lg);padding:var(--space-8);margin:var(--space-10) 0}.nl__in[data-astro-cid-drywyjjs]{max-width:var(--container);gap:var(--space-8);align-items:center;margin:0 auto;display:grid}@media (width>=860px){.newsletter--band[data-astro-cid-drywyjjs] .nl__in[data-astro-cid-drywyjjs]{grid-template-columns:1.2fr 1fr}}.newsletter[data-astro-cid-drywyjjs] h2[data-astro-cid-drywyjjs]{color:#fff;font-size:var(--size-3xl)}.newsletter--box[data-astro-cid-drywyjjs] h2[data-astro-cid-drywyjjs]{font-size:var(--size-2xl)}.newsletter[data-astro-cid-drywyjjs] .eyebrow[data-astro-cid-drywyjjs]{color:var(--amber-300)}.nl__copy[data-astro-cid-drywyjjs] p[data-astro-cid-drywyjjs]{color:var(--pine-100)}.nl__form[data-astro-cid-drywyjjs]{gap:var(--space-3);flex-wrap:wrap;display:flex}.nl__form[data-astro-cid-drywyjjs] input[data-astro-cid-drywyjjs]{border-radius:var(--radius-pill);font:inherit;color:var(--sand-900);background:#fff;border:2px solid #0000;flex:220px;padding:.9em 1.1em}.nl__form[data-astro-cid-drywyjjs] input[data-astro-cid-drywyjjs]:focus{border-color:var(--color-accent);outline:none}.nl__legal[data-astro-cid-drywyjjs],.nl__direct[data-astro-cid-drywyjjs]{font-size:var(--size-xs);color:var(--pine-200);flex-basis:100%;margin:0}.nl__legal[data-astro-cid-drywyjjs] a[data-astro-cid-drywyjjs],.nl__direct[data-astro-cid-drywyjjs] a[data-astro-cid-drywyjjs]{color:var(--amber-200)}.nl__ok{color:#fff;flex-basis:100%;font-weight:600}
@@ -1502,13 +1515,25 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function read(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
   function consentUpdate(c){
     if(typeof gtag!=='function')return;
-    var adsOn=!!(c&&c.ads), anOn=!!(c&&c.analytics);
+    var adsOn=false, anOn=!!(c&&c.analytics);
     gtag('consent','update',{
       analytics_storage:anOn?'granted':'denied',
       ad_storage:adsOn?'granted':'denied',
       ad_user_data:adsOn?'granted':'denied',
       ad_personalization:adsOn?'granted':'denied'
     });
+  }
+  function clearGaCookies(){
+ var h=location.hostname,parts=h.split('.'),doms=['',h,'.'+h];
+ for(var i=1;i<parts.length-1;i++){var d=parts.slice(i).join('.');doms.push(d,'.'+d);}
+ document.cookie.split(';').forEach(function(ck){
+  var n=ck.split('=')[0].trim();
+  if(n.indexOf('_ga')!==0)return;
+  doms.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+(d?'; domain='+d:'');});
+ });
+}
+  function setGaDisabled(on){
+   if(analytics&&analytics.measurementId)window['ga-disable-'+analytics.measurementId]=!on;
   }
   function loadGtag(){
     if(!analytics.enabled||!analytics.measurementId||document.getElementById('gtag-js'))return;
@@ -1521,8 +1546,10 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function apply(c){
     window.mrConsent=c;
     document.dispatchEvent(new CustomEvent('mr:consent',{detail:c}));
+    setGaDisabled(!!(c&&c.analytics));
     consentUpdate(c);
     if(c&&c.analytics)loadGtag();
+    else clearGaCookies();
     if(ads.enabled && c && c.ads && !document.getElementById('adsbygoogle-js')){
       var s=document.createElement('script');s.async=true;s.id='adsbygoogle-js';s.crossOrigin='anonymous';
       s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ads.client;document.head.appendChild(s);
@@ -1531,9 +1558,9 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
   function save(c){c.ts=Date.now();try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){};box.hidden=true;apply(c)}
   var cur=read(); if(cur){apply(cur)}else{box.hidden=false}
   box.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var a=b.dataset.c;
-    if(a==='accept')save({analytics:true,ads:true});
+    if(a==='accept')save({analytics:true,ads:false});
     else if(a==='reject')save({analytics:false,ads:false});
-    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:opts.ads.checked}) }
+    else if(a==='config'){ if(opts.hidden){opts.hidden=false;b.textContent='Guardar selección'} else save({analytics:opts.analytics.checked,ads:false}) }
   });
   document.addEventListener('click',function(e){if(e.target.closest('[data-cookie-open]')){var c=read()||{};opts.analytics.checked=!!c.analytics;opts.ads.checked=!!c.ads;opts.hidden=false;box.hidden=false}});
 })();
@@ -1563,6 +1590,18 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
     if(a.closest('footer'))return 'footer';
     return 'other';
   }
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
   var last=0;
   function handle(e){
     try{
@@ -1574,7 +1613,7 @@ const analytics = {"enabled":true,"measurementId":"G-PB2ZFNC5SW"};
       var now=Date.now();if(300>now-last)return;last=now;
       if(typeof window.gtag!=='function')return;
       var p={affiliate_network:'amazon',affiliate_tag:TAG,link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
-      window.gtag('event','clic_amazon',p);
+      window.gtag('event','clic_amazon',Object.assign({},p,{page_location:location.href},window.sessionUtm?window.sessionUtm():{}));
       window.gtag('event','affiliate_click',p);
     }catch(err){}
   }

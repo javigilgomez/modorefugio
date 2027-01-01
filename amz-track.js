@@ -24,6 +24,18 @@
     if(a.closest('footer'))return 'footer';
     return 'other';
   }
+window.sessionUtm=window.sessionUtm||(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],STORE='session-utm',memory={};
+ var saved={};
+ try{saved=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{};}catch(e){}
+ if(saved&&typeof saved==='object')KEYS.forEach(function(k){if(saved[k])memory[k]=String(saved[k]);});
+ try{
+  var q=new URLSearchParams(location.search),fresh={},found=false;
+  KEYS.forEach(function(k){var v=q.get(k);if(v){fresh[k]=v.slice(0,100);found=true;}});
+  if(found){memory=fresh;try{sessionStorage.setItem(STORE,JSON.stringify(fresh));}catch(e){}}
+ }catch(e){}
+ return function(){return Object.assign({},memory);};
+})();
   var last=0;
   function handle(e){
     try{
@@ -35,7 +47,7 @@
       var now=Date.now();if(300>now-last)return;last=now;
       if(typeof window.gtag!=='function')return;
       var p={affiliate_network:'amazon',affiliate_tag:TAG,link_url:a.href,link_domain:new URL(a.href).hostname,asin:asinFrom(a.href),product_name:productName(a),page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,100),placement:placement(a),outbound:true,transport_type:'beacon'};
-      window.gtag('event','clic_amazon',p);
+      window.gtag('event','clic_amazon',Object.assign({},p,{page_location:location.href},window.sessionUtm?window.sessionUtm():{}));
       window.gtag('event','affiliate_click',p);
     }catch(err){}
   }
